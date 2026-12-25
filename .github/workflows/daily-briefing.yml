@@ -15,6 +15,7 @@ on:
       - 'public/app.js'
       - 'public/manifest.json'
       - 'public/sw.js'
+      - 'scripts/generate_daily_briefing.py'
       - '.github/workflows/daily-briefing.yml'
 
   # 3. 每天北京时间 08:25（UTC 00:25）定时兜底运行

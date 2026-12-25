@@ -12,10 +12,12 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
 import os
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -38,16 +40,19 @@ PROJECT_ROOT = Path(__file__).resolve().parent.parent
 USER_AGENT = "Mozilla/5.0 (compatible; AntigravityMuseDailyBot/1.0; +https://github.com)"
 
 # 零 Key 模式公开权威 RSS 列表：(板块id, 展示名, URL, 最多取条数)
+# 优先权威中文信源，海外英文信源与 GitHub 简介将自动翻译为简体中文
 RSS_SOURCES: List[Tuple[str, str, str, int]] = [
     ("china-politics", "中国新闻网 (chinanews.com.cn)", "https://www.chinanews.com.cn/rss/importnews.xml", 3),
     ("china-politics", "人民网时政 (people.com.cn)", "http://www.people.com.cn/rss/politics.xml", 2),
-    ("world-politics", "BBC World (bbc.co.uk)", "https://feeds.bbci.co.uk/news/world/rss.xml", 2),
-    ("world-politics", "NPR World (npr.org)", "https://feeds.npr.org/1004/rss.xml", 2),
+    ("world-politics", "BBC 中文 (bbc.com)", "https://feeds.bbci.co.uk/zhongwen/simp/rss.xml", 2),
+    ("world-politics", "中国新闻网国际 (chinanews.com.cn)", "https://www.chinanews.com.cn/rss/world.xml", 2),
+    ("world-politics", "NPR World (npr.org)", "https://feeds.npr.org/1004/rss.xml", 1),
+    ("tech-ai", "36氪 (36kr.com)", "https://36kr.com/feed", 2),
     ("tech-ai", "TechCrunch (techcrunch.com)", "https://techcrunch.com/feed/", 2),
-    ("tech-ai", "The Verge (theverge.com)", "https://www.theverge.com/rss/index.xml", 2),
-    ("tech-ai", "Ars Technica (arstechnica.com)", "https://feeds.arstechnica.com/arstechnica/index", 2),
-    ("finance", "BBC Business (bbc.co.uk)", "https://feeds.bbci.co.uk/news/business/rss.xml", 2),
-    ("finance", "CNBC World (cnbc.com)", "https://www.cnbc.com/id/100727362/device/rss/rss.html", 2),
+    ("tech-ai", "The Verge (theverge.com)", "https://www.theverge.com/rss/index.xml", 1),
+    ("finance", "中国新闻网财经 (chinanews.com.cn)", "https://www.chinanews.com.cn/rss/finance.xml", 2),
+    ("finance", "BBC 商业 (bbc.co.uk)", "https://feeds.bbci.co.uk/news/business/rss.xml", 2),
+    ("finance", "CNBC 全球财经 (cnbc.com)", "https://www.cnbc.com/id/100727362/device/rss/rss.html", 1),
     ("science-society", "Nature (nature.com)", "https://www.nature.com/nature.rss", 2),
     ("science-society", "ScienceDaily (sciencedaily.com)", "https://www.sciencedaily.com/rss/top/science.xml", 2),
 ]
@@ -90,6 +95,33 @@ def clean_html_text(raw: str, max_len: int = 180) -> str:
     if len(text) > max_len:
         text = text[: max_len - 1].rstrip(" ,.;，。；") + "…"
     return text
+
+
+def needs_chinese_translation(text: str) -> bool:
+    s = (text or "").strip()
+    if not s:
+        return False
+    cjk_count = len(re.findall(r"[\u4e00-\u9fff]", s))
+    latin_count = len(re.findall(r"[A-Za-z]", s))
+    if latin_count < 6:
+        return False
+    return cjk_count == 0 or (cjk_count / max(1, cjk_count + latin_count)) < 0.15
+
+
+def translate_to_zh(text: str) -> str:
+    s = (text or "").strip()
+    if not needs_chinese_translation(s):
+        return s
+    try:
+        q = urllib.parse.quote(s[:900])
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q={q}"
+        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8", errors="replace"))
+        translated = "".join(seg[0] for seg in (data[0] or []) if seg and seg[0]).strip()
+        return translated or s
+    except Exception:
+        return s
 
 
 def parse_rss_or_atom(xml_text: str, limit: int) -> List[Dict[str, str]]:
@@ -162,10 +194,11 @@ def fetch_github_trending(limit: int = 8) -> List[Dict[str, str]]:
         repo = href_m.group(1).strip()
 
         desc_m = re.search(r"<p\b[^>]*>(.*?)</p>", art, flags=re.S)
-        desc = clean_html_text(desc_m.group(1), max_len=180) if desc_m else "GitHub 今日热门开源项目。"
+        raw_desc = clean_html_text(desc_m.group(1), max_len=180) if desc_m else "GitHub 今日热门开源项目。"
+        desc = translate_to_zh(raw_desc)
 
         lang_m = re.search(r"itemprop=\"programmingLanguage\"[^>]*>(.*?)</span>", art, flags=re.S)
-        lang = clean_html_text(lang_m.group(1), max_len=30) if lang_m else "Open Source"
+        lang = clean_html_text(lang_m.group(1), max_len=30) if lang_m else "开源项目"
 
         today_m = re.search(r"([\d,]+)\s+stars\s+today", art, flags=re.I)
         stars_today_int = int(today_m.group(1).replace(",", "")) if today_m else 0
@@ -200,6 +233,8 @@ def generate_via_rss(date_str: str) -> str:
                 if t_key in seen_titles:
                     continue
                 seen_titles.add(t_key)
+                item["title"] = translate_to_zh(item["title"])
+                item["summary"] = translate_to_zh(item["summary"])
                 item["source_label"] = source_label
                 buckets[cid].append(item)
                 if len(buckets[cid]) >= 3:
@@ -275,7 +310,8 @@ def generate_via_gemini(date_str: str) -> str:
       * 权威出处：媒体名称（`官网域名`）
    ```
    （信息差精选板块在 `* 权威出处：` 前多加一行 `* **为什么值得关注**：一句话说明`。）
-4. **严禁**输出任何 `vertexaisearch.cloud.google.com/grounding-api-redirect/` 超长跳转中转链接；严禁编造 URL 或 Star 数字；总字数控制在 2,200–3,200 字，直接输出 Markdown 正文，不要包裹在额外代码块里。"""
+4. **全中文强制要求**：所有板块的新闻标题、摘要、点评以及 GitHub 热门项目简介必须 **100% 使用自然流畅的简体中文**（仅保留 GitHub 仓库名 `owner/repo`、机构缩写和英文专有名词，禁止出现整句英文标题或英文段落）。
+5. **严禁**输出任何 `vertexaisearch.cloud.google.com/grounding-api-redirect/` 超长跳转中转链接；严禁编造 URL 或 Star 数字；总字数控制在 2,200–3,200 字，直接输出 Markdown 正文，不要包裹在额外代码块里。"""
 
     client = genai.Client()
     interaction = client.interactions.create(
