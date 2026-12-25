@@ -5,7 +5,7 @@ on:
   repository_dispatch:
     types: [muse-briefing]
 
-  # 2. 直接推送 Muse 文件或修改 PWA 前端时自动触发部署
+  # 2. 直接推送 Muse 文件、修改 PWA 前端或工作流时自动触发部署
   push:
     branches: [main]
     paths:
@@ -15,6 +15,7 @@ on:
       - 'public/app.js'
       - 'public/manifest.json'
       - 'public/sw.js'
+      - '.github/workflows/daily-briefing.yml'
 
   # 3. 每天北京时间 08:25（UTC 00:25）定时兜底运行
   schedule:
@@ -43,11 +44,10 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  build:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+    outputs:
+      target_date: ${{ steps.muse_ingest.outputs.date }}
 
     steps:
       - name: Checkout repository
@@ -119,21 +119,37 @@ jobs:
           fi
 
       - name: Configure GitHub Pages
-        uses: actions/configure-pages@v5
+        uses: actions/configure-pages@v6
 
       - name: Upload PWA artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v5
         with:
           path: public
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
       - name: Deploy PWA to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+
+      - name: Checkout latest data for notification
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            public/data
+            scripts/notify_pushplus.py
 
       - name: Send PushPlus WeChat notification (optional)
         env:
           PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
           PWA_URL: ${{ steps.deployment.outputs.page_url }}
-          TARGET_DATE: ${{ steps.muse_ingest.outputs.date }}
+          TARGET_DATE: ${{ needs.build.outputs.target_date }}
         run: |
           python scripts/notify_pushplus.py --date "${TARGET_DATE}" --data-dir public/data --pwa-url "${PWA_URL}"
