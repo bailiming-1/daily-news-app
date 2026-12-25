@@ -1,0 +1,3 @@
+# 仅在配置了 GEMINI_API_KEY 时用于云端 AI 深度联网汇总；
+# 未配置 Key 时自动运行纯 Python 标准库的零 Key 免费模式（RSS + GitHub Trending），无需安装依赖。
+google-genai>=3.5.0

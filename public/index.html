@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F5C63" id="metaThemeColor" />
+  <meta name="description" content="反重力 × Muse 情报早报：双源聚合、共振高亮的现代数字早报 PWA" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="每日早报" />
+  <title>反重力 × Muse 情报早报</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./styles.css" />
+  <script>
+    // 首屏无闪烁主题初始化
+    (function () {
+      try {
+        var saved = localStorage.getItem('daily_briefing_theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('metaThemeColor');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#111315' : '#0F5C63');
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- 顶部粘性导航栏 -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner container">
+      <div class="header-top">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">AM</div>
+          <div class="brand-text">
+            <h1 class="brand-title">反重力 × Muse 情报早报</h1>
+            <p class="brand-edition" id="brandEdition">Editorial Intelligence · 每日双源精选</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button
+            type="button"
+            class="icon-btn"
+            id="themeToggleBtn"
+            aria-label="切换浅色或深色主题"
+            title="切换浅色/深色主题"
+          >
+            <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
+            <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
+          </button>
+
+          <button type="button" class="primary-btn" id="openMuseModalBtn">
+            <span aria-hidden="true">+</span>
+            <span>融合 Muse</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="header-toolbar">
+        <div class="date-picker-wrap">
+          <label for="dateSelect" class="sr-only">选择早报日期</label>
+          <span class="date-icon" aria-hidden="true">📅</span>
+          <select id="dateSelect" class="date-select" aria-label="选择早报日期">
+            <option value="">加载日期中…</option>
+          </select>
+        </div>
+
+        <div class="source-status-pills" id="sourceStatusPills" aria-label="当日来源状态">
+          <!-- 动态渲染来源状态药丸 -->
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content container" id="mainContent">
+    <!-- 离线/静态提示横幅（按需显示） -->
+    <div class="notice-banner hidden" id="noticeBanner" role="status"></div>
+
+    <!-- 期号报头 + 双源统计概览 -->
+    <section class="masthead-section" id="mastheadSection" aria-label="当日情报概览">
+      <div class="masthead-meta">
+        <span class="masthead-kicker" id="mastheadDate">TODAY'S BRIEFING</span>
+        <span class="masthead-updated" id="mastheadUpdated"></span>
+      </div>
+      <h2 class="masthead-title" id="mastheadTitle">正在加载今日早报…</h2>
+
+      <div class="stats-grid" id="statsGrid">
+        <button type="button" class="stat-card" data-filter="all">
+          <span class="stat-label">今日情报</span>
+          <span class="stat-value" id="statTotal">--</span>
+        </button>
+        <button type="button" class="stat-card stat-card-resonance" data-filter="resonance">
+          <span class="stat-label">🔥 双源共振</span>
+          <span class="stat-value" id="statResonance">--</span>
+        </button>
+        <button type="button" class="stat-card stat-card-antigravity" data-filter="antigravity">
+          <span class="stat-label">🛰️ 反重力</span>
+          <span class="stat-value" id="statAntigravity">--</span>
+        </button>
+        <button type="button" class="stat-card stat-card-muse" data-filter="muse">
+          <span class="stat-label">🌟 Muse</span>
+          <span class="stat-value" id="statMuse">--</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 今日核心导读 Top 3 -->
+    <section class="highlights-section hidden" id="highlightsSection" aria-label="今日核心导读">
+      <div class="section-heading-row">
+        <h3 class="mini-heading">
+          <span class="heading-dot" aria-hidden="true"></span>
+          今日核心导读 Top 3
+        </h3>
+        <span class="heading-hint">点击直达对应板块</span>
+      </div>
+      <div class="highlights-list" id="highlightsList">
+        <!-- 动态渲染 3 条核心导读 -->
+      </div>
+    </section>
+
+    <!-- 筛选与板块导航条 -->
+    <section class="controls-bar" id="controlsBar" aria-label="来源筛选与板块导航">
+      <div class="filter-pills" id="sourceFilterBar" role="tablist" aria-label="按来源筛选">
+        <button type="button" class="filter-pill is-active" data-source="all" role="tab" aria-selected="true">
+          <span>全部</span>
+          <span class="pill-count" data-count-for="all">0</span>
+        </button>
+        <button type="button" class="filter-pill filter-pill-resonance" data-source="resonance" role="tab" aria-selected="false">
+          <span>🔥 双源共振</span>
+          <span class="pill-count" data-count-for="resonance">0</span>
+        </button>
+        <button type="button" class="filter-pill" data-source="antigravity" role="tab" aria-selected="false">
+          <span>🛰️ 反重力</span>
+          <span class="pill-count" data-count-for="antigravity">0</span>
+        </button>
+        <button type="button" class="filter-pill" data-source="muse" role="tab" aria-selected="false">
+          <span>🌟 Muse</span>
+          <span class="pill-count" data-count-for="muse">0</span>
+        </button>
+        <button type="button" class="filter-pill filter-pill-saved" data-source="saved" role="tab" aria-selected="false">
+          <span>⭐ 已收藏</span>
+          <span class="pill-count" data-count-for="saved">0</span>
+        </button>
+      </div>
+
+      <div class="section-tabs-wrap">
+        <nav class="section-tabs" id="sectionTabs" aria-label="板块切换">
+          <!-- 动态渲染「全部板块」与各 section 标签 -->
+        </nav>
+      </div>
+    </section>
+
+    <!-- 正文信息流 -->
+    <section class="feed-container" id="feedContainer" aria-live="polite">
+      <!-- 骨架屏（加载完成后替换） -->
+      <div class="skeleton-stack" aria-hidden="true">
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+        <div class="skeleton-card"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <p class="footer-copy">反重力 × Muse 情报早报 · 双源协同过滤 · 专注高信噪比决策情报</p>
+    <p class="footer-progress" id="footerProgress"></p>
+  </footer>
+
+  <!-- 融合 Muse 简报模态弹窗 -->
+  <div class="modal-backdrop hidden" id="museModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="museModalTitle">
+    <div class="modal-dialog" id="museModalDialog">
+      <div class="modal-header">
+        <div>
+          <span class="modal-kicker" id="museModalDateBadge">当前日期：--</span>
+          <h2 class="modal-title" id="museModalTitle">融合 Muse 每日推荐</h2>
+        </div>
+        <button type="button" class="modal-close-btn" id="closeMuseModalBtn" aria-label="关闭弹窗">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <p class="modal-desc">
+          粘贴 Muse 今日推荐的完整文本或要点列表。系统将自动与反重力早报进行去重比对，重合焦点自动升级为<strong>🔥 双源共振</strong>，独有洞察自动归类补充。
+        </p>
+
+        <div class="textarea-wrap">
+          <div class="textarea-toolbar">
+            <label for="museTextInput" class="textarea-label">Muse 简报正文</label>
+            <div class="textarea-meta">
+              <span id="museCharCount">0 字</span>
+              <button type="button" class="text-link-btn" id="clearMuseInputBtn">清空</button>
+            </div>
+          </div>
+          <textarea
+            id="museTextInput"
+            class="muse-textarea"
+            rows="9"
+            placeholder="请在此粘贴 Muse 今日推荐内容（支持 Markdown、编号列表、分段摘要及链接）..."
+          ></textarea>
+        </div>
+
+        <div class="modal-actions">
+          <button type="button" class="secondary-btn" id="cancelMuseModalBtn">取消</button>
+          <button type="button" class="primary-btn primary-btn-lg" id="submitMuseBtn">
+            <span class="btn-spinner hidden" id="submitMuseSpinner" aria-hidden="true"></span>
+            <span id="submitMuseLabel">立即融合</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="modal-footer-row">
+          <button type="button" class="danger-ghost-btn" id="resetMuseBtn">
+            重置本日 Muse 导入
+          </button>
+        </div>
+        <p class="inbox-tip">
+          💡 自动交接目录：可将 Muse 简报保存至 <code>inbox/muse/</code>，系统将自动读取并参与融合。
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast 通知容器 -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- 回到顶部悬浮按钮 -->
+  <button type="button" class="back-to-top hidden" id="backToTopBtn" aria-label="回到顶部" title="回到顶部">
+    ↑
+  </button>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

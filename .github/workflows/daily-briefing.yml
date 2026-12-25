@@ -1,0 +1,139 @@
+name: Daily Briefing & Muse Fusion
+
+on:
+  # 1. Muse 通过 HTTP POST (repository_dispatch) 即时触发
+  repository_dispatch:
+    types: [muse-briefing]
+
+  # 2. 直接推送 Muse 文件或修改 PWA 前端时自动触发部署
+  push:
+    branches: [main]
+    paths:
+      - 'inbox/muse/**'
+      - 'public/index.html'
+      - 'public/styles.css'
+      - 'public/app.js'
+      - 'public/manifest.json'
+      - 'public/sw.js'
+
+  # 3. 每天北京时间 08:25（UTC 00:25）定时兜底运行
+  schedule:
+    - cron: '25 0 * * *'
+
+  # 4. 支持在 GitHub Actions 页面手动一键运行
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '指定日期 YYYY-MM-DD（留空自动取今日北京时间）'
+        required: false
+        default: ''
+      force_regenerate:
+        description: '若当日早报已存在，是否强制重新生成'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: daily-briefing
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Gemini SDK when GEMINI_API_KEY is configured
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "${GEMINI_API_KEY:-}" ]; then
+            echo "检测到 GEMINI_API_KEY，安装官方 google-genai SDK..."
+            python -m pip install --quiet --upgrade "google-genai>=3.5.0"
+          else
+            echo "未配置 GEMINI_API_KEY，将使用零 Key 免费模式（公开权威 RSS + 实时 GitHub Trending）"
+          fi
+
+      - name: Save Muse dispatch payload & resolve target date
+        id: muse_ingest
+        env:
+          MUSE_PAYLOAD_JSON: ${{ toJson(github.event.client_payload) }}
+          INPUT_DATE: ${{ github.event.inputs.date }}
+        run: |
+          if [ "${{ github.event_name }}" = "repository_dispatch" ]; then
+            python scripts/save_dispatch_muse.py --inbox-dir inbox/muse
+          else
+            TARGET_DATE="${INPUT_DATE:-$(TZ=Asia/Shanghai date +%Y-%m-%d)}"
+            echo "date=${TARGET_DATE}" >> "$GITHUB_OUTPUT"
+            echo "has_muse=false" >> "$GITHUB_OUTPUT"
+            echo "Resolved target date: ${TARGET_DATE}"
+          fi
+
+      - name: Generate daily briefing archive
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
+          TARGET_DATE: ${{ steps.muse_ingest.outputs.date }}
+          FORCE_REGEN: ${{ github.event.inputs.force_regenerate || 'false' }}
+        run: |
+          EXTRA_ARGS=""
+          if [ "${FORCE_REGEN}" = "true" ]; then
+            EXTRA_ARGS="--force"
+          fi
+          python scripts/generate_daily_briefing.py --date "${TARGET_DATE}" --out-dir archive ${EXTRA_ARGS}
+
+      - name: Merge Antigravity & Muse briefings into PWA JSON
+        run: |
+          python scripts/merge_briefings.py --agy-dir archive --muse-dir inbox/muse --output-dir public/data
+
+      - name: Commit updated archives and PWA data
+        env:
+          TARGET_DATE: ${{ steps.muse_ingest.outputs.date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add archive inbox/muse public/data
+          if [ -n "$(git status --porcelain archive inbox/muse public/data)" ]; then
+            git commit -m "chore(briefing): update daily briefing ${TARGET_DATE} [skip ci]"
+            git pull --rebase origin main || true
+            git push origin HEAD:main
+          else
+            echo "无数据变更，跳过提交。"
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload PWA artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+      - name: Deploy PWA to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+      - name: Send PushPlus WeChat notification (optional)
+        env:
+          PUSHPLUS_TOKEN: ${{ secrets.PUSHPLUS_TOKEN }}
+          PWA_URL: ${{ steps.deployment.outputs.page_url }}
+          TARGET_DATE: ${{ steps.muse_ingest.outputs.date }}
+        run: |
+          python scripts/notify_pushplus.py --date "${TARGET_DATE}" --data-dir public/data --pwa-url "${PWA_URL}"

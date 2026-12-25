@@ -1,0 +1,27 @@
+{
+  "name": "反重力 × Muse 每日早报",
+  "short_name": "每日早报",
+  "description": "双源聚合、共振高亮的现代编辑部科技与商业情报早报",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F3EC",
+  "theme_color": "#0F5C63",
+  "lang": "zh-CN",
+  "categories": ["news", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

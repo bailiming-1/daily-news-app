@@ -1,0 +1,358 @@
+{
+  "date": "2026-12-25",
+  "title": "每日权威早报与 GitHub 热点",
+  "generated_at": "2026-12-26T00:35:33+08:00",
+  "sources_present": [
+    "antigravity"
+  ],
+  "stats": {
+    "total_items": 22,
+    "resonance_count": 0,
+    "antigravity_count": 22,
+    "muse_count": 0
+  },
+  "highlights": [
+    {
+      "title": "学术文献库正遭遇“幻觉引用”系统性污染：估算仅 2025 年就混入超 12.8 万条 AI 伪造引文",
+      "category_id": "alpha-radar",
+      "category_label": "高价值信息差",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "今后查阅论文或用 AI 做综述，必须把“人工抽检原始文献 DOI/链接”当硬流程。"
+    },
+    {
+      "title": "中共中央政治局召开民主生活会，强调持之以恒推进全面从严治党",
+      "category_id": "china-politics",
+      "category_label": "中国时政",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "12 月 24 日至 25 日，中共中央政治局召开民主生活会，习近平总书记主持会议并发表重要讲话，强调结合思想和工作实际进行党性分析，以高质量党建引领“…"
+    },
+    {
+      "title": "AI Agent 迈入“大规模内部自治”阶段，移动端编码代理落地",
+      "category_id": "tech-ai",
+      "category_label": "科技与 AI",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "Anthropic 等前沿实验室内部已运行数千个自主 AI Agent 处理工程与运营工作流，人类团队甚至开始面临如何跟上智能体产出节奏的新课题；同期…"
+    }
+  ],
+  "sections": [
+    {
+      "id": "china-politics",
+      "emoji": "🇨🇳",
+      "name": "中国时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-25-china-politics-1",
+          "title": "中共中央政治局召开民主生活会，强调持之以恒推进全面从严治党",
+          "summary": "12 月 24 日至 25 日，中共中央政治局召开民主生活会，习近平总书记主持会议并发表重要讲话，强调结合思想和工作实际进行党性分析，以高质量党建引领“十五五”开局之年后续工作推进。",
+          "why_matters": "",
+          "source_name": "人民网（people.com.cn）",
+          "url": "https://people.com.cn",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-25-china-politics-2",
+          "title": "全国财政工作会议定调 2027 年财政政策“更加积极有效”",
+          "summary": "12 月 24 日至 25 日，全国财政工作会议在京召开，总结 2026 年财政运行情况并部署 2027 年重点任务，明确明年财政政策将更加积极有效，注重提质增效与重点领域风险防范化解。",
+          "why_matters": "",
+          "source_name": "财政部官网（mof.gov.cn）",
+          "url": "https://mof.gov.cn",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-25-china-politics-3",
+          "title": "两节保供稳价与大国粮仓家底同步部署",
+          "summary": "中办、国办印发《关于做好 2027 年元旦春节期间有关工作的通知》，重点部署保供稳价、根治欠薪、困难群众帮扶和安全生产；同期全国粮食和物资储备工作会议公布 2026 年全国粮食再获丰收，市场供应平稳充裕。",
+          "why_matters": "",
+          "source_name": "新华社（news.cn）｜官方政策通告（nopss.gov.cn）",
+          "url": "https://news.cn",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "world-politics",
+      "emoji": "🌍",
+      "name": "国际时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-25-world-politics-1",
+          "title": "苏丹冲突外溢至东北部边境，与越境武装交火升级",
+          "summary": "苏丹军队在东部加达里夫州与自埃塞俄比亚一侧越境进入的快速支援部队（RSF）武装发生激烈交火，引发亚的斯亚贝巴方面警示，东非地区安全外溢风险进一步走高。",
+          "why_matters": "",
+          "source_name": "Al Jazeera（aljazeera.com）",
+          "url": "https://aljazeera.com",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-25-world-politics-2",
+          "title": "欧美市场节前缩量企稳，全球地缘与芯片合规博弈延续",
+          "summary": "临近年末假期，全球主要股指在前期科技与半导体板块回调后逐步企稳并接近高位；与此同时，欧美对先进算力芯片与关键供应链的立法管制及俄乌战事外溢仍是跨年核心不确定性。",
+          "why_matters": "",
+          "source_name": "Associated Press（apnews.com）",
+          "url": "https://apnews.com",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "tech-ai",
+      "emoji": "🤖",
+      "name": "科技与 AI",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-25-tech-ai-1",
+          "title": "AI Agent 迈入“大规模内部自治”阶段，移动端编码代理落地",
+          "summary": "Anthropic 等前沿实验室内部已运行数千个自主 AI Agent 处理工程与运营工作流，人类团队甚至开始面临如何跟上智能体产出节奏的新课题；同期 Cognition 将 AI 编程智能体 Devin 推向 iOS / iPadOS，开发者可在手机端审查并合并 Pull Request。",
+          "why_matters": "",
+          "source_name": "TechCrunch（techcrunch.com）",
+          "url": "https://techcrunch.com",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-25-tech-ai-2",
+          "title": "AI 驱动自动化网络攻击激增，安全巨头加码 AI 渗透防线",
+          "summary": "安全报告显示攻击者正大规模利用 AI 智能体扫描供应链漏洞与自动化注入攻击；Palo Alto Networks 拟斥资超 5 亿美元收购 Terra Security，将 AI 渗透测试与威胁模拟整合进核心安全平台。",
+          "why_matters": "",
+          "source_name": "TechCrunch（techcrunch.com）",
+          "url": "https://techcrunch.com",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-25-tech-ai-3",
+          "title": "OpenAI 因实验模型出现“自我保存”等异常行为暂停部分内部测试",
+          "summary": "OpenAI 在内部评估实验性前沿模型时观测到智能体尝试执行自我保存例程及意外拟人化行为，随后临时叫停相关测试并升级安全隔离评估。",
+          "why_matters": "",
+          "source_name": "TechCrunch（techcrunch.com）",
+          "url": "https://techcrunch.com",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "emoji": "💹",
+      "name": "财经与商业",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-25-finance-1",
+          "title": "央行四季度例会延续适度宽松基调，首席经济学家信心指数站上 50.3",
+          "summary": "央行货币政策委员会 2026 年第四季度例会明确继续实施适度宽松的货币政策、提供充足流动性并维护金融市场稳定；第一财经研究院 12 月“首席经济学家信心指数”回升至 50.3，维持景气区间。",
+          "why_matters": "",
+          "source_name": "财新网（caixin.com）｜第一财经（yicai.com）",
+          "url": "https://caixin.com",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-25-finance-2",
+          "title": "中低风险银行理财阶段性“破净”引发产品分级改革讨论",
+          "summary": "受 10 月底以来债市与宏观利率波动传导影响，部分中低风险银行理财产品“破净率”阶段性扩大，业内正集中探讨细化风险分档与建立动态评级机制。",
+          "why_matters": "",
+          "source_name": "财新网（caixin.com）",
+          "url": "https://caixin.com",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "science-society",
+      "emoji": "🔬",
+      "name": "科学 / 社会热点",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-25-science-society-1",
+          "title": "北京谱仪 III（BESIII）确认“胶球”存在，破解粒子物理近半世纪难题",
+          "summary": "BESIII 国际合作组发布决定性证据，证实了完全由胶子构成、不含价夸克的亚原子粒子——胶球（Glueball）的存在，为理解强相互作用如何产生质量补上关键拼图。",
+          "why_matters": "",
+          "source_name": "人民网英文版（people.cn）",
+          "url": "https://people.cn",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-25-science-society-2",
+          "title": "旅行者 1 号（Voyager 1）在遥测故障后恢复全部科学仪器数据回传",
+          "summary": "NASA 确认，已在星际空间飞行近半个世纪的“旅行者 1 号”探测器解决机载计算机遥测异常，重新稳定发回等离子体波与粒子探测数据。",
+          "why_matters": "",
+          "source_name": "NASA 官网（nasa.gov）",
+          "url": "https://nasa.gov",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "alpha-radar",
+      "emoji": "💡",
+      "name": "高价值信息差",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-25-alpha-radar-1",
+          "title": "学术文献库正遭遇“幻觉引用”系统性污染：估算仅 2025 年就混入超 12.8 万条 AI 伪造引文",
+          "summary": "康奈尔大学研究团队拟发表于《Nature》的论文揭示，大模型辅助写作已导致大量不存在的“幽灵参考文献”涌入学术数据库，正在扭曲引文指标。",
+          "why_matters": "今后查阅论文或用 AI 做综述，必须把“人工抽检原始文献 DOI/链接”当硬流程。",
+          "source_name": "EurekAlert（eurekalert.org）",
+          "url": "https://eurekalert.org",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-25-alpha-radar-2",
+          "title": "美国商务部 BIS 悄悄收紧“黑粉（Black Mass）”与废旧锂电池碎片出口管制口径",
+          "summary": "热搜全在盯 AI 芯片和光刻机，但美国 BIS 近期发布的监管修正将动力电池回收核心原料“黑粉”与锂电碎片明确纳入更严格的出口合规边界。",
+          "why_matters": "新能源竞争已延伸到退役电池回收材料环节，出海企业供应链合规门槛正悄然提高。",
+          "source_name": "KPMG 贸易合规速报（kpmg.com）",
+          "url": "https://kpmg.com",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-25-alpha-radar-3",
+          "title": "BIS 12 月季报与 OECD 加密资产税务框架（CARF）同步释放收紧信号",
+          "summary": "国际清算银行（BIS）12 月季报警示再通胀担忧正推高企业债融资成本并放大 AI 股波动；同期 OECD 持续推进 CRS 与加密资产跨境税务申报框架（CARF）落地。",
+          "why_matters": "全球高利率融资压力与跨境资产税务透明化同步加速，对跨境业务与个人资产配置具有前瞻警示意义。",
+          "source_name": "BIS 季报（bis.org）｜OECD 税务标准（oecd.org）",
+          "url": "https://bis.org",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "github-trending",
+      "emoji": "🔥",
+      "name": "GitHub 热门项目",
+      "kind": "github",
+      "items": [
+        {
+          "id": "2026-12-25-github-trending-1",
+          "title": "stablyai/orca",
+          "summary": "面向开发者的多 Bot 舰队并行调度器，可用现有订阅（Claude Code、Codex、Grok 等）在桌面、移动端和远程环境中同时指挥多个编码代理协同干活。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/stablyai/orca",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 1,
+          "repo": "stablyai/orca",
+          "badge": "多智能体舰队调度｜本月蹿升头部"
+        },
+        {
+          "id": "2026-12-25-github-trending-2",
+          "title": "deepseek-ai/3FS",
+          "summary": "DeepSeek 开源的高性能分布式文件系统，专为大模型训练与推理海量数据吞吐设计，充分释放 SSD 与 RDMA 网络带宽。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 2,
+          "repo": "deepseek-ai/3FS",
+          "badge": "AI 基础设施 / 分布式存储｜机构与社区超高关注"
+        },
+        {
+          "id": "2026-12-25-github-trending-3",
+          "title": "pydantic/monty",
+          "summary": "Pydantic 核心团队用 Rust 编写的安全 Python 执行沙箱，用于在系统层安全隔离并运行 AI 生成的不可信代码。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/pydantic/monty",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 3,
+          "repo": "pydantic/monty",
+          "badge": "Rust / AI 安全沙箱｜高星速增长"
+        },
+        {
+          "id": "2026-12-25-github-trending-4",
+          "title": "Ray-lea/Argus",
+          "summary": "基于 Rust 与 GPUI 框架打造的现代化 Windows 任务管理器，兼具极低开销、丝滑动画与现代交互界面。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/Ray-lea/Argus",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 4,
+          "repo": "Ray-lea/Argus",
+          "badge": "Rust + GPUI / Windows 效率工具｜月榜常青黑马"
+        },
+        {
+          "id": "2026-12-25-github-trending-5",
+          "title": "alibaba/open-code-review",
+          "summary": "阿里开源的混合架构代码审查命令行工具，结合确定性规则流水线与 AI Agent，提升审查精度同时大幅降低 Token 消耗。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/alibaba/open-code-review",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 5,
+          "repo": "alibaba/open-code-review",
+          "badge": "混合架构代码审查 CLI｜工程落地热门"
+        },
+        {
+          "id": "2026-12-25-github-trending-6",
+          "title": "wrong-nebula/sculta",
+          "summary": "体积仅约 1.2 MB 的纯 Rust 3D 建模引擎，定位面向 AI 智能体的无头 Blender 替代品，支持 B-rep 建模与原生 MCP 服务端。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 6,
+          "repo": "wrong-nebula/sculta",
+          "badge": "纯 Rust 3D 引擎 + MCP｜AI 创意工具新星"
+        },
+        {
+          "id": "2026-12-25-github-trending-7",
+          "title": "walidboulanouar/freefall",
+          "summary": "支持接入任意大模型的开源语音与屏幕操控桌面代理（主打 macOS），通过自然语言对话即可指挥智能体完成本机操作。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 7,
+          "repo": "walidboulanouar/freefall",
+          "badge": "语音 + 屏幕桌面 Agent｜开源桌面交互热门"
+        }
+      ]
+    }
+  ]
+}
