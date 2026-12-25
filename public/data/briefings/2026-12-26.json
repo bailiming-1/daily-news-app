@@ -1,0 +1,353 @@
+{
+  "date": "2026-12-26",
+  "title": "每日权威早报与 GitHub 热点",
+  "generated_at": "2026-12-26T00:41:33+08:00",
+  "sources_present": [
+    "antigravity"
+  ],
+  "stats": {
+    "total_items": 22,
+    "resonance_count": 0,
+    "antigravity_count": 22,
+    "muse_count": 0
+  },
+  "highlights": [
+    {
+      "title": "中国证监会与央行等将谋划出台更多增量政策",
+      "category_id": "china-politics",
+      "category_label": "中国时政",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要…"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "category_id": "tech-ai",
+      "category_label": "科技与 AI",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "These AI agents strayed so far off task that they ended up with a polyamorou…"
+    },
+    {
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "category_id": "finance",
+      "category_label": "财经与商业",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the…"
+    }
+  ],
+  "sections": [
+    {
+      "id": "china-politics",
+      "emoji": "🇨🇳",
+      "name": "中国时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-26-china-politics-1",
+          "title": "中国证监会与央行等将谋划出台更多增量政策",
+          "summary": "中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要负责人，就进一步完善资本市场稳市机制、持续深化资本市场投融资综合改革等进行了深入交流。下一步，各方将谋划出台更多增量政策。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-china-politics-2",
+          "title": "国家邮政局对中通快递开展行政约谈",
+          "summary": "中新网12月25日电 据国家邮政局网站消息，12月25日，国家邮政局就相关中通快递经营机构存在协议客户安全管理不严格、虚构寄递流程信息等问题，约谈中通快递股份有限公司，要求该公司迅速排查整改问题隐患，健全寄递流程信息管控措施，切实保障消费者合法权益。中通快递股份有限公司表示，严格落实监管要求，认真整改存在问题，提升合规经营能力。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754934.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-china-politics-3",
+          "title": "商务部：2026年1-11月全国吸收外资6616.3亿元人民币",
+          "summary": "中新网12月25日电 据商务部网站消息，2026年1-11月，全国新设立外商投资企业59851家，同比下降2.2%；实际使用外资金额6616.3亿元人民币，同比下降4.6%。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754852.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "world-politics",
+      "emoji": "🌍",
+      "name": "国际时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-26-world-politics-1",
+          "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+          "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+          "why_matters": "",
+          "source_name": "BBC World (bbc.co.uk)",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-world-politics-2",
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+          "why_matters": "",
+          "source_name": "BBC World (bbc.co.uk)",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-world-politics-3",
+          "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+          "summary": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+          "why_matters": "",
+          "source_name": "NPR World (npr.org)",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "tech-ai",
+      "emoji": "🤖",
+      "name": "科技与 AI",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-26-tech-ai-1",
+          "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+          "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and…",
+          "why_matters": "",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-tech-ai-2",
+          "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+          "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+          "why_matters": "",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-tech-ai-3",
+          "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+          "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his…",
+          "why_matters": "",
+          "source_name": "The Verge (theverge.com)",
+          "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "emoji": "💹",
+      "name": "财经与商业",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-26-finance-1",
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+          "why_matters": "",
+          "source_name": "BBC Business (bbc.co.uk)",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-finance-2",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+          "why_matters": "",
+          "source_name": "BBC Business (bbc.co.uk)",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-finance-3",
+          "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+          "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+          "why_matters": "",
+          "source_name": "CNBC World (cnbc.com)",
+          "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "science-society",
+      "emoji": "🔬",
+      "name": "科学 / 社会热点",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-26-science-society-1",
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. Surprisingly, the chatbot was most persuasive when people thought they we…",
+          "why_matters": "",
+          "source_name": "ScienceDaily (sciencedaily.com)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-science-society-2",
+          "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+          "summary": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemica…",
+          "why_matters": "",
+          "source_name": "ScienceDaily (sciencedaily.com)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "github-trending",
+      "emoji": "🔥",
+      "name": "GitHub 热门项目",
+      "kind": "github",
+      "items": [
+        {
+          "id": "2026-12-26-github-trending-1",
+          "title": "ccch1mneyyy/dsh-Go",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/ccch1mneyyy/dsh-Go",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 1,
+          "repo": "ccch1mneyyy/dsh-Go",
+          "badge": "Dart｜今日 +2,386 Stars"
+        },
+        {
+          "id": "2026-12-26-github-trending-2",
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "summary": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 2,
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "badge": "Python｜今日 +1,963 Stars"
+        },
+        {
+          "id": "2026-12-26-github-trending-3",
+          "title": "kalil0321/reverse-api-engineer",
+          "summary": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 3,
+          "repo": "kalil0321/reverse-api-engineer",
+          "badge": "Python｜今日 +1,522 Stars"
+        },
+        {
+          "id": "2026-12-26-github-trending-4",
+          "title": "pingdotgg/t3code",
+          "summary": "The best way to control Claude Code, Codex and more from any computer or phone",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/pingdotgg/t3code",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 4,
+          "repo": "pingdotgg/t3code",
+          "badge": "TypeScript｜今日 +1,283 Stars"
+        },
+        {
+          "id": "2026-12-26-github-trending-5",
+          "title": "google-gemini/demolab",
+          "summary": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/google-gemini/demolab",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 5,
+          "repo": "google-gemini/demolab",
+          "badge": "JavaScript｜今日 +882 Stars"
+        },
+        {
+          "id": "2026-12-26-github-trending-6",
+          "title": "alibaba/open-code-review",
+          "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-l…",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/alibaba/open-code-review",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 6,
+          "repo": "alibaba/open-code-review",
+          "badge": "Go｜今日 +455 Stars"
+        },
+        {
+          "id": "2026-12-26-github-trending-7",
+          "title": "armanlife/arman-vpn-client",
+          "summary": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/armanlife/arman-vpn-client",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 7,
+          "repo": "armanlife/arman-vpn-client",
+          "badge": "Go｜今日 +396 Stars"
+        },
+        {
+          "id": "2026-12-26-github-trending-8",
+          "title": "thesysdev/openui",
+          "summary": "The Open Standard for Generative UI",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/thesysdev/openui",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 8,
+          "repo": "thesysdev/openui",
+          "badge": "TypeScript｜今日 +301 Stars"
+        }
+      ]
+    }
+  ]
+}
