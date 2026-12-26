@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-26T09:30:34+08:00",
+  "updated_at": "2026-12-26T10:19:52+08:00",
   "latest_date": "2026-12-26",
   "dates": [
     {
       "date": "2026-12-26",
       "title": "每日权威早报与 GitHub 热点",
-      "total_items": 22,
-      "resonance_count": 0,
+      "total_items": 36,
+      "resonance_count": 2,
       "sources": [
-        "antigravity"
+        "antigravity",
+        "muse"
       ]
     },
     {

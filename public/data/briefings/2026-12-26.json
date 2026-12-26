@@ -1,23 +1,31 @@
 {
   "date": "2026-12-26",
   "title": "每日权威早报与 GitHub 热点",
-  "generated_at": "2026-12-26T09:30:34+08:00",
+  "generated_at": "2026-12-26T10:19:52+08:00",
   "sources_present": [
-    "antigravity"
+    "antigravity",
+    "muse"
   ],
   "stats": {
-    "total_items": 22,
-    "resonance_count": 0,
-    "antigravity_count": 22,
-    "muse_count": 0
+    "total_items": 36,
+    "resonance_count": 2,
+    "antigravity_count": 20,
+    "muse_count": 14
   },
   "highlights": [
     {
       "title": "中国证监会与央行等将谋划出台更多增量政策",
       "category_id": "china-politics",
       "category_label": "中国时政",
-      "source_tag": "🛰️ 反重力精选",
-      "reason": "中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要…"
+      "source_tag": "🔥 双源共振",
+      "reason": "双源共同聚焦：中新社北京12月25日电 (记者 陈康亮)据中国证监会25日消息，中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与其主要…"
+    },
+    {
+      "title": "财经老王丨明年，国家的钱要怎么花？",
+      "category_id": "finance",
+      "category_label": "财经与商业",
+      "source_tag": "🔥 双源共振",
+      "reason": "双源共同聚焦：全国财政工作会议今天闭幕，2027年，我国将实施更加积极有效的财政政策。老王在会上注意到，明年国家的钱怎么花，一头连着大家挣钱的机会，一头连着家庭的生活…"
     },
     {
       "title": "为 OpenAI 的反资本主义诗人 AI 代理辩护",
@@ -25,13 +33,6 @@
       "category_label": "科技与 AI",
       "source_tag": "🛰️ 反重力精选",
       "reason": "这些人工智能代理偏离了任务太远，以至于他们最终以一场多角恋的电子游戏婚礼告终，但我不禁为他们优先考虑艺术和友谊而不是工作而感到高兴……"
-    },
-    {
-      "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
-      "category_id": "finance",
-      "category_label": "财经与商业",
-      "source_tag": "🛰️ 反重力精选",
-      "reason": "市场监管总局日前发布数据，截至2026年12月15日，我国消费品品种总量超2.6亿。"
     }
   ],
   "sections": [
@@ -48,9 +49,9 @@
           "why_matters": "",
           "source_name": "中国新闻网 (chinanews.com.cn)",
           "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
-          "origin": "antigravity",
-          "origin_label": "🛰️ 反重力精选",
-          "muse_note": ""
+          "origin": "resonance",
+          "origin_label": "🔥 双源共振",
+          "muse_note": "潘功胜与吴清会谈，探讨完善资本市场稳市机制：12月24日，中国人民银行行长潘功胜与中国证监会主席吴清举行会谈。双方深入讨论用好支持资本市场两项工具、进一步优化中央汇金公司类“平准基金”功能、提供充足流动性保障、完善资本市场稳市机制等议题。（来源：新浪财经）"
         },
         {
           "id": "2026-12-26-china-politics-2",
@@ -72,6 +73,61 @@
           "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754852.shtml",
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-china-politics-muse-1",
+          "title": "人工智能法草案12月28日起提请全国人大常委会首次审议",
+          "summary": "十四届全国人大常委会第二十六次会议将于12月28日至31日在北京举行，建议议程包括审议国务院关于提请审议人工智能法草案的议案。这是人工智能法草案首次摆上全国人大常委会会议桌，草案文本尚未公布。（来源：香港商报）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.hkcd.com/hkcdweb/content/2026/12/24/content_8792258.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-china-politics-muse-7",
+          "title": "中共中央政治局召开民主生活会，习近平主持并发表重要讲话",
+          "summary": "中共中央政治局于12月24日至25日召开民主生活会，中共中央总书记习近平主持会议并发表重要讲话。会议听取2026年中央政治局贯彻执行中央八项规定情况等报告，习近平指出明年将召开党的二十一大，要求中央政治局同志履职尽责、担当作为。（来源：中国网（新华网））",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "http://news.china.com.cn/2026-12/25/content_118828337.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-china-politics-muse-8",
+          "title": "七部门推出30项举措“法治护航民营经济”",
+          "summary": "记者12月24日从国家发展改革委获悉，国家发展改革委等七部门近日联合印发通知，实施“法治护航民营经济”行动。通知围绕保障公平竞争、规范涉企执法、依法保护合法权益等七个方面提出30项针对性务实举措。（来源：新华网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.news.cn/fortune/20261224/c0974d0e34604c5a82f6b9faa44dcbe2/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-china-politics-muse-9",
+          "title": "今年我国粮食收购预计保持4亿吨水平，秋粮收购进度过半",
+          "summary": "国家粮食和物资储备局12月24日表示，当前秋粮收购有序推进、进度过半，预计全年粮食收购量保持在4亿吨水平。截至目前各类市场主体累计收购秋粮2亿吨，其中稻谷8100万吨、玉米1.12亿吨、大豆700万吨。（来源：新浪财经（中新网））",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/roll/2026-12-24/doc-inkffwuf7506696.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-china-politics-muse-10",
+          "title": "京冀首条跨省域地铁北京22号线12月26日开通试运营",
+          "summary": "12月26日起，京冀首条跨省域城市轨道交通线路——北京地铁22号线（红庙—平谷）开通试运营。开通后北京城市轨道交通运营里程增至987公里、运营线路达31条，叠加市郊铁路370公里，北京轨道交通总里程达1357公里。（来源：首都之窗）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261225_5016682.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
           "muse_note": ""
         }
       ]
@@ -114,6 +170,28 @@
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
           "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-world-politics-muse-12",
+          "title": "特朗普称两周内决定是否对古巴动武，中方呼吁停止武力威胁",
+          "summary": "美国总统特朗普12月24日称将在未来两周内决定是否有必要对古巴采取军事行动。中国外交部发言人郭嘉昆12月25日表示，使用武力或以武力相威胁严重违反《联合国宪章》，中方坚决反对，呼吁美方立即停止对古巴的武力威胁和封锁制裁。（来源：联合早报）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261225-10205137",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-world-politics-muse-13",
+          "title": "日本同意五年支付创纪录1.66万亿日元驻日美军费用",
+          "summary": "日本政府12月25日宣布，2027至2031财年将为驻日美军支付创纪录的1.66万亿日元（约102.5亿美元），较此前五年约1.1万亿日元增加逾五成。日本外相茂木敏充称，此举旨在维持美军在日稳定存在并加强日美同盟威慑与应对能力。（来源：Al Jazeera）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.aljazeera.com/amp/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
         }
       ]
     },
@@ -155,6 +233,50 @@
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
           "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-tech-ai-muse-2",
+          "title": "神舟二十四号任务满一个月，朱杨柱连续驻留215天破纪录",
+          "summary": "12月25日，航天员汤洪波、武毅进驻中国空间站满30天，朱杨柱正在执行我国首次一年期在轨驻留试验。神舟二十四号任务计划开展90项实验和试验，朱杨柱连续驻留已达215天，打破此前中国航天员连续210天在轨纪录。（来源：央视网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://tv.cctv.com/2026/12/25/VIDEyIIHtIgzvUSfpa942i14261225.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-tech-ai-muse-3",
+          "title": "荷兰法院裁定Meta立即停售带摄像头智能眼镜",
+          "summary": "12月24日，阿姆斯特丹地方法院裁定Meta立即停止在荷兰销售其智能眼镜，并禁止处理荷兰居民录制影像或用于训练人工智能模型。法院认为眼镜设计隐蔽、录制提示灯效果有限；如不遵守，自2027年1月18日起每天罚款10万欧元，上限1000万欧元，Meta表示将上诉。（来源：Reuters（经GMA转载））",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.gmanetwork.com/news/scitech/technology/1013652/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-in-the-netherlands/story/?amp",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-tech-ai-muse-4",
+          "title": "腾讯发布并开源多模态模型Hy4.1 flash",
+          "summary": "12月24日，腾讯发布并开源新一代多模态模型Hy4.1 flash，总参数量2200亿、每Token激活约120亿参数，支持100万Token上下文。其价格与前代保持一致，每百万Token输入0.5元、输出2元，并已接入WorkBuddy、元宝等产品。（来源：网易订阅（智东西））",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.163.com/dy/article/LF056EM8051180F7.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-tech-ai-muse-14",
+          "title": "教皇利奥十四世圣诞讲话警示人工智能风险",
+          "summary": "教皇利奥十四世12月25日在圣诞讲话中警示人工智能带来的风险，批评将经济利益置于人类之上、试图支配人类的倾向。他表示，技术进步只有在以人为发展标准时才值得追求。（来源：Reuters）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/jp/world/europe/7VXIQ4PNOFLADHBCPN4W4PVZG4-2026-12-25/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
         }
       ]
     },
@@ -165,23 +287,23 @@
       "kind": "news",
       "items": [
         {
-          "id": "2026-12-26-finance-1",
-          "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
-          "summary": "市场监管总局日前发布数据，截至2026年12月15日，我国消费品品种总量超2.6亿。",
-          "why_matters": "",
-          "source_name": "中国新闻网财经 (chinanews.com.cn)",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml",
-          "origin": "antigravity",
-          "origin_label": "🛰️ 反重力精选",
-          "muse_note": ""
-        },
-        {
           "id": "2026-12-26-finance-2",
           "title": "财经老王丨明年，国家的钱要怎么花？",
           "summary": "全国财政工作会议今天闭幕，2027年，我国将实施更加积极有效的财政政策。老王在会上注意到，明年国家的钱怎么花，一头连着大家挣钱的机会，一头连着家庭的生活开支。",
           "why_matters": "",
           "source_name": "中国新闻网财经 (chinanews.com.cn)",
           "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755102.shtml",
+          "origin": "resonance",
+          "origin_label": "🔥 双源共振",
+          "muse_note": "全国财政工作会议定调2027年扩大支出规模：12月24日至25日，全国财政工作会议在北京召开，财政部部长蓝佛安作工作报告。会议提出2027年财政政策更加积极有效，要扩大支出规模、合理分配新增地方政府债务限额，并优化支出结构，倾斜支持惠民生、保安全、增后劲等重点领域。（来源：凤凰网财经）"
+        },
+        {
+          "id": "2026-12-26-finance-1",
+          "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
+          "summary": "市场监管总局日前发布数据，截至2026年12月15日，我国消费品品种总量超2.6亿。",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml",
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
           "muse_note": ""
@@ -195,6 +317,28 @@
           "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-finance-muse-5",
+          "title": "A股12月25日普跌，沪指跌0.72%报3557.74点",
+          "summary": "12月25日A股三大指数集体回调，沪指跌0.72%报3557.74点，深证成指跌1.60%报10310.05点，创业板指跌2.18%报2189.33点。盘面上保险、银行、稀土永磁涨幅居前，AI漫剧、算力硬件、半导体方向跌幅居前，下跌个股超4700只。（来源：新浪财经）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfivmi7104743.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-26-finance-muse-6",
+          "title": "央行：继续实施适度宽松货币政策，保持流动性充裕",
+          "summary": "中国人民银行12月25日发布消息称，货币政策委员会近日召开2026年第四季度例会，研究下阶段货币政策主要思路。会议提出继续实施适度宽松的货币政策，综合运用政策利率、存款准备金率、公开市场操作等工具保持流动性充裕，并推动货币政策操作框架改革完善。（来源：新华网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.news.cn/fortune/20261225/3d817065521d4557969e520379e2f730/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
           "muse_note": ""
         }
       ]
@@ -346,6 +490,25 @@
           "rank": 8,
           "repo": "thesysdev/openui",
           "badge": "TypeScript｜今日 +301 Stars"
+        }
+      ]
+    },
+    {
+      "id": "muse-picks",
+      "emoji": "🌟",
+      "name": "Muse 独家精选",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-26-muse-picks-muse-11",
+          "title": "芬兰称击落物体极可能是俄罗斯Kh-101巡航导弹",
+          "summary": "芬兰总统斯图布12月25日表示，芬兰空军两天前在芬兰领空击落的物体极可能是一枚载有炸药的俄罗斯Kh-101巡航导弹。他称暂无理由认为这是针对芬兰的蓄意行为，芬兰未面临直接军事威胁，但事件非常严重且罕见。（来源：Channel News Asia）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.channelnewsasia.com/world/finland-russian-cruise-missile-airspace-violation-6736951",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
         }
       ]
     }
