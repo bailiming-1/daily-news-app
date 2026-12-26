@@ -43,6 +43,9 @@
     statResonance: document.getElementById('statResonance'),
     statAntigravity: document.getElementById('statAntigravity'),
     statMuse: document.getElementById('statMuse'),
+    executiveBriefCard: document.getElementById('executiveBriefCard'),
+    executiveBriefModel: document.getElementById('executiveBriefModel'),
+    executiveBriefText: document.getElementById('executiveBriefText'),
     highlightsSection: document.getElementById('highlightsSection'),
     highlightsList: document.getElementById('highlightsList'),
     sourceFilterBar: document.getElementById('sourceFilterBar'),
@@ -378,6 +381,8 @@
       date: (raw && raw.date) || state.currentDate || '',
       title: (raw && raw.title) || `${(raw && raw.date) || ''} 每日情报早报`,
       generated_at: (raw && raw.generated_at) || '',
+      executive_brief: (raw && raw.executive_brief) || '',
+      ai_refined_by: (raw && raw.ai_refined_by) || '',
       sources_present: sourcesPresent,
       stats,
       highlights: Array.isArray(raw && raw.highlights) ? raw.highlights.slice(0, 3) : [],
@@ -458,6 +463,7 @@
     renderNoticeBanner();
     renderSourceStatusPills();
     renderMasthead();
+    renderExecutiveBrief();
     renderHighlights();
     renderControlsAndFeed();
     updateFooterProgress();
@@ -489,6 +495,11 @@
         '<button type="button" class="status-pill status-pill-pending" data-action="open-muse" title="点击粘贴融合 Muse 简报">+ 待融合 Muse</button>'
       );
     }
+    if (state.briefing && state.briefing.ai_refined_by) {
+      pills.push(
+        `<span class="status-pill status-pill-ag" title="${escapeAttr(state.briefing.ai_refined_by)}">✨ AI 精编</span>`
+      );
+    }
     if (state.isLocalMuseMode) {
       pills.push('<span class="status-pill status-pill-local">本地预览</span>');
     }
@@ -507,6 +518,22 @@
     els.statResonance.textContent = String(b.stats.resonance_count);
     els.statAntigravity.textContent = String(b.stats.antigravity_count);
     els.statMuse.textContent = String(b.stats.muse_count);
+  }
+
+  function renderExecutiveBrief() {
+    if (!els.executiveBriefCard) return;
+    const text = (state.briefing && state.briefing.executive_brief || '').trim();
+    if (!text) {
+      els.executiveBriefCard.classList.add('hidden');
+      return;
+    }
+    els.executiveBriefText.textContent = text;
+    if (els.executiveBriefModel) {
+      const modelLabel = (state.briefing && state.briefing.ai_refined_by || '').trim();
+      els.executiveBriefModel.textContent = modelLabel || 'AI 总编';
+      els.executiveBriefModel.classList.toggle('hidden', !modelLabel);
+    }
+    els.executiveBriefCard.classList.remove('hidden');
   }
 
   function renderHighlights() {

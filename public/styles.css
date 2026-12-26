@@ -572,6 +572,53 @@ a:hover {
 }
 
 /* ==========================================================================
+   AI 总编今日综述
+   ========================================================================== */
+.executive-brief {
+  margin-bottom: 20px;
+  padding: 15px 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--accent-teal-border);
+  border-left: 4px solid var(--accent-teal);
+  box-shadow: var(--shadow-sm);
+}
+
+.executive-brief-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.executive-brief-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--accent-teal);
+}
+
+.executive-brief-model {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+}
+
+.executive-brief-text {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.72;
+  color: var(--text-primary);
+}
+
+/* ==========================================================================
    今日核心导读 Top 3
    ========================================================================== */
 .highlights-section {

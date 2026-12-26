@@ -38,8 +38,8 @@ git push -u origin main
 
 1. **`PUSHPLUS_TOKEN`**（推荐填写）：填入你之前申请好的 PushPlus Token，云端发布完 App 后会自动给你的个人微信发一条带 Top 3 导读与 App 链接的轻提醒。
 2. **`GEMINI_API_KEY`**（可选，零 Key 也能先跑）：
-   - **不填也能用**：自动运行零 Key 免费模式（公开权威 RSS + 实时 GitHub Trending + 与 Muse 简报融合）；
-   - **想要全中文 AI 深度总结 + 「高价值信息差」精选**：打开 https://aistudio.google.com/apikey 登录 Google 账号 → 点击 **Create API key** 复制 Key → 填入 GitHub Secret `GEMINI_API_KEY` 即可自动升级，无需改任何代码！
+   - **不填也能享受免费 AI 二次精编**：工作流已内置 `models: read` 权限，自动调用 **GitHub Models 免费内置推理**（`openai/gpt-4.1-mini` / `openai/gpt-4o-mini`）在双源合并后自动完成语义级去重、错分纠偏、去机翻腔润色与「🤖 AI 总编今日综述」，无需额外密钥或绑卡；
+   - **也支持自带模型 Key**：填入免费的 `GEMINI_API_KEY`（https://aistudio.google.com/apikey ）可同时解锁云端 AI 联网采集 + Gemini 二次精编；或配置 `AI_API_KEY`（配合仓库 Variables 里的 `AI_BASE_URL` / `AI_MODEL`）接入 DeepSeek、通义千问等任意 OpenAI 兼容模型。
 
 ---
 

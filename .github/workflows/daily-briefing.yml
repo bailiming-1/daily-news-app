@@ -16,6 +16,7 @@ on:
       - 'public/manifest.json'
       - 'public/sw.js'
       - 'scripts/generate_daily_briefing.py'
+      - 'scripts/ai_refine_briefing.py'
       - '.github/workflows/daily-briefing.yml'
 
   # 3. 每天北京时间 08:25（UTC 00:25）定时兜底运行
@@ -39,6 +40,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  models: read
 
 concurrency:
   group: daily-briefing
@@ -103,6 +105,19 @@ jobs:
       - name: Merge Antigravity & Muse briefings into PWA JSON
         run: |
           python scripts/merge_briefings.py --agy-dir archive --muse-dir inbox/muse --output-dir public/data
+
+      - name: AI Chief Editor synthesis pass (semantic dedup, polish & executive brief)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_MODELS_MODEL: ${{ vars.GITHUB_MODELS_MODEL || 'openai/gpt-4.1-mini' }}
+          TARGET_DATE: ${{ steps.muse_ingest.outputs.date }}
+        run: |
+          python scripts/ai_refine_briefing.py --date "${TARGET_DATE}" --data-dir public/data
 
       - name: Commit updated archives and PWA data
         env:

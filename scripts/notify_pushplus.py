@@ -55,6 +55,13 @@ def format_notification(briefing: Dict[str, Any], pwa_url: str) -> tuple[str, st
         lines.append(f"### 👉 [点击打开今日早报 App 完整版]({pwa_url})")
         lines.append("")
 
+    exec_brief = str(briefing.get("executive_brief") or "").strip()
+    if exec_brief:
+        lines.append("### 🤖 AI 总编今日综述")
+        lines.append("")
+        lines.append(exec_brief)
+        lines.append("")
+
     if highlights:
         lines.append("### ✨ 今日核心导读 Top 3")
         lines.append("")
