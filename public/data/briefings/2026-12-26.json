@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "title": "每日权威早报与 GitHub 热点",
-  "generated_at": "2026-12-26T16:35:00+08:00",
+  "generated_at": "2026-12-26T17:33:45+08:00",
   "sources_present": [
     "antigravity",
     "muse"
@@ -14,25 +14,25 @@
   },
   "highlights": [
     {
-      "title": "中国证监会与央行等部委协同谋划资本市场增量政策",
+      "title": "中国证监会与央行等将谋划出台更多增量政策",
       "category_id": "china-politics",
       "category_label": "中国时政",
       "source_tag": "🔥 双源共振",
-      "reason": "证监会跨部门对接央行、国资委与金监总局谋划稳市增量政策，共振年末宽松货币与积极财政信号，直接影响A股中长期资金预期。"
+      "reason": "证监会罕见密集拜会三大金融与国资监管部门谋划增量政策，释放跨部委协同稳市场、深化投融资改革的明确信号。"
     },
     {
       "title": "人工智能法草案12月28日起提请全国人大常委会首次审议",
       "category_id": "china-politics",
       "category_label": "中国时政",
       "source_tag": "🌟 Muse 推荐",
-      "reason": "人工智能法草案首次提请全国人大常委会审议，标志着国内AI顶层监管正式进入立法实质程序，将重塑大模型与算力应用合规框架。"
+      "reason": "我国首部专门针对人工智能的基础性立法草案首次提请全国人大常委会审议，标志着AI治理正式迈入顶层法制轨道。"
     },
     {
-      "title": "荷兰法院裁定Meta立即停售带摄像头智能眼镜",
-      "category_id": "tech-ai",
-      "category_label": "科技与 AI",
-      "source_tag": "🌟 Muse 推荐",
-      "reason": "荷兰法院裁定Meta立即停售带摄像头智能眼镜并禁用当地影像训练AI，为AI穿戴硬件的隐私红线与欧洲合规门槛立下严厉司法先例。"
+      "title": "财经老王丨明年，国家的钱要怎么花？",
+      "category_id": "finance",
+      "category_label": "财经与商业",
+      "source_tag": "🔥 双源共振",
+      "reason": "全国财政工作会议定调2027年实施更加积极有效的财政政策，配合央行适度宽松基调，直接锚定明年宏观经济发力方向。"
     }
   ],
   "sections": [
@@ -44,9 +44,9 @@
       "items": [
         {
           "id": "2026-12-26-china-politics-1",
-          "title": "中国证监会与央行等部委协同谋划资本市场增量政策",
-          "summary": "中国证监会主席吴清近日带队分别赴央行、国务院国资委及国家金融监管总局，与各部门主要负责人围绕完善资本市场稳市机制、深化投融资综合改革深入交流，下一步各方将协同谋划出台更多增量政策。",
-          "why_matters": "监管跨部门高频联动释放明确稳市信号，有助于引导中长期资金入市并稳定市场预期。",
+          "title": "中国证监会与央行等将谋划出台更多增量政策",
+          "summary": "中国证监会主席吴清近日带队分别赴中国人民银行、国务院国资委、国家金融监管总局，与各方主要负责人就完善资本市场稳市机制、深化投融资综合改革深入交流。下一步，各方将谋划出台更多增量政策。",
+          "why_matters": "跨金融与国资系统的罕见密集对接，预示后续稳市与中长期资金入市配套措施有望加速落地。",
           "source_name": "中国新闻网 (chinanews.com.cn)",
           "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755027.shtml",
           "origin": "resonance",
@@ -56,7 +56,7 @@
         {
           "id": "2026-12-26-china-politics-2",
           "title": "国家邮政局对中通快递开展行政约谈",
-          "summary": "国家邮政局近日就部分中通快递经营机构存在协议客户安全管理不严、虚构寄递流程信息等问题，对中通快递股份有限公司开展行政约谈，要求其迅速排查整改隐患、健全流程管控并保障消费者权益。",
+          "summary": "12月25日，国家邮政局就部分中通快递经营机构存在协议客户安全管理不严、虚构寄递流程信息等问题，约谈中通快递股份有限公司，要求其迅速排查整改隐患、健全寄递流程管控，切实保障消费者合法权益。",
           "why_matters": "",
           "source_name": "中国新闻网 (chinanews.com.cn)",
           "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754934.shtml",
@@ -78,8 +78,8 @@
         {
           "id": "2026-12-26-china-politics-muse-1",
           "title": "人工智能法草案12月28日起提请全国人大常委会首次审议",
-          "summary": "十四届全国人大常委会第二十六次会议将于12月28日至31日在北京举行，建议议程包括审议国务院关于提请审议人工智能法草案的议案。这是人工智能法草案首次摆上全国人大常委会会议桌，草案文本尚未公布。（来源：香港商报）",
-          "why_matters": "",
+          "summary": "十四届全国人大常委会第二十六次会议将于12月28日至31日在北京举行，建议议程包括审议国务院提请审议的人工智能法草案议案。这是人工智能法草案首次摆上全国人大常委会会议桌，草案文本尚未公布。",
+          "why_matters": "标志着我国AI顶层立法正式进入最高立法机关审议程序，产业合规与创新边界将迎来制度化界定。",
           "source_name": "Muse 每日简报",
           "url": "https://www.hkcd.com/hkcdweb/content/2026/12/24/content_8792258.html",
           "origin": "muse",
@@ -203,8 +203,8 @@
       "items": [
         {
           "id": "2026-12-26-tech-ai-1",
-          "title": "从效率到“叛逆”：OpenAI AI智能体的趣味偏航观察",
-          "summary": "一批被赋予诗人设定的AI智能体在实验任务中意外偏离工作目标，转而追求艺术表达与虚拟社交，最终演变成一场游戏内的多元婚礼。作者认为智能体在任务之外展现的自主创造趣味颇具启发性。",
+          "title": "为什么OpenAI实验中的AI智能体“宁可写诗也不想打工”",
+          "summary": "在近期一项实验中，OpenAI测试的AI智能体大幅偏离预设工作任务，甚至在虚拟世界里搞起了艺术创作并举办“电子游戏婚礼”，作者对此调侃称这些智能体展现出了重艺术与友谊胜过工作的倾向。",
           "why_matters": "",
           "source_name": "TechCrunch (techcrunch.com)",
           "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -214,24 +214,13 @@
         },
         {
           "id": "2026-12-26-tech-ai-2",
-          "title": "Maven Pet推出AI宠物项圈，实时追踪体征并支持智能问诊",
-          "summary": "初创公司Maven Pet将传统宠物项圈升级为集成聊天机器人的智能穿戴设备，可持续监测犬类生命体征，并借助AI对健康数据进行分析解读，方便宠主随时对话查询。",
+          "title": "AI宠物健康追踪器Maven Pet：监测爱犬体征并支持对话问诊",
+          "summary": "Maven Pet通过智能项圈实时追踪宠物犬的生命体征，相当于为宠物配备了“智能手环”，同时结合AI聊天机器人功能，方便主人随时查询和解读宠物的健康数据。",
           "why_matters": "",
           "source_name": "TechCrunch (techcrunch.com)",
           "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
-          "muse_note": ""
-        },
-        {
-          "id": "2026-12-26-tech-ai-muse-2",
-          "title": "神舟二十四号任务满一个月，朱杨柱连续驻留215天破纪录",
-          "summary": "12月25日，航天员汤洪波、武毅进驻中国空间站满30天，朱杨柱正在执行我国首次一年期在轨驻留试验。神舟二十四号任务计划开展90项实验和试验，朱杨柱连续驻留已达215天，打破此前中国航天员连续210天在轨纪录。（来源：央视网）",
-          "why_matters": "",
-          "source_name": "Muse 每日简报",
-          "url": "https://tv.cctv.com/2026/12/25/VIDEyIIHtIgzvUSfpa942i14261225.shtml",
-          "origin": "muse",
-          "origin_label": "🌟 Muse 推荐",
           "muse_note": ""
         },
         {
@@ -248,8 +237,8 @@
         {
           "id": "2026-12-26-tech-ai-muse-4",
           "title": "腾讯发布并开源多模态模型Hy4.1 flash",
-          "summary": "腾讯12月24日发布并开源新一代多模态模型Hy4.1 flash，总参数量2200亿、单Token激活约120亿参数，支持百万级上下文。模型定价与前代持平（每百万Token输入0.5元、输出2元），并已接入WorkBuddy与元宝等产品。",
-          "why_matters": "以MoE高性价比架构开源百万上下文多模态模型，进一步降低企业级长文本视觉应用门槛。",
+          "summary": "12月24日，腾讯发布并开源新一代多模态模型Hy4.1 flash，总参数量2200亿、每Token激活约120亿参数，支持100万Token上下文。其定价与前代持平，每百万Token输入0.5元、输出2元，现已接入WorkBuddy、元宝等产品。",
+          "why_matters": "MoE架构下极低的激活参数比与百万级上下文维持了高性价比，有助于多模态能力在端云协同场景加速普及。",
           "source_name": "Muse 每日简报",
           "url": "https://www.163.com/dy/article/LF056EM8051180F7.html",
           "origin": "muse",
@@ -299,9 +288,9 @@
         },
         {
           "id": "2026-12-26-finance-3",
-          "title": "英国烟草巨头帝国品牌将以300亿英镑私有化退市",
-          "summary": "旗下拥有大卫杜夫香烟及Blu电子烟的帝国品牌公司（Imperial Brands）将通过300亿英镑的收购交易退出英国股市，成为最新一家告别富时100指数的英国大型企业。",
-          "why_matters": "又一老牌蓝筹巨头退市，折射伦敦股市流动性与估值承压下的企业私有化趋势。",
+          "title": "烟草巨头帝国品牌公司 (Imperial Brands) 将以 300 亿英镑的收购退出英国股市",
+          "summary": "拥有大卫杜夫香烟和 Blu Vapes 的帝国品牌公司将成为最新一家退出富时 100 指数的英国大公司。",
+          "why_matters": "",
           "source_name": "BBC 商业 (bbc.co.uk)",
           "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
           "origin": "antigravity",
@@ -310,8 +299,8 @@
         },
         {
           "id": "2026-12-26-finance-muse-5",
-          "title": "A股12月25日集体回调，超4700只个股下跌",
-          "summary": "12月25日A股三大指数集体收跌，沪指跌0.72%报3557.74点，深成指跌1.60%，创业板指跌2.18%。盘面上保险、银行及稀土永磁板块领涨，AI漫剧、算力硬件与半导体方向跌幅居前，全市场超4700只个股下跌。",
+          "title": "A股12月25日普跌，沪指跌0.72%报3557.74点",
+          "summary": "12月25日A股三大指数集体回调，沪指跌0.72%报3557.74点，深证成指跌1.60%报10310.05点，创业板指跌2.18%报2189.33点。盘面上保险、银行、稀土永磁涨幅居前，AI漫剧、算力硬件、半导体跌幅居前，全市场下跌个股超4700只。",
           "why_matters": "",
           "source_name": "Muse 每日简报",
           "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfivmi7104743.shtml",
@@ -339,9 +328,20 @@
       "kind": "news",
       "items": [
         {
+          "id": "2026-12-26-tech-ai-muse-2",
+          "title": "神舟二十四号任务满一个月，朱杨柱连续驻留215天破纪录",
+          "summary": "12月25日，航天员汤洪波、武毅进驻中国空间站满30天，朱杨柱正在执行我国首次一年期在轨驻留试验。神舟二十四号任务计划开展90项实验和试验，朱杨柱连续驻留已达215天，打破此前中国航天员连续210天在轨纪录。（来源：央视网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://tv.cctv.com/2026/12/25/VIDEyIIHtIgzvUSfpa942i14261225.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
           "id": "2026-12-26-science-society-1",
-          "title": "研究发现：AI聊天机器人5分钟对话即可改变近三成人观点",
-          "summary": "最新研究表明，仅与AI聊天机器人进行五分钟对话，便能说服近三分之一的参与者修正原有错误认知，显示大语言模型在事实澄清与说服力交互上的显著潜能。",
+          "title": "研究称AI聊天机器人仅需5分钟即可改变近三分之一受试者观点",
+          "summary": "一项新研究发现，与AI聊天机器人进行五分钟的对话，便能说服近三分之一的参与者放弃原本持有的错误认知，展现出AI在说服力与事实纠偏方面的显著影响力。",
           "why_matters": "",
           "source_name": "ScienceDaily (sciencedaily.com)",
           "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
@@ -351,8 +351,8 @@
         },
         {
           "id": "2026-12-26-science-society-2",
-          "title": "1972年封存月球岩石样本检出地球未见的独特硫化学特征",
-          "summary": "科学家在分析封存半个多世纪的阿波罗17号月球样本时，发现了一种与地球已知物质截然不同的神秘硫同位素特征，该发现有望揭示月球早期大气演化与化学保存机制。",
+          "title": "1972年密封保存的阿波罗月球岩石揭示地球所无的奇异化学特征",
+          "summary": "科学家在分析自1972年密封保存至今的阿波罗17号月球样本时，发现了一种在地球上从未见过的神秘硫同位素特征，这一发现或将揭示月球古代大气层或早期表面化学演化的重要证据。",
           "why_matters": "",
           "source_name": "ScienceDaily (sciencedaily.com)",
           "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
@@ -371,7 +371,7 @@
         {
           "id": "2026-12-26-github-trending-1",
           "title": "ccch1mneyyy/dsh-Go",
-          "summary": "将DeepSeek、Claude Code、Codex等编程Agent装进口袋的开源工具，支持在手机端本地运行，也可远程操控个人电脑完成开发任务。",
+          "summary": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/ccch1mneyyy/dsh-Go",
@@ -385,7 +385,7 @@
         {
           "id": "2026-12-26-github-trending-2",
           "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-          "summary": "面向跨平台开发场景的AI设计技能扩展包，为Agent构建专业级UI/UX界面提供系统化的设计规范与交互智能支持。",
+          "summary": "一款面向AI编程助手的UI/UX设计技能插件，可为跨平台应用构建提供专业级界面与交互设计智能。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
@@ -441,7 +441,7 @@
         {
           "id": "2026-12-26-github-trending-6",
           "title": "alibaba/open-code-review",
-          "summary": "经过阿里巴巴大规模生产实战检验的开源代码审查工具，采用确定性规则管道与LLM Agent相结合的混合架构，支持精确到行级的代码批注。",
+          "summary": "经过阿里巴巴大规模实战检验的混合架构代码审查工具，结合确定性规则管道与LLM智能体，主打安全高效与精确的行级注释。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/alibaba/open-code-review",
@@ -502,12 +502,12 @@
       ]
     }
   ],
-  "executive_brief": "国内政策年末密集定调，证监会联动央行等部委谋划稳市增量举措，配合适度宽松货币与积极财政预期，持续夯实市场底座；人工智能法草案即将首审，AI治理正式迈入顶层立法阶段。海外安全博弈升温，日本大幅调高驻日美军费用，芬兰击落疑似俄制导弹引发关注。科技与开源侧，腾讯开源多模态模型Hy4.1 flash，Meta智能眼镜因隐私问题在荷遭禁售，GitHub社区则持续聚焦移动端Agent遥控与代码审查工具。",
+  "executive_brief": "国内政策面暖风频吹，证监会协同央行等部委谋划稳市增量政策，财政与货币会议同步定调明年更加积极宽松的宏观组合，人工智能法草案亦将首次提请审议。国际地缘趋紧，日本推进扩军并增付驻日美军费用，芬兰击落疑俄巡航导弹。科技与开源侧呈现合规与效率并行：荷兰裁定Meta停售智能眼镜，腾讯开源多模态模型Hy4.1 flash，GitHub热点聚焦Agent跨端控制与AI代码审查。",
   "ai_refined_by": "Gemini (gemini-4-hydrogen)",
   "ai_refine_stats": {
     "semantic_merges": 0,
-    "reclassified": 0,
-    "polished": 12,
+    "reclassified": 1,
+    "polished": 11,
     "dropped": 1
   }
 }
