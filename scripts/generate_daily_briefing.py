@@ -108,13 +108,23 @@ def needs_chinese_translation(text: str) -> bool:
     return cjk_count == 0 or (cjk_count / max(1, cjk_count + latin_count)) < 0.15
 
 
+TRAD_HINT_CHARS = set("國們這來說時對會為與發經過後還開關點個區號體學實當應從業識變邊歷們灣華東車長門問見現網際義聯絡專電視廣傳報導資產戰爭醫藥稅務離託錢")
+
+
+def looks_traditional(text: str) -> bool:
+    s = text or ""
+    return sum(1 for ch in s if ch in TRAD_HINT_CHARS) >= 2
+
+
 def translate_to_zh(text: str) -> str:
     s = (text or "").strip()
-    if not needs_chinese_translation(s):
+    is_trad = looks_traditional(s)
+    if not is_trad and not needs_chinese_translation(s):
         return s
     try:
         q = urllib.parse.quote(s[:900])
-        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=zh-CN&dt=t&q={q}"
+        src = "zh-TW" if is_trad else "auto"
+        url = f"https://translate.googleapis.com/translate_a/single?client=gtx&sl={src}&tl=zh-CN&dt=t&q={q}"
         req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
         with urllib.request.urlopen(req, timeout=8) as resp:
             data = json.loads(resp.read().decode("utf-8", errors="replace"))
@@ -128,6 +138,8 @@ def parse_rss_or_atom(xml_text: str, limit: int) -> List[Dict[str, str]]:
     items: List[Dict[str, str]] = []
     # 清理常见非法控制字符
     xml_clean = re.sub(r"[\x00-\x08\x0B\x0C\x0E-\x1F]", "", xml_text)
+    # 修复未转义的 & 符号（如 36氪 等源），避免 XML 解析失败
+    xml_clean = re.sub(r"&(?!(?:[a-zA-Z]+|#\d+|#x[0-9a-fA-F]+);)", "&amp;", xml_clean)
     root = ET.fromstring(xml_clean)
 
     def local_tag(tag: str) -> str:
