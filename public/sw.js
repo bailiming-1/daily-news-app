@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v1.0.0';
+const CACHE_VERSION = 'v1.1.0';
 const STATIC_CACHE = `daily-briefing-static-${CACHE_VERSION}`;
 const DATA_CACHE = `daily-briefing-data-${CACHE_VERSION}`;
 
@@ -57,13 +57,17 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 对 /data/ JSON 数据与 HTML 导航请求使用 Network-First 策略，确保内容永远鲜活且离线可读
+  // 对 /data/ JSON、HTML 及核心 JS/CSS 均采用 Network-First，确保新版界面在线秒生效、离线仍可读
   const isDataRequest = url.pathname.includes('/data/') && url.pathname.endsWith('.json');
   const isHtmlRequest =
     request.mode === 'navigate' ||
     (request.headers.get('accept') || '').includes('text/html') ||
     url.pathname.endsWith('/') ||
     url.pathname.endsWith('.html');
+  const isCoreCode =
+    url.pathname.endsWith('.js') ||
+    url.pathname.endsWith('.css') ||
+    url.pathname.endsWith('manifest.json');
 
   if (isDataRequest) {
     event.respondWith(networkFirst(request, DATA_CACHE));
@@ -75,7 +79,12 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 其余静态壳资源采用 Stale-While-Revalidate
+  if (isCoreCode) {
+    event.respondWith(networkFirst(request, STATIC_CACHE));
+    return;
+  }
+
+  // 图标等静态资源采用 Stale-While-Revalidate
   event.respondWith(staleWhileRevalidate(request, STATIC_CACHE));
 });
 
