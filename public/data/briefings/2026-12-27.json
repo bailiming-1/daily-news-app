@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-27",
+  "title": "每日权威早报与 GitHub 热点",
+  "generated_at": "2026-12-27T08:33:32+08:00",
+  "sources_present": [
+    "antigravity",
+    "muse"
+  ],
+  "stats": {
+    "total_items": 35,
+    "resonance_count": 0,
+    "antigravity_count": 19,
+    "muse_count": 16
+  },
+  "highlights": [
+    {
+      "title": "工信部部署2027年任务：推进6G创新与“人工智能+制造”",
+      "category_id": "tech-ai",
+      "category_label": "科技与 AI",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "明确明年 6G 创新、超大规模智算集群及人工智能赋能制造的顶层路线，直接指引国内硬科技与工业数字化投资方向。"
+    },
+    {
+      "title": "伊朗称数艘油轮在霍尔木兹海峡触雷起火",
+      "category_id": "world-politics",
+      "category_label": "国际时政",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "多艘油轮在海峡水域触雷并伴随管控警告，叠加俄乌停火结束，将直接推升全球原油航运风险溢价与能源市场波动。"
+    },
+    {
+      "title": "商务部回应美拟签出口管制法案：坚决反对、必将反制",
+      "category_id": "finance",
+      "category_label": "财经与商业",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "美方拟推新版出口管制立法且中方明确表态反制，预示 2027 年全球半导体与高端制造供应链摩擦将进一步常态化。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "china-politics",
+      "emoji": "🇨🇳",
+      "name": "中国时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-27-china-politics-1",
+          "title": "新版医保药品目录明年1月1日实施 将给患者带来什么",
+          "summary": "增加107种新药，新版医保药品目录2027年1月1日起落地执行",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755433.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-china-politics-muse-9",
+          "title": "流失80载子弹库战国帛书三卷全部回归祖国",
+          "summary": "12月26日，国家文物局在京宣布子弹库战国帛书第一卷回归祖国，加上2025年5月回归的第二、三卷，三卷全部回归。第一卷于11月9日由国家文物局接收美国亚瑟·M·赛克勒基金会赠与，11月11日运抵北京，目前已运至湖南省博物馆开展保护研究。（来源：新华网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "http://www.news.cn/20261226/f78d59416f8b4269b10a73ee912641bc/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-china-politics-muse-10",
+          "title": "济滨高铁正式开通运营，滨州主城区告别不通高铁历史",
+          "summary": "12月26日10时28分，G7000次首发列车从滨州站驶向济南东，标志着济滨高铁正式开通运营。线路正线全长145.3公里、设计时速350公里，全线设济南东、遥墙机场、济阳、商河、惠民、滨州6座车站。（来源：界面新闻）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.jiemian.com/article/15491501.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-china-politics-muse-11",
+          "title": "会宁地震灾区2200套活动板房建成，5400多人入住",
+          "summary": "甘肃会宁县12月14日发生5.8级地震后，灾区群众安置持续推进。截至12月26日报道时，会宁县79个集中安置点的2200套活动板房已搭建完成，入住受灾群众5400多人；宁夏西吉县受影响的40户83名群众也全部住进临时安置板房。（来源：央视网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "http://big5.cctv.com/gate/big5/tv.cctv.com/2026/12/26/VIDExggDfZrvdAPcIYl0bVoj261226.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-china-politics-muse-12",
+          "title": "2026年全国棉花产量658.4万吨，总体保持稳定",
+          "summary": "国家统计局12月25日发布数据显示，2026年全国棉花产量658.4万吨，比上年减少5.7万吨、下降0.9%，总体保持稳定。全国棉花播种面积4528.0万亩，同比增长1.3%；单产145.4公斤/亩，同比下降2.2%。（来源：新华网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.xinhuanet.com/20261225/ea9ef998348a43f7b95635c530f89910/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "world-politics",
+      "emoji": "🌍",
+      "name": "国际时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-27-world-politics-3",
+          "title": "以军称打死黎真主党武装总参谋长",
+          "summary": "以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。",
+          "why_matters": "",
+          "source_name": "中国新闻网国际 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-world-politics-muse-13",
+          "title": "俄乌第一阶段停火结束，俄军对乌实施集群打击",
+          "summary": "莫斯科时间12月26日零时1分，俄乌第一阶段停火结束，俄罗斯国防部称俄军当天凌晨使用陆基高精度武器对乌克兰实施集群打击。俄方称打击了基辅一座为乌军工企业供能的热电厂和一艘驶往敖德萨港运送军用物资的干货船；基辅市随后实施紧急停电。（来源：新浪财经）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-26/doc-inkfmyki6533294.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-world-politics-muse-14",
+          "title": "伊朗称数艘油轮在霍尔木兹海峡触雷起火",
+          "summary": "新华社12月26日援引伊朗媒体报道，伊朗海军称25日晚至26日凌晨共有3艘“违规”油轮在霍尔木兹海峡东部水域触雷起火。伊朗伊斯兰革命卫队海军同日称，另有两艘油轮26日上午在海峡西部水域触雷爆炸起火，并警告海峡全域处于其管控之下。（来源：新华网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.news.cn/world/20261226/32efa91bd8764d67bc6716b54c7d156e/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-world-politics-muse-15",
+          "title": "以色列空袭加沙致8人死亡，包括一名儿童",
+          "summary": "据巴勒斯坦民防部门消息，以色列12月26日在加沙的空袭造成8名巴勒斯坦人死亡，其中包括一名儿童。以军称当天对加沙武装人员实施了数次打击；巴勒斯坦卫生官员称，自以色列总理埃森科特12月10日就职以来，至少57名巴勒斯坦人在袭击中丧生。（来源：Reuters）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-tech-ai-3",
+          "title": "某企业称美国国会已为其深海采矿项目亮起绿灯",
+          "summary": "特朗普政府近期批准了一家公司的深海采矿计划，这是围绕深海采矿监管规则与合法性持续争议中的最新进展。",
+          "why_matters": "深海矿产开发加速松绑将重塑关键矿产供应链格局，同时也将引发跨国环保与海洋法层面的激烈博弈。",
+          "source_name": "The Verge (theverge.com)",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "tech-ai",
+      "emoji": "🤖",
+      "name": "科技与 AI",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-27-tech-ai-1",
+          "title": "报告称朝鲜加密货币黑客攻击背后由 AI 与社会工程学驱动",
+          "summary": "今年秋天，在一场涉额 63 亿美元并导致币安暂停提款的攻击发生前数日，报道称朝鲜黑客已先行入侵了币安至少 5 名员工的计算机。",
+          "why_matters": "国家级黑客正将生成式 AI 与精准社工攻击结合，大幅提升大型交易平台内部渗透的隐蔽性与破坏力。",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-tech-ai-2",
+          "title": "海外网红与创作者经济步入财务寒冬",
+          "summary": "TechCrunch 报道指出，当前绝大多数社交媒体内容创作者与网红的财务前景正急剧恶化，行业变现承压明显。",
+          "why_matters": "",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-tech-ai-muse-1",
+          "title": "工信部部署2027年任务：推进6G创新与“人工智能+制造”",
+          "summary": "12月25日至26日，全国工业和信息化工作会议在京召开，部署2027年十个方面重点工作。会议提出实施“人工智能+三品”专项行动、推进“人工智能+制造”行动，并加快建设新一代通信网、积极推进6G创新发展、建设超大规模智算集群。（来源：工业和信息化部）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.miit.gov.cn/xwfb/bldhd/art/2026/art_1743ee71b5ad410f94f4322bb7f7f4eb.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-tech-ai-muse-2",
+          "title": "我国成功发射遥感五十六号04-09星",
+          "summary": "12月26日19时40分，我国在酒泉卫星发射中心使用长征四号乙运载火箭，成功将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道。该组卫星主要用于科学试验、国土资源普查、农产品估产和防灾减灾等领域，本次任务是长征系列运载火箭的第690次飞行。（来源：新华网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.news.cn/tech/20261226/598a54f44bae438aa79ff524398a0fbf/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-tech-ai-muse-3",
+          "title": "今年我国人形机器人出货量占全球九成以上",
+          "summary": "据央视新闻12月26日消息，中国电子信息产业发展研究院透露，2026年我国人形机器人产量再创新高，出货量占全球九成以上。今年上半年整机产品已突破400款、产量超过4万台，预计全年产量将突破10万台；前9个月智能仿生机器人出口近1.7万台，出口额达14.17亿元。（来源：新浪财经）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/roll/2026-12-26/doc-inkfnerq0323058.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-tech-ai-muse-4",
+          "title": "多家中国企业反制 Anthropic，限制 Claude 爬取或使用资源",
+          "summary": "12 月 26 日消息，声湃、蚂蚁集团旗下 inclusionAI 和原点星辉先后从内容访问、开源授权等方面限制 Anthropic 获取或使用相关资源，争议源于 Anthropic 限制外部用户利用新一代 Opus 模型开展大模型预训练研究。",
+          "why_matters": "大模型厂商间的模型调用限制正外溢为数据与开源授权对等反制，AI 生态壁垒进一步凸显。",
+          "source_name": "Muse 每日简报",
+          "url": "https://tech.ifeng.com/c/8zAoWYNvzUy",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "emoji": "💹",
+      "name": "财经与商业",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-27-finance-1",
+          "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
+          "summary": "距离2027年春节还有1个多月，四川成都的陈涵已经开始为一家四口的新年自驾游做攻略。他打算避开热门景区，从成都出发走滇西一线，租一辆带外放电功能的混动SUV，提前订好沿途营地，把充电站和维修点逐一标进路书。",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755431.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-finance-2",
+          "title": "中国智能穿戴消费升温 前11月AI眼镜网上零售额同比增83.3%",
+          "summary": "中新社南昌12月26日电 (朱莹)中国国际电子商务中心主任徐兴锋26日在江西南昌表示，商务部大数据监测显示，今年1月至11月的重点监测平台智能穿戴产品网上零售额同比增长14.5%，其中智能手表增长18.7%、AI眼镜增长83.3%。",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755416.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-finance-3",
+          "title": "节礼日销售额同比下降 11%",
+          "summary": "MRI Software 的数据显示，英国所有零售目的地的客流量比去年水平下降了 11%。",
+          "why_matters": "",
+          "source_name": "BBC 商业 (bbc.co.uk)",
+          "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-finance-muse-5",
+          "title": "前11个月实际使用外资6616.3亿元，高技术产业增长26.5%",
+          "summary": "商务部12月25日公布数据显示，今年1至11月全国新设外商投资企业59851家，同比减少2.2%，实际使用外资6616.3亿元，同比下降4.6%。其中高技术产业实际使用外资2799.3亿元，同比增长26.5%，占总额的42.3%，比去年同期提高10.4个百分点。（来源：联合早报）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261226-10206144",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-finance-muse-6",
+          "title": "商务部回应美拟签出口管制法案：坚决反对、必将反制",
+          "summary": "商务部新闻发言人 12 月 25 日就美国拟签署《2026 年出口管制现代化法案》表示，该立法严重干涉他国主权、冲击全球产供链稳定，中方坚决反对并必将坚决反制，警告美方应承担由此引发产供链震荡的全部责任。",
+          "why_matters": "美方出口管制立法升级与中方明确反制表态，预示跨国科技与制造企业明年将面临更严峻的合规割裂风险。",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261226-10205835",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-finance-muse-7",
+          "title": "茅台公布2027年代售新政，激励投放实行“赛马式”竞争",
+          "summary": "12月26日，2027年贵州茅台酒全国渠道商会在贵阳召开，确定2027年代售产品为陈年茅台酒（15、30、50）、精品茅台酒和羊年生肖酒（经典款）。代售实行佣金制，基底销售额按5%计提，“激励包”佣金按6.5%、8%两档计提，激励投放实行“赛马式”竞争。（来源：凤凰网财经）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.ifeng.com/c/8zB4d5yqYWx",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-finance-muse-8",
+          "title": "“个人所得税”App更名为“个人税费”App",
+          "summary": "12月26日，国家税务总局主办的“个人所得税”App发布2.3.8版本更新，正式更名为“个人税费”App。苹果App Store、安卓多家应用商店及鸿蒙版本已同步更新，自然人电子税务局登录页面也已显示“打开个人税费APP扫码登录”。（来源：新浪财经）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-26/doc-inkfmykf5902645.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "science-society",
+      "emoji": "🔬",
+      "name": "科学 / 社会热点",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-27-world-politics-1",
+          "title": "从叫声独特的企鹅到“神似泰勒·斯威夫特”的昆虫：盘点 2026 年新发现物种",
+          "summary": "每年全球科学家都会发现诸多新物种。这些动物究竟是新演化出的生命形式，科学家又是如何通过严谨程序确认这些动物界新成员身份的？",
+          "why_matters": "",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-science-society-1",
+          "title": "研究显示 AI 聊天机器人仅需 5 分钟即可改变近三分之一受试者观点",
+          "summary": "最新研究发现，与人工智能聊天机器人进行短短五分钟的对话，便能说服近三分之一的参与者放弃原有错误信念，展现出较强的认知引导与说服潜力。",
+          "why_matters": "AI 在短时高频交互中的高说服力，既可用于科普辟谣，也对信息操弄治理提出了更高要求。",
+          "source_name": "ScienceDaily (sciencedaily.com)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-science-society-2",
+          "title": "1972 年密封至今的月球岩石样本揭示地球上未见的独特化学特征",
+          "summary": "科学家在分析密封保存半个多世纪的阿波罗 17 号月球样本时，发现了一种地球上从未出现过的神秘硫特征，或将揭示月球古代大气及早期化学演化的重要线索。",
+          "why_matters": "",
+          "source_name": "ScienceDaily (sciencedaily.com)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "github-trending",
+      "emoji": "🔥",
+      "name": "GitHub 热门项目",
+      "kind": "github",
+      "items": [
+        {
+          "id": "2026-12-27-github-trending-1",
+          "title": "kalil0321/reverse-api-engineer",
+          "summary": "将任何网站逆向工程转换为类型化 API 客户端。适用于 Claude Code、Codex、Cursor 和 OpenCode。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/kalil0321/reverse-api-engineer",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 1,
+          "repo": "kalil0321/reverse-api-engineer",
+          "badge": "Python｜今日 +1,380 Stars"
+        },
+        {
+          "id": "2026-12-27-github-trending-2",
+          "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "summary": "面向 AI 编程助手的 UI/UX 设计智能技能库，支持跨多平台构建专业级用户界面与交互体验。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 2,
+          "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+          "badge": "Python｜今日 +1,299 Stars"
+        },
+        {
+          "id": "2026-12-27-github-trending-3",
+          "title": "Thysrael/Horizon",
+          "summary": "由 AI 驱动的个人专属新闻雷达，支持自动抓取并生成中英文双语每日情报简报。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/Thysrael/Horizon",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 3,
+          "repo": "Thysrael/Horizon",
+          "badge": "Python｜今日 +1,276 Stars"
+        },
+        {
+          "id": "2026-12-27-github-trending-4",
+          "title": "thesysdev/openui",
+          "summary": "生成式 UI 的开放标准",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/thesysdev/openui",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 4,
+          "repo": "thesysdev/openui",
+          "badge": "TypeScript｜今日 +938 Stars"
+        },
+        {
+          "id": "2026-12-27-github-trending-5",
+          "title": "RxinnotRstar/Rxinns-video-museum",
+          "summary": "收录某些奇怪的视频。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 5,
+          "repo": "RxinnotRstar/Rxinns-video-museum",
+          "badge": "JavaScript｜今日 +930 Stars"
+        },
+        {
+          "id": "2026-12-27-github-trending-6",
+          "title": "future-agi/future-agi",
+          "summary": "用于评估、观测和改进大模型及 AI Agent 应用的开源端到端平台，涵盖追踪、评估、模拟、数据集、网关与安全护栏能力。",
+          "why_matters": "Agent 生产化落地亟需全链路可观测与评测基础设施，此类开源全栈平台有助于降低团队自研门槛。",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/future-agi/future-agi",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 6,
+          "repo": "future-agi/future-agi",
+          "badge": "Python｜今日 +906 Stars"
+        },
+        {
+          "id": "2026-12-27-github-trending-7",
+          "title": "google-gemini/demolab",
+          "summary": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/google-gemini/demolab",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 7,
+          "repo": "google-gemini/demolab",
+          "badge": "JavaScript｜今日 +740 Stars"
+        },
+        {
+          "id": "2026-12-27-github-trending-8",
+          "title": "0x0funky/agent-sprite-forge",
+          "summary": "面向 AI Agent 的 2D 游戏美术生成技能，可将指令转化为角色、动作与地图素材，并支持在浏览器内直接试玩整款游戏。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 8,
+          "repo": "0x0funky/agent-sprite-forge",
+          "badge": "Python｜今日 +512 Stars"
+        }
+      ]
+    },
+    {
+      "id": "muse-picks",
+      "emoji": "🌟",
+      "name": "Muse 独家精选",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-27-muse-picks-muse-16",
+          "title": "厄尔尼诺暴雨致厄瓜多尔17人死亡，累计死亡101人",
+          "summary": "厄瓜多尔官员12月25日表示，与厄尔尼诺现象相关的强降雨在西北部埃斯梅拉达斯省引发洪水和山体滑坡，埃斯梅拉达斯与阿塔卡梅斯两地至少17人死亡。国家风险管理秘书处数据显示，8月29日至12月25日极端天气已在该国造成101人死亡，该国最大炼油厂也暂停运营。（来源：Bangkok Post）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.bangkokpost.com/world/3378836/el-ninolinked-flooding-landslides-kill-17-in-ecuador",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    }
+  ],
+  "executive_brief": "今日国际地缘风险骤升，俄乌首阶段停火结束后俄军重启集群打击，霍尔木兹海峡亦现油轮触雷起火，全球能源航运承压。经贸与科技摩擦同步加剧，商务部强硬回应美出口管制法案，国内多家 AI 机构亦对 Anthropic 实施资源反制；产业侧工信部定调 2027 年 6G 与“人工智能+制造”，人形机器人全球占比超九成。开源生态继续向 Agent 工程化演进，逆向接口与评估工具成为焦点。",
+  "ai_refined_by": "Gemini (gemini-4-hydrogen)",
+  "ai_refine_stats": {
+    "semantic_merges": 0,
+    "reclassified": 2,
+    "polished": 12,
+    "dropped": 3
+  }
+}
