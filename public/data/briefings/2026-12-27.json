@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "title": "每日权威早报与 GitHub 热点",
-  "generated_at": "2026-12-27T08:33:32+08:00",
+  "generated_at": "2026-12-27T09:31:16+08:00",
   "sources_present": [
     "antigravity",
     "muse"
@@ -18,21 +18,21 @@
       "category_id": "tech-ai",
       "category_label": "科技与 AI",
       "source_tag": "🌟 Muse 推荐",
-      "reason": "明确明年 6G 创新、超大规模智算集群及人工智能赋能制造的顶层路线，直接指引国内硬科技与工业数字化投资方向。"
-    },
-    {
-      "title": "伊朗称数艘油轮在霍尔木兹海峡触雷起火",
-      "category_id": "world-politics",
-      "category_label": "国际时政",
-      "source_tag": "🌟 Muse 推荐",
-      "reason": "多艘油轮在海峡水域触雷并伴随管控警告，叠加俄乌停火结束，将直接推升全球原油航运风险溢价与能源市场波动。"
+      "reason": "明确2027年国内工业与通信顶层主线，以超大规模智算集群与“人工智能+制造”锚定6G和实体产业升级方向。"
     },
     {
       "title": "商务部回应美拟签出口管制法案：坚决反对、必将反制",
       "category_id": "finance",
       "category_label": "财经与商业",
       "source_tag": "🌟 Muse 推荐",
-      "reason": "美方拟推新版出口管制立法且中方明确表态反制，预示 2027 年全球半导体与高端制造供应链摩擦将进一步常态化。"
+      "reason": "美国出口管制立法升级叠加中方明确反制表态，预示2027年全球科技与制造供应链摩擦将进入高烈度博弈期。"
+    },
+    {
+      "title": "伊朗称数艘油轮在霍尔木兹海峡触雷起火",
+      "category_id": "world-politics",
+      "category_label": "国际时政",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "霍尔木兹海峡单日接连发生多起油轮触雷起火事件，直接威胁全球能源运输咽喉，推升国际原油与航运风险溢价。"
     }
   ],
   "sections": [
@@ -151,9 +151,9 @@
         },
         {
           "id": "2026-12-27-tech-ai-3",
-          "title": "某企业称美国国会已为其深海采矿项目亮起绿灯",
-          "summary": "特朗普政府近期批准了一家公司的深海采矿计划，这是围绕深海采矿监管规则与合法性持续争议中的最新进展。",
-          "why_matters": "深海矿产开发加速松绑将重塑关键矿产供应链格局，同时也将引发跨国环保与海洋法层面的激烈博弈。",
+          "title": "美国政府批准深海采矿计划，引发国会两党争议",
+          "summary": "特朗普政府近期批准了一家企业的深海采矿方案，相关企业声称已获美国国会层面放行，但此举在国际海域采矿规则与环保监管问题上遭到民主党人及部分议员强烈质疑。",
+          "why_matters": "深海关键矿产开发加速，标志着美国试图绕开部分传统环保制约抢占海底资源主导权。",
           "source_name": "The Verge (theverge.com)",
           "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
           "origin": "antigravity",
@@ -170,9 +170,9 @@
       "items": [
         {
           "id": "2026-12-27-tech-ai-1",
-          "title": "报告称朝鲜加密货币黑客攻击背后由 AI 与社会工程学驱动",
-          "summary": "今年秋天，在一场涉额 63 亿美元并导致币安暂停提款的攻击发生前数日，报道称朝鲜黑客已先行入侵了币安至少 5 名员工的计算机。",
-          "why_matters": "国家级黑客正将生成式 AI 与精准社工攻击结合，大幅提升大型交易平台内部渗透的隐蔽性与破坏力。",
+          "title": "报道称朝鲜黑客正借助AI与社会工程手段窃取加密货币",
+          "summary": "据报道，今年秋季一宗导致币安暂停提款、涉案金额高达63亿美元的黑客攻击发生前数日，朝鲜黑客已利用AI与社工手段入侵了币安至少5名员工的电脑。",
+          "why_matters": "AI正在显著降低高阶社工钓鱼门槛，头部交易平台的内部人员安全边界成为加密资产防御薄弱点。",
           "source_name": "TechCrunch (techcrunch.com)",
           "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
           "origin": "antigravity",
@@ -181,8 +181,8 @@
         },
         {
           "id": "2026-12-27-tech-ai-2",
-          "title": "海外网红与创作者经济步入财务寒冬",
-          "summary": "TechCrunch 报道指出，当前绝大多数社交媒体内容创作者与网红的财务前景正急剧恶化，行业变现承压明显。",
+          "title": "创作者经济降温：多数网红财务前景急剧下滑",
+          "summary": "TechCrunch报道指出，内容变现行业正面临严峻挑战，当前大多数社交媒体网红及内容创作者的财务预期均出现大幅下滑。",
           "why_matters": "",
           "source_name": "TechCrunch (techcrunch.com)",
           "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
@@ -204,7 +204,7 @@
         {
           "id": "2026-12-27-tech-ai-muse-2",
           "title": "我国成功发射遥感五十六号04-09星",
-          "summary": "12月26日19时40分，我国在酒泉卫星发射中心使用长征四号乙运载火箭，成功将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道。该组卫星主要用于科学试验、国土资源普查、农产品估产和防灾减灾等领域，本次任务是长征系列运载火箭的第690次飞行。（来源：新华网）",
+          "summary": "12月26日19时40分，我国在酒泉卫星发射中心使用长征四号乙运载火箭成功将遥感五十六号04-09星送入预定轨道，该组卫星主要用于国土资源普查、农产品估产与防灾减灾，本次为长征系列火箭第690次飞行。",
           "why_matters": "",
           "source_name": "Muse 每日简报",
           "url": "https://www.news.cn/tech/20261226/598a54f44bae438aa79ff524398a0fbf/c.html",
@@ -225,9 +225,9 @@
         },
         {
           "id": "2026-12-27-tech-ai-muse-4",
-          "title": "多家中国企业反制 Anthropic，限制 Claude 爬取或使用资源",
-          "summary": "12 月 26 日消息，声湃、蚂蚁集团旗下 inclusionAI 和原点星辉先后从内容访问、开源授权等方面限制 Anthropic 获取或使用相关资源，争议源于 Anthropic 限制外部用户利用新一代 Opus 模型开展大模型预训练研究。",
-          "why_matters": "大模型厂商间的模型调用限制正外溢为数据与开源授权对等反制，AI 生态壁垒进一步凸显。",
+          "title": "多家中国企业反制Anthropic，限制Claude爬取或使用资源",
+          "summary": "12月26日消息显示，声湃、蚂蚁集团旗下inclusionAI和原点星辉先后在内容访问及开源授权等方面限制Anthropic获取或使用相关资源，回应后者限制外部用户利用新一代Opus模型开展大模型预训练研究的做法。",
+          "why_matters": "中美大模型在语料与模型权属上的博弈加剧，国内AI生态正采取更主动的数据与开源授权反制策略。",
           "source_name": "Muse 每日简报",
           "url": "https://tech.ifeng.com/c/8zAoWYNvzUy",
           "origin": "muse",
@@ -266,8 +266,8 @@
         },
         {
           "id": "2026-12-27-finance-3",
-          "title": "节礼日销售额同比下降 11%",
-          "summary": "MRI Software 的数据显示，英国所有零售目的地的客流量比去年水平下降了 11%。",
+          "title": "英国节礼日线下零售客流量同比下降11%",
+          "summary": "MRI Software监测数据显示，今年英国“节礼日”期间，全英各类线下零售目的地的客流量较去年同期下降了11%。",
           "why_matters": "",
           "source_name": "BBC 商业 (bbc.co.uk)",
           "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
@@ -289,8 +289,8 @@
         {
           "id": "2026-12-27-finance-muse-6",
           "title": "商务部回应美拟签出口管制法案：坚决反对、必将反制",
-          "summary": "商务部新闻发言人 12 月 25 日就美国拟签署《2026 年出口管制现代化法案》表示，该立法严重干涉他国主权、冲击全球产供链稳定，中方坚决反对并必将坚决反制，警告美方应承担由此引发产供链震荡的全部责任。",
-          "why_matters": "美方出口管制立法升级与中方明确反制表态，预示跨国科技与制造企业明年将面临更严峻的合规割裂风险。",
+          "summary": "商务部新闻发言人12月25日就美国拟签署《2026年出口管制现代化法案》表示，该立法严重干涉他国主权并冲击全球产供链稳定，中方坚决反对且必将坚决反制，警告法案实施将引发国际产供链剧烈震荡。",
+          "why_matters": "美方出口管制升级已触及多边供应链底线，中企需警惕2027年年初跨国合规与供应链替代风险进一步放大。",
           "source_name": "Muse 每日简报",
           "url": "https://www.zaobao.com.sg/news/china/story20261226-10205835",
           "origin": "muse",
@@ -329,8 +329,8 @@
       "items": [
         {
           "id": "2026-12-27-world-politics-1",
-          "title": "从叫声独特的企鹅到“神似泰勒·斯威夫特”的昆虫：盘点 2026 年新发现物种",
-          "summary": "每年全球科学家都会发现诸多新物种。这些动物究竟是新演化出的生命形式，科学家又是如何通过严谨程序确认这些动物界新成员身份的？",
+          "title": "从叫声独特的企鹅到神似泰勒·斯威夫特的昆虫：盘点2026年新发现物种",
+          "summary": "全球科学家每年都会发现大量新物种，BBC聚焦这些生物究竟是新演化出的生命形式，还是长期隐匿的既有物种，并解析学界确认新物种身份的科学鉴定流程。",
           "why_matters": "",
           "source_name": "BBC 中文 (bbc.com)",
           "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
@@ -340,9 +340,9 @@
         },
         {
           "id": "2026-12-27-science-society-1",
-          "title": "研究显示 AI 聊天机器人仅需 5 分钟即可改变近三分之一受试者观点",
-          "summary": "最新研究发现，与人工智能聊天机器人进行短短五分钟的对话，便能说服近三分之一的参与者放弃原有错误信念，展现出较强的认知引导与说服潜力。",
-          "why_matters": "AI 在短时高频交互中的高说服力，既可用于科普辟谣，也对信息操弄治理提出了更高要求。",
+          "title": "研究显示AI对话仅需5分钟即可改变近三分之一受试者观念",
+          "summary": "发表于ScienceDaily的研究表明，与AI聊天机器人进行五分钟对话便说服了近三分之一的参与者放弃原有错误认知，显示AI在特定情境下具备极强的观点重塑能力。",
+          "why_matters": "",
           "source_name": "ScienceDaily (sciencedaily.com)",
           "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
           "origin": "antigravity",
@@ -351,8 +351,8 @@
         },
         {
           "id": "2026-12-27-science-society-2",
-          "title": "1972 年密封至今的月球岩石样本揭示地球上未见的独特化学特征",
-          "summary": "科学家在分析密封保存半个多世纪的阿波罗 17 号月球样本时，发现了一种地球上从未出现过的神秘硫特征，或将揭示月球古代大气及早期化学演化的重要线索。",
+          "title": "1972年密封至今的阿波罗17号月岩揭示独特硫特征",
+          "summary": "科学家在分析自1972年以来一直密封保存的阿波罗17号月球岩石样本时，发现了与地球截然不同的神秘硫同位素特征，有望揭示月球古代大气演化及化学保存机制的线索。",
           "why_matters": "",
           "source_name": "ScienceDaily (sciencedaily.com)",
           "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
@@ -385,7 +385,7 @@
         {
           "id": "2026-12-27-github-trending-2",
           "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-          "summary": "面向 AI 编程助手的 UI/UX 设计智能技能库，支持跨多平台构建专业级用户界面与交互体验。",
+          "summary": "一种人工智能技能，为跨多个平台构建专业的 UI/UX 提供设计智能。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
@@ -399,7 +399,7 @@
         {
           "id": "2026-12-27-github-trending-3",
           "title": "Thysrael/Horizon",
-          "summary": "由 AI 驱动的个人专属新闻雷达，支持自动抓取并生成中英文双语每日情报简报。",
+          "summary": "基于AI构建的专属新闻雷达，可自动追踪信息源并生成中英双语每日简报。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/Thysrael/Horizon",
@@ -441,8 +441,8 @@
         {
           "id": "2026-12-27-github-trending-6",
           "title": "future-agi/future-agi",
-          "summary": "用于评估、观测和改进大模型及 AI Agent 应用的开源端到端平台，涵盖追踪、评估、模拟、数据集、网关与安全护栏能力。",
-          "why_matters": "Agent 生产化落地亟需全链路可观测与评测基础设施，此类开源全栈平台有助于降低团队自研门槛。",
+          "summary": "面向大模型与AI智能体应用的开源端到端评估观测平台，集成了链路追踪、效果评估、模拟测试、数据集管理、网关与安全护栏等能力。",
+          "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/future-agi/future-agi",
           "origin": "antigravity",
@@ -469,7 +469,7 @@
         {
           "id": "2026-12-27-github-trending-8",
           "title": "0x0funky/agent-sprite-forge",
-          "summary": "面向 AI Agent 的 2D 游戏美术生成技能，可将指令转化为角色、动作与地图素材，并支持在浏览器内直接试玩整款游戏。",
+          "summary": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/0x0funky/agent-sprite-forge",
@@ -502,7 +502,7 @@
       ]
     }
   ],
-  "executive_brief": "今日国际地缘风险骤升，俄乌首阶段停火结束后俄军重启集群打击，霍尔木兹海峡亦现油轮触雷起火，全球能源航运承压。经贸与科技摩擦同步加剧，商务部强硬回应美出口管制法案，国内多家 AI 机构亦对 Anthropic 实施资源反制；产业侧工信部定调 2027 年 6G 与“人工智能+制造”，人形机器人全球占比超九成。开源生态继续向 Agent 工程化演进，逆向接口与评估工具成为焦点。",
+  "executive_brief": "今日宏观与产业脉络聚焦产业升级与地缘摩擦交织。国内方面，工信部定调2027年重点推进“人工智能+制造”与6G创新，我国人形机器人全年出货占全球九成以上，高技术产业吸引外资逆势大增26.5%；同时针对美国拟推《2026年出口管制现代化法案》，商务部明确表态必将反制，多家中国AI机构亦同步限制Anthropic访问权限。国际局势骤紧，俄乌第一阶段停火期满后俄军重启集群打击，霍尔木兹海峡多艘油轮触雷，叠加开源社区向Agent自动化及生成式UI演进，产业链与安全变量值得高度关注。",
   "ai_refined_by": "Gemini (gemini-4-hydrogen)",
   "ai_refine_stats": {
     "semantic_merges": 0,
