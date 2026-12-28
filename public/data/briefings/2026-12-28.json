@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-28",
+  "title": "每日权威早报与 GitHub 热点",
+  "generated_at": "2026-12-28T08:33:47+08:00",
+  "sources_present": [
+    "antigravity",
+    "muse"
+  ],
+  "stats": {
+    "total_items": 35,
+    "resonance_count": 0,
+    "antigravity_count": 19,
+    "muse_count": 16
+  },
+  "highlights": [
+    {
+      "title": "全国人大常委会12月28日起审议人工智能法草案等",
+      "category_id": "china-politics",
+      "category_label": "中国时政",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "人工智能法草案提请全国人大常委会审议，同步推进金融法等三审，标志着2027年我国AI治理与金融监管顶层框架加速成型。"
+    },
+    {
+      "title": "特朗普警告芯片出口限令或引爆冲突，表态不会签署相关法案",
+      "category_id": "tech-ai",
+      "category_label": "科技与 AI",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "特朗普明确拒签严格芯片出口限制法案并警告地缘升级风险，折射美国对华半导体封锁在白宫与国会之间存在显著分歧与博弈。"
+    },
+    {
+      "title": "我国日均词元调用量超1200万亿",
+      "category_id": "tech-ai",
+      "category_label": "科技与 AI",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "国内日均词元调用量半年翻倍突破1200万亿，直观印证大模型推理需求正从技术尝鲜迈向规模化商业落地的爆发拐点。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "china-politics",
+      "emoji": "🇨🇳",
+      "name": "中国时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-28-china-politics-1",
+          "title": "江西省委原常委任珠峰接受审查调查",
+          "summary": "中新网12月27日电 据中央纪委国家监委网站消息，江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755664.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-china-politics-3",
+          "title": "东西问｜卡拉巴耶娃：互为近邻，中哈民众为何仍需“重新认识”彼此",
+          "summary": "中新社“东西问”专栏访谈报道，围绕中哈两国地缘相邻却仍存在认知落差的现状，探讨双方民众深化理解的现实路径。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/dxw/2026/12-27/10755661.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-china-politics-muse-1",
+          "title": "全国人大常委会12月28日起审议人工智能法草案等",
+          "summary": "十四届全国人大常委会第二十六次会议于12月28日至31日在北京举行，议程包括审议国务院提请的人工智能法草案。会议还将审议国有资产法、金融法、银行业监督管理法修订等草案，其中多部草案迎来三审。（来源：新京报）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.bjnews.com.cn/detail/1798104896129943.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-china-politics-muse-9",
+          "title": "12月28日起全国铁路实行新列车运行图",
+          "summary": "12月28日零时起，全国铁路实行2027年一季度列车运行图，同时实施第二批列车车次变更，启用新的动车组列车车次编码体系。列车将于调图当日同步变为新车次。（来源：中国日报网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://cn.chinadaily.com.cn/a/202612/28/WS6b319a86e4b0e14252fd37b2.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-china-politics-muse-10",
+          "title": "全国大部晴朗干燥持续，气温将陆续回升",
+          "summary": "12月27日至28日，全国大部地区晴朗天气居多、多地空气干燥，新疆、西藏等地降雪频繁，局地或现大暴雪。中央气象台预计气温将陆续回升，但最低气温回升较慢，多地早晚依然寒凉。（来源：新华网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.news.cn/local/20261227/fd977b9cce9e46eeaac31788b02a756f/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-china-politics-muse-11",
+          "title": "中办国办印发做好2027年元旦春节工作通知",
+          "summary": "中共中央办公厅、国务院办公厅近日印发《关于做好2027年元旦春节期间有关工作的通知》。通知要求做好困难群众救助帮扶、保障节日市场供应、丰富节日文化生活和扎实做好春运工作，确保群众度过欢乐平安祥和的节日。（来源：人民日报）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://news.guilinlife.com/article/5lk9a022a04fc3dd53d5.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "world-politics",
+      "emoji": "🌍",
+      "name": "国际时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-28-world-politics-1",
+          "title": "香港资料外泄事故激增，AI如何改变网络攻击？",
+          "summary": "有专家警告，目前的资料外泄浪潮只属第一波网络攻击，未来或会出现针对金融机构的第二波攻势。",
+          "why_matters": "",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/c9zrrlmk304yo/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-world-politics-2",
+          "title": "2026中国年终回顾：高层反腐、习特会晤、经济与就业",
+          "summary": "2026年，中国政坛掀起高层反腐风暴，中美关系在缓和与科技竞争之间拉锯，经济转型面临考验。回顾中国这一年的重大事件，梳理政治、经济与社会的关键变化。",
+          "why_matters": "",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/cmlyyv9ekldno/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-world-politics-3",
+          "title": "特朗普：古巴拥有并正在生产导弹和无人机",
+          "summary": "中新网12月28日电 据美国福克斯新闻网当地时间27日报道，美国总统特朗普表示，古巴拥有并正在生产导弹和无人机。",
+          "why_matters": "",
+          "source_name": "中国新闻网国际 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755730.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-world-politics-muse-14",
+          "title": "以色列击毙真主党参谋长后再空袭黎巴嫩东部",
+          "summary": "以色列12月27日对黎巴嫩东部贝卡地区发动一连串空袭，前一天以军在贝鲁特以南空袭击毙真主党参谋长伊萨。黎巴嫩总统奥恩谴责周末空袭构成危险升级、侵犯黎巴嫩主权与领土完整。（来源：中央社）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.cna.com.tw/news/aopl/202612270163.aspx",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "tech-ai",
+      "emoji": "🤖",
+      "name": "科技与 AI",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-28-tech-ai-1",
+          "title": "特朗普警告芯片出口限令或引爆冲突，表态不会签署相关法案",
+          "summary": "据TechCrunch与BBC报道，美国总统特朗普警告国会共和党人，严格限制AI芯片出口的新法案可能损害中美关系并引发严重地缘冲突，甚至导致对台动武风险上升。特朗普表示不会签署该法案，但仍将允许法案在未经其签署的情况下继续推进。",
+          "why_matters": "凸显美国对华AI算力封锁政策在行政与立法部门间的博弈与微妙妥协。",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "BBC商业补充指出，特朗普认为该法案有损中美关系且不会签字放行，但未行使否决权阻止其推进。"
+        },
+        {
+          "id": "2026-12-28-tech-ai-muse-2",
+          "title": "我国成功发射吉利星座07组卫星",
+          "summary": "12月27日8时51分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭，成功将吉利星座07组卫星发射升空，卫星顺利进入预定轨道。该组卫星共12颗，将用于卫星物联网和星间通信等试验。（来源：新华网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://english.news.cn/20261227/3ee54554d61c4a588e8dd7c2ab4169a5/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-tech-ai-muse-3",
+          "title": "我国日均词元调用量超1200万亿",
+          "summary": "新华社12月26日报道，国家数据局数据显示，截至2026年11月底，我国日均词元调用量已超过1200万亿。这一数据从2024年初的1000亿增至今年6月的500万亿，近半年又增长一倍多。（来源：凤凰网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://feng.ifeng.com/c/8zBpUy9qhDF",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-tech-ai-muse-4",
+          "title": "具身智能机器人茶饮旗舰店12月28日在深圳开业",
+          "summary": "茉莉奶白联手优必选打造的具身智能茶饮全球旗舰店位于深圳南山优必选机器人大厦，将于12月28日正式开业。店内人形机器人负责迎宾导览与互动，3台机械臂承接标准化制茶工序，探索人机协同商业模式。（来源：中国日报网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://sz.chinadaily.com.cn/a/202612/26/WS6b2f59b8e4b0e14252fd36b6.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "emoji": "💹",
+      "name": "财经与商业",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-28-china-politics-muse-12",
+          "title": "央视《新闻联播》关注服务贸易与冬季旅游",
+          "summary": "12月27日央视《新闻联播》播出服务贸易提质向优和我国冬季旅游市场南北两旺等报道。报道提及今年前10个月我国服务进出口总额63993.9亿元，同比增长8.7%。（来源：新浪财经）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfquez5666239.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-finance-1",
+          "title": "冷热皆宜、长短可选！元旦旅游市场持续升温",
+          "summary": "2027年元旦假期临近，旅游市场持续升温。北上赏冰雪、南下享暖阳，短途周边游、演唱会跨年等多元需求集中释放，勾勒出一幅“冷热皆宜、长短可选”的假日消费图景。",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755740.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-finance-2",
+          "title": "多部门密集部署，明确2027年经济工作重点任务",
+          "summary": "近期多个国家部委相继召开工作会议，深入贯彻落实中央经济工作会议决策部署，围绕2027年宏观经济与产业政策重点任务作出具体安排。",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755739.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-finance-muse-5",
+          "title": "前11个月规模以上工业企业利润增长14.8%",
+          "summary": "国家统计局12月27日发布数据显示，1至11月份全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%。其中11月份规模以上工业企业利润同比增长4.9%，营业收入利润率为5.68%。（来源：国家统计局）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-finance-muse-6",
+          "title": "商务部：对美两起贸易壁垒调查已完成",
+          "summary": "商务部新闻发言人12月27日表示，今年3月27日对美国“破坏全球产供链”和“阻碍绿色产品贸易”发起的两起贸易壁垒调查已如期完成。商务部已依法得出最终调查结论，将适时公布。（来源：新华网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.news.cn/world/20261227/a60b3eeb6a484d21bce391fcc14504a9/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-finance-muse-7",
+          "title": "金融法草案将三审，拟分类保护金融消费者",
+          "summary": "十四届全国人大常委会第二十六次会议12月28日至31日在北京举行，金融法草案将提请三次审议。草案明确金融消费者、投资者权益保护体制机制，实行分类保护，并对金融产品营销、互联网金融活动等作出规范。（来源：央视网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.cctv.cn/2026/12/27/ARTImUbsEi4GjrN3b0GMfwfs261227.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-finance-muse-8",
+          "title": "央行四季度例会：继续实施适度宽松货币政策",
+          "summary": "中国人民银行货币政策委员会2026年第四季度例会于12月19日召开，12月25日消息显示会议提出继续实施适度宽松的货币政策。会议要求综合运用政策利率、存款准备金率、公开市场操作等工具，保持流动性充裕，并完善资本市场稳市机制。（来源：每经网）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.nbd.com.cn/articles/2026-12-25/4687931.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "science-society",
+      "emoji": "🔬",
+      "name": "科学 / 社会热点",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-28-china-politics-2",
+          "title": "东西问｜王洋：AI时代，史前造物如何展现人类美学",
+          "summary": "中新社“东西问”专栏访谈报道，探讨在人工智能快速发展的时代背景下，史前造物如何为当代审美与美学研究提供独特启示。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/dxw/2026/12-27/10755660.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-science-society-1",
+          "title": "研究显示AI聊天机器人五分钟对话可扭转近三分之一受试者观点",
+          "summary": "最新研究发现，仅与人工智能聊天机器人进行五分钟对话，便说服了近三分之一的参与者放弃原有错误认知，展现出AI在说服与观点引导方面的显著影响。",
+          "why_matters": "提示生成式AI在信息传播与舆论引导上的高渗透效力及其潜在治理挑战。",
+          "source_name": "ScienceDaily (sciencedaily.com)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-science-society-2",
+          "title": "1972年密封至今的月球岩石样本揭示独特硫化学特征",
+          "summary": "科学家分析自1972年阿波罗17号任务带回并密封保存的月球岩石样本时，发现一种与地球已知物质截然不同的神秘硫特征，或有助于揭示月球古代大气及化学演化历史。",
+          "why_matters": "",
+          "source_name": "ScienceDaily (sciencedaily.com)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "github-trending",
+      "emoji": "🔥",
+      "name": "GitHub 热门项目",
+      "kind": "github",
+      "items": [
+        {
+          "id": "2026-12-28-github-trending-1",
+          "title": "Panniantong/Agent-Reach",
+          "summary": "为AI智能体提供覆盖全网的信息检索与读取能力，支持通过单一命令行工具零API费用访问Twitter、Reddit、YouTube、GitHub、B站及小红书等平台。",
+          "why_matters": "低成本打通多平台异构数据源，补齐本地Agent实时联网感知短板。",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 1,
+          "repo": "Panniantong/Agent-Reach",
+          "badge": "Python｜今日 +1,913 Stars"
+        },
+        {
+          "id": "2026-12-28-github-trending-2",
+          "title": "Thysrael/Horizon",
+          "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/Thysrael/Horizon",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 2,
+          "repo": "Thysrael/Horizon",
+          "badge": "Python｜今日 +1,579 Stars"
+        },
+        {
+          "id": "2026-12-28-github-trending-3",
+          "title": "HeyPuter/everything",
+          "summary": "我们正在从头开始重建和开源世界软件。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/HeyPuter/everything",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 3,
+          "repo": "HeyPuter/everything",
+          "badge": "JavaScript｜今日 +1,529 Stars"
+        },
+        {
+          "id": "2026-12-28-github-trending-4",
+          "title": "opendatalab/MinerU",
+          "summary": "将PDF、Office等复杂排版文档高保真转换为适用于智能体工作流与大语言模型训练推理的Markdown和JSON格式。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/opendatalab/MinerU",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 4,
+          "repo": "opendatalab/MinerU",
+          "badge": "Python｜今日 +963 Stars"
+        },
+        {
+          "id": "2026-12-28-github-trending-5",
+          "title": "0x0funky/agent-sprite-forge",
+          "summary": "面向AI智能体的2D游戏美术生成技能集，可将自然语言需求转化为角色、动作与地图资产，并支持直接在浏览器中试玩完整游戏。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 5,
+          "repo": "0x0funky/agent-sprite-forge",
+          "badge": "Python｜今日 +770 Stars"
+        },
+        {
+          "id": "2026-12-28-github-trending-6",
+          "title": "sergebulaev/linkedin-skills",
+          "summary": "一套面向Claude Code与Codex的12项LinkedIn运营技能集，支持拟人化帖文撰写、评论互动、动态分析及内容发布工作流构建。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 6,
+          "repo": "sergebulaev/linkedin-skills",
+          "badge": "Python｜今日 +675 Stars"
+        },
+        {
+          "id": "2026-12-28-github-trending-7",
+          "title": "google/or-tools",
+          "summary": "谷歌开源的运筹学优化求解工具套件，广泛用于解决组合优化、路径规划、资源调度及线性规划等复杂决策问题。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/google/or-tools",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 7,
+          "repo": "google/or-tools",
+          "badge": "C++｜今日 +649 Stars"
+        },
+        {
+          "id": "2026-12-28-github-trending-8",
+          "title": "google-gemini/demolab",
+          "summary": "用于构建和复现Gemini模型演示案例的官方技能模块、提示词模板及配套脚本集合。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/google-gemini/demolab",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 8,
+          "repo": "google-gemini/demolab",
+          "badge": "JavaScript｜今日 +504 Stars"
+        }
+      ]
+    },
+    {
+      "id": "muse-picks",
+      "emoji": "🌟",
+      "name": "Muse 独家精选",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-28-muse-picks-muse-13",
+          "title": "泽连斯基称乌首次仅用国产导弹打击俄境内目标",
+          "summary": "乌克兰总统泽连斯基12月27日表示，乌军使用国产弹道导弹等打击了俄罗斯布良斯克州一座为“伊斯坎德尔”和“匕首”导弹生产关键部件的工厂。报道称行动综合使用了FP-5、Neptune、Sapsan和FP-7等型号导弹。（来源：Reuters）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/fr/economie/lukraine-frappe-une-usine-russe-avec-ses-propres-missiles-dit-zelensky-2026-12-27/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-muse-picks-muse-15",
+          "title": "塞尔维亚学生运动候选人赢得总统选举",
+          "summary": "塞尔维亚12月27日举行总统选举，学生运动支持的65岁化学教授拉多米尔·萨伊契奇以压倒性优势获胜。报道引述选举委员会数据称，在56%投票站计票时其得票率为82.87%，投票率约33.2%。（来源：联合早报）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.zaobao.com.sg/en/news/world/chemistry-professor-backed-student-movement-wins-serbian-presidency-landslide",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-muse-picks-muse-16",
+          "title": "古巴总统称不会向美国侵略行动屈服",
+          "summary": "古巴国家主席迪亚斯-卡内尔12月27日表示，古巴清楚潜在侵略威胁、已作出准备，不会投降也不会毫无防备遭突袭。报道称美军近期向佛罗里达调派军机并在古巴附近海域部署舰艇，加剧外界对军事行动的揣测。（来源：无线新闻）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://news.tvb.com/tc/1214027-美國駐聯合國大使稱古巴政權岌岌可危廸亞斯卡內爾指古巴不會投降",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    }
+  ],
+  "executive_brief": "今日宏观与科技双线交织。国内方面，十四届全国人大常委会今起审议人工智能法、金融法等重磅草案，叠加前11个月工业利润稳增14.8%及日均词元调用量突破1200万亿，政策定调与算力需求形成共振；国际博弈持续升温，美方芯片出口法案引发内部剧烈角力，中方如期完成对美两起贸易壁垒调查，多线地缘摩擦加剧。开源社区则加速围绕智能体联网检索、文档结构化解析及多模态工具链展开实战迭代。",
+  "ai_refined_by": "Gemini (gemini-4-hydrogen)",
+  "ai_refine_stats": {
+    "semantic_merges": 1,
+    "reclassified": 2,
+    "polished": 11,
+    "dropped": 2
+  }
+}

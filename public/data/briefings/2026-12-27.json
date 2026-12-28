@@ -1,38 +1,38 @@
 {
   "date": "2026-12-27",
   "title": "每日权威早报与 GitHub 热点",
-  "generated_at": "2026-12-27T09:31:16+08:00",
+  "generated_at": "2026-12-28T08:28:55+08:00",
   "sources_present": [
     "antigravity",
     "muse"
   ],
   "stats": {
-    "total_items": 35,
+    "total_items": 38,
     "resonance_count": 0,
-    "antigravity_count": 19,
+    "antigravity_count": 22,
     "muse_count": 16
   },
   "highlights": [
     {
-      "title": "工信部部署2027年任务：推进6G创新与“人工智能+制造”",
+      "title": "新版医保药品目录明年1月1日实施 将给患者带来什么",
+      "category_id": "china-politics",
+      "category_label": "中国时政",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "增加107种新药，新版医保药品目录2027年1月1日起落地执行"
+    },
+    {
+      "title": "据报道，朝鲜的加密货币黑客攻击是由人工智能和社会工程提供支持的",
       "category_id": "tech-ai",
       "category_label": "科技与 AI",
-      "source_tag": "🌟 Muse 推荐",
-      "reason": "明确2027年国内工业与通信顶层主线，以超大规模智算集群与“人工智能+制造”锚定6G和实体产业升级方向。"
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "今年秋天，在一次价值 63 亿美元的黑客攻击导致币安暂停提款几天之前，据报道，朝鲜黑客已经入侵了币安至少 5 名员工的计算机。"
     },
     {
-      "title": "商务部回应美拟签出口管制法案：坚决反对、必将反制",
+      "title": "驶向新蓝海：自驾游如何从“出行方式”长成“产业生态”",
       "category_id": "finance",
       "category_label": "财经与商业",
-      "source_tag": "🌟 Muse 推荐",
-      "reason": "美国出口管制立法升级叠加中方明确反制表态，预示2027年全球科技与制造供应链摩擦将进入高烈度博弈期。"
-    },
-    {
-      "title": "伊朗称数艘油轮在霍尔木兹海峡触雷起火",
-      "category_id": "world-politics",
-      "category_label": "国际时政",
-      "source_tag": "🌟 Muse 推荐",
-      "reason": "霍尔木兹海峡单日接连发生多起油轮触雷起火事件，直接威胁全球能源运输咽喉，推升国际原油与航运风险溢价。"
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "距离2027年春节还有1个多月，四川成都的陈涵已经开始为一家四口的新年自驾游做攻略。他打算避开热门景区，从成都出发走滇西一线，租一辆带外放电功能的混动S…"
     }
   ],
   "sections": [
@@ -49,6 +49,28 @@
           "why_matters": "",
           "source_name": "中国新闻网 (chinanews.com.cn)",
           "url": "https://www.chinanews.com.cn/jk/2026/12-27/10755433.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-china-politics-2",
+          "title": "年底敬自己",
+          "summary": "中新网12月27日电 2026年即将结束，敬认真走过这一年的自己。敬奔波日常，敬情绪起伏，也敬藏在烟火里的细碎欢喜。接纳所有不期而遇，来年继续从容向前。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755427.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-china-politics-3",
+          "title": "2026热梗考试你能过第二关吗",
+          "summary": "中新网12月27日电 网络瞬息万变，热梗留存瞬间。这一年，从萝卜纸巾猫到不烧心，从爱你老己到闪身步，上网冲浪人集合，看看你能猜出几个！",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/chuangyi/2026/12-27/10755426.shtml",
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
           "muse_note": ""
@@ -106,6 +128,28 @@
       "kind": "news",
       "items": [
         {
+          "id": "2026-12-27-world-politics-1",
+          "title": "从叫声独特的企鹅，到「像泰勒丝」的昆虫：认识2026年前不为人知的物种",
+          "summary": "每年，全球各地的科学家都会发现新的物种。这些动物都是新演化出来的生命形式吗？科学家又是透过什么程序，来确认这些动物界新成员的身分呢？",
+          "why_matters": "",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-world-politics-2",
+          "title": "《哈利波特》电视剧首播：比电影更忠于原著，却少了魔力？",
+          "summary": "距离首部《哈利波特》小说出版近30年，HBO新版电视剧正式登场。有粉丝盛赞新剧更忠于原著，人物刻画也更细腻，但有剧评人认为它失去了电影版的魔力，甚至批评它不过是为了「圈钱」。",
+          "why_matters": "",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/cmq55l04xzzxo/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
           "id": "2026-12-27-world-politics-3",
           "title": "以军称打死黎真主党武装总参谋长",
           "summary": "以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。",
@@ -148,17 +192,6 @@
           "origin": "muse",
           "origin_label": "🌟 Muse 推荐",
           "muse_note": ""
-        },
-        {
-          "id": "2026-12-27-tech-ai-3",
-          "title": "美国政府批准深海采矿计划，引发国会两党争议",
-          "summary": "特朗普政府近期批准了一家企业的深海采矿方案，相关企业声称已获美国国会层面放行，但此举在国际海域采矿规则与环保监管问题上遭到民主党人及部分议员强烈质疑。",
-          "why_matters": "深海关键矿产开发加速，标志着美国试图绕开部分传统环保制约抢占海底资源主导权。",
-          "source_name": "The Verge (theverge.com)",
-          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-          "origin": "antigravity",
-          "origin_label": "🛰️ 反重力精选",
-          "muse_note": ""
         }
       ]
     },
@@ -170,9 +203,9 @@
       "items": [
         {
           "id": "2026-12-27-tech-ai-1",
-          "title": "报道称朝鲜黑客正借助AI与社会工程手段窃取加密货币",
-          "summary": "据报道，今年秋季一宗导致币安暂停提款、涉案金额高达63亿美元的黑客攻击发生前数日，朝鲜黑客已利用AI与社工手段入侵了币安至少5名员工的电脑。",
-          "why_matters": "AI正在显著降低高阶社工钓鱼门槛，头部交易平台的内部人员安全边界成为加密资产防御薄弱点。",
+          "title": "据报道，朝鲜的加密货币黑客攻击是由人工智能和社会工程提供支持的",
+          "summary": "今年秋天，在一次价值 63 亿美元的黑客攻击导致币安暂停提款几天之前，据报道，朝鲜黑客已经入侵了币安至少 5 名员工的计算机。",
+          "why_matters": "",
           "source_name": "TechCrunch (techcrunch.com)",
           "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
           "origin": "antigravity",
@@ -181,11 +214,22 @@
         },
         {
           "id": "2026-12-27-tech-ai-2",
-          "title": "创作者经济降温：多数网红财务前景急剧下滑",
-          "summary": "TechCrunch报道指出，内容变现行业正面临严峻挑战，当前大多数社交媒体网红及内容创作者的财务预期均出现大幅下滑。",
+          "title": "对于有影响力的人来说这是一个艰难的时期",
+          "summary": "大多数网红的财务前景都急剧下滑。",
           "why_matters": "",
           "source_name": "TechCrunch (techcrunch.com)",
           "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-27-tech-ai-3",
+          "title": "一家公司表示国会刚刚为其深海采矿开了绿灯",
+          "summary": "特朗普政府刚刚批准了一家公司的深海采矿计划，这是有关此类活动应遵循哪些规则的争议性事件的最新一步。民主党人和立法者...",
+          "why_matters": "",
+          "source_name": "The Verge (theverge.com)",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
           "muse_note": ""
@@ -204,7 +248,7 @@
         {
           "id": "2026-12-27-tech-ai-muse-2",
           "title": "我国成功发射遥感五十六号04-09星",
-          "summary": "12月26日19时40分，我国在酒泉卫星发射中心使用长征四号乙运载火箭成功将遥感五十六号04-09星送入预定轨道，该组卫星主要用于国土资源普查、农产品估产与防灾减灾，本次为长征系列火箭第690次飞行。",
+          "summary": "12月26日19时40分，我国在酒泉卫星发射中心使用长征四号乙运载火箭，成功将遥感五十六号04-09星发射升空，卫星顺利进入预定轨道。该组卫星主要用于科学试验、国土资源普查、农产品估产和防灾减灾等领域，本次任务是长征系列运载火箭的第690次飞行。（来源：新华网）",
           "why_matters": "",
           "source_name": "Muse 每日简报",
           "url": "https://www.news.cn/tech/20261226/598a54f44bae438aa79ff524398a0fbf/c.html",
@@ -226,8 +270,8 @@
         {
           "id": "2026-12-27-tech-ai-muse-4",
           "title": "多家中国企业反制Anthropic，限制Claude爬取或使用资源",
-          "summary": "12月26日消息显示，声湃、蚂蚁集团旗下inclusionAI和原点星辉先后在内容访问及开源授权等方面限制Anthropic获取或使用相关资源，回应后者限制外部用户利用新一代Opus模型开展大模型预训练研究的做法。",
-          "why_matters": "中美大模型在语料与模型权属上的博弈加剧，国内AI生态正采取更主动的数据与开源授权反制策略。",
+          "summary": "12月26日消息显示，声湃、蚂蚁集团旗下inclusionAI和原点星辉先后从内容访问、开源授权等方面限制Anthropic获取或使用相关资源。争议源于Anthropic限制外部用户利用新一代Opus模型开展大语言模型预训练研究；声湃称过去一年Claude相关爬虫共发起11857次音频抓取。（来源：凤凰网）",
+          "why_matters": "",
           "source_name": "Muse 每日简报",
           "url": "https://tech.ifeng.com/c/8zAoWYNvzUy",
           "origin": "muse",
@@ -266,8 +310,8 @@
         },
         {
           "id": "2026-12-27-finance-3",
-          "title": "英国节礼日线下零售客流量同比下降11%",
-          "summary": "MRI Software监测数据显示，今年英国“节礼日”期间，全英各类线下零售目的地的客流量较去年同期下降了11%。",
+          "title": "节礼日销售额同比下降 11%",
+          "summary": "MRI Software 的数据显示，英国所有零售目的地的客流量比去年水平下降了 11%。",
           "why_matters": "",
           "source_name": "BBC 商业 (bbc.co.uk)",
           "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
@@ -289,8 +333,8 @@
         {
           "id": "2026-12-27-finance-muse-6",
           "title": "商务部回应美拟签出口管制法案：坚决反对、必将反制",
-          "summary": "商务部新闻发言人12月25日就美国拟签署《2026年出口管制现代化法案》表示，该立法严重干涉他国主权并冲击全球产供链稳定，中方坚决反对且必将坚决反制，警告法案实施将引发国际产供链剧烈震荡。",
-          "why_matters": "美方出口管制升级已触及多边供应链底线，中企需警惕2027年年初跨国合规与供应链替代风险进一步放大。",
+          "summary": "商务部新闻发言人12月25日就美国拟签署《2026年出口管制现代化法案》表示，相关立法严重干涉他国主权、破坏国际经贸秩序并冲击全球产供链稳定，中方坚决反对。发言人称中方必将坚决反制，并警告法案如实施将引发国际产供链巨大震荡和混乱，美方应承担全部责任。（来源：联合早报）",
+          "why_matters": "",
           "source_name": "Muse 每日简报",
           "url": "https://www.zaobao.com.sg/news/china/story20261226-10205835",
           "origin": "muse",
@@ -328,20 +372,9 @@
       "kind": "news",
       "items": [
         {
-          "id": "2026-12-27-world-politics-1",
-          "title": "从叫声独特的企鹅到神似泰勒·斯威夫特的昆虫：盘点2026年新发现物种",
-          "summary": "全球科学家每年都会发现大量新物种，BBC聚焦这些生物究竟是新演化出的生命形式，还是长期隐匿的既有物种，并解析学界确认新物种身份的科学鉴定流程。",
-          "why_matters": "",
-          "source_name": "BBC 中文 (bbc.com)",
-          "url": "https://www.bbc.com/zhongwen/articles/c6x22nzpljyno/trad?at_medium=RSS&at_campaign=rss",
-          "origin": "antigravity",
-          "origin_label": "🛰️ 反重力精选",
-          "muse_note": ""
-        },
-        {
           "id": "2026-12-27-science-society-1",
-          "title": "研究显示AI对话仅需5分钟即可改变近三分之一受试者观念",
-          "summary": "发表于ScienceDaily的研究表明，与AI聊天机器人进行五分钟对话便说服了近三分之一的参与者放弃原有错误认知，显示AI在特定情境下具备极强的观点重塑能力。",
+          "title": "AI 只需 5 分钟就改变了近三分之一的人的想法",
+          "summary": "与人工智能聊天机器人进行的五分钟对话说服了近三分之一的参与者放弃了错误的信念。令人惊讶的是，当人们认为我们……时，聊天机器人最具说服力。",
           "why_matters": "",
           "source_name": "ScienceDaily (sciencedaily.com)",
           "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
@@ -351,8 +384,8 @@
         },
         {
           "id": "2026-12-27-science-society-2",
-          "title": "1972年密封至今的阿波罗17号月岩揭示独特硫特征",
-          "summary": "科学家在分析自1972年以来一直密封保存的阿波罗17号月球岩石样本时，发现了与地球截然不同的神秘硫同位素特征，有望揭示月球古代大气演化及化学保存机制的线索。",
+          "title": "自 1972 年以来密封的月球岩石揭示了与地球上任何东西都不同的化学特征",
+          "summary": "科学家在分析阿波罗 17 号样本时发现了一种神秘的硫特征，与地球上发现的任何东西都不同。它可以揭示月球古代大气的证据或保存化学物质……",
           "why_matters": "",
           "source_name": "ScienceDaily (sciencedaily.com)",
           "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
@@ -399,7 +432,7 @@
         {
           "id": "2026-12-27-github-trending-3",
           "title": "Thysrael/Horizon",
-          "summary": "基于AI构建的专属新闻雷达，可自动追踪信息源并生成中英双语每日简报。",
+          "summary": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/Thysrael/Horizon",
@@ -441,7 +474,7 @@
         {
           "id": "2026-12-27-github-trending-6",
           "title": "future-agi/future-agi",
-          "summary": "面向大模型与AI智能体应用的开源端到端评估观测平台，集成了链路追踪、效果评估、模拟测试、数据集管理、网关与安全护栏等能力。",
+          "summary": "用于评估、观察和改进 LLM 和 AI 代理应用程序的开源端到端平台。追踪·评估·模拟·数据集·网关·护栏。自主办…",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/future-agi/future-agi",
@@ -501,13 +534,5 @@
         }
       ]
     }
-  ],
-  "executive_brief": "今日宏观与产业脉络聚焦产业升级与地缘摩擦交织。国内方面，工信部定调2027年重点推进“人工智能+制造”与6G创新，我国人形机器人全年出货占全球九成以上，高技术产业吸引外资逆势大增26.5%；同时针对美国拟推《2026年出口管制现代化法案》，商务部明确表态必将反制，多家中国AI机构亦同步限制Anthropic访问权限。国际局势骤紧，俄乌第一阶段停火期满后俄军重启集群打击，霍尔木兹海峡多艘油轮触雷，叠加开源社区向Agent自动化及生成式UI演进，产业链与安全变量值得高度关注。",
-  "ai_refined_by": "Gemini (gemini-4-hydrogen)",
-  "ai_refine_stats": {
-    "semantic_merges": 0,
-    "reclassified": 2,
-    "polished": 12,
-    "dropped": 3
-  }
+  ]
 }
