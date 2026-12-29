@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-29",
+  "title": "每日权威早报与 GitHub 热点",
+  "generated_at": "2026-12-29T08:30:41+08:00",
+  "sources_present": [
+    "antigravity",
+    "muse"
+  ],
+  "stats": {
+    "total_items": 33,
+    "resonance_count": 3,
+    "antigravity_count": 16,
+    "muse_count": 14
+  },
+  "highlights": [
+    {
+      "title": "美军精确打击古巴哈瓦那港军事设施，古巴谴责侵略并宣布断交",
+      "category_id": "world-politics",
+      "category_label": "国际时政",
+      "source_tag": "🔥 双源共振",
+      "reason": "美军直接精确打击古巴哈瓦那港军事设施并触发断交与联合国谴责，标志西半球地缘对抗骤然升级至军事冲突边缘。"
+    },
+    {
+      "title": "特朗普称不会签署芯片出口管制法案，以免损害中美关系",
+      "category_id": "world-politics",
+      "category_label": "国际时政",
+      "source_tag": "🔥 双源共振",
+      "reason": "特朗普称不签芯片出口管制法案以免损中美关系，在保留法案推进空间的同时释放对华外交缓冲信号，影响跨年科技博弈预期。"
+    },
+    {
+      "title": "美国防部将长鑫存储移出中国军事企业名单",
+      "category_id": "tech-ai",
+      "category_label": "科技与 AI",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "美国防部遵从上诉法院判例将长鑫存储移出涉军企业名单，为国产存储芯片企业在美供应链与合规层面赢得关键喘息窗口。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "china-politics",
+      "emoji": "🇨🇳",
+      "name": "中国时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-29-china-politics-2",
+          "title": "（年终特稿）国产算力撑起中国AI下一程",
+          "summary": "中新社北京12月28日电 (记者 刘亮)回望2026年，中国国产算力正加速走向台前。年末涌现的一系列标志性产业进展清晰昭示：国产算力底座日渐夯实，未来有望撑起中国人工智能(AI)下一程发展。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10756164.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-china-politics-muse-8",
+          "title": "全国人大常委会审议国有资产法、刑事诉讼法修正草案等",
+          "summary": "十四届全国人大常委会第二十六次会议12月28日上午在北京人民大会堂举行第一次全体会议，赵乐际主持，常委会组成人员151人出席。会议听取国有资产法草案和刑事诉讼法修正草案修改情况汇报，宪法和法律委员会建议经本次会议审议后将两项草案提请十四届全国人大五次会议审议。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.news.cn/politics/leaders/20261228/7f2318ed687b4fcba11e4cd8fa2eb82f/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-china-politics-muse-9",
+          "title": "澜湄合作第五次领导人会议发表《桂林宣言》",
+          "summary": "澜沧江－湄公河合作第五次领导人会议12月27日至29日在广西桂林举行，中国与柬、老、缅、泰、越六国政府首脑与会。会议以“共启金色新十年，共绘合作新图景”为主题，发表《桂林宣言》，承诺深化地区和平稳定与可持续发展合作。",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://politics.gmw.cn/2026-12/28/content_39178882.htm",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-china-politics-muse-10",
+          "title": "李强主持中柬泰三方会晤，会后发表桂林共识",
+          "summary": "12月28日，国务院总理李强与柬埔寨首相洪玛奈、泰国总理阿努廷在广西桂林出席中柬泰三方领导人会晤。李强表示当前柬泰边境保持停火态势、两国关系逐步趋稳向好，柬泰愿巩固停火、保持对话并尽早恢复正常关系，会后发表中柬泰领导人会晤桂林共识。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "http://www.xinhuanet.com/20261228/c29a4508a4664a549506e92a3068cb38/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-china-politics-muse-11",
+          "title": "31日起寒潮影响中东部大部，局地降温超12℃",
+          "summary": "中国气象局12月28日预报，未来三天全国大部天气晴好、气温回升，但12月31日至2027年1月2日寒潮将影响我国中东部大部，气温普遍下降6至8℃，多地下降8至10℃、局地超过12℃。12月28日至30日新疆、西藏、青海等地有小到中雪，西藏南部等地部分地区有大到暴雪。来源：中国气象局",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.cma.gov.cn/2011xwzx/2011xqxxw/2011xzytq/202612/t20261228_8212179.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "world-politics",
+      "emoji": "🌍",
+      "name": "国际时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-29-world-politics-2",
+          "title": "特朗普称不会签署芯片出口管制法案，以免损害中美关系",
+          "summary": "美国总统特朗普表示，相关芯片出口管制法案将损害美中关系，因此他不会亲自签署，但仍会允许该法案在未经其签署的情况下继续推进。",
+          "why_matters": "既释放缓和对华经贸关系的政治姿态，又通过“不签字但放行”保留对华技术遏制筹码，凸显美对华科技政策的双轨博弈。",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/cvj665w798g7o/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "resonance",
+          "origin_label": "🔥 双源共振",
+          "muse_note": "特朗普称不签署芯片管制法案，中方警告必将反制：美国总统特朗普当地时间12月27日表示不会签署《2026年出口管制现代化法案》，称其没有必要且会严重损害美中关系；该法案12月21日由国会通过，预计2027年1月1日自动生效。外交部发言人毛宁12月28日敦促美方不得推动法案落地实施，否则中方必将坚决反制。来源：新浪财经"
+        },
+        {
+          "id": "2026-12-29-world-politics-1",
+          "title": "美军精确打击古巴哈瓦那港军事设施，古巴谴责侵略并宣布断交",
+          "summary": "当地时间12月28日凌晨，美国总统特朗普下令美军对古巴哈瓦那港军事设施及海军造船厂实施精确打击，称投下32枚制导炸弹并摧毁其进攻性无人机与导弹项目，同时表示暂无再次打击计划。古巴随后宣布与美断交，并指责袭击违反国际法与《联合国宪章》。",
+          "why_matters": "美古冲突急剧升级至直接军事打击与断交，恐重塑美洲安全格局并引发国际外交连锁反应。",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/cq622ekp6e36o/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "resonance",
+          "origin_label": "🔥 双源共振",
+          "muse_note": "Muse 简报补充了打击发生于28日凌晨、具体目标为哈瓦那港海军造船厂及投弹数量（32枚），并援引古巴外交部称其构成侵略行为。"
+        },
+        {
+          "id": "2026-12-29-china-politics-3",
+          "title": "古巴副外长：“为了祖国，不惜牺牲；我们终将胜利！”",
+          "summary": "中新网12月28日电 据美国有线电视新闻网(CNN)报道，当地时间28日，古巴外交部副部长德科西奥在社交媒体上说：“为了祖国，不惜牺牲；我们终将胜利！”",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-28/10756130.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-world-politics-3",
+          "title": "炸完古巴硬刚法国，特朗普回呛马克龙：法国和古巴毫无瓜葛，为什么要来插手？",
+          "summary": "炸完古巴硬刚法国，特朗普回呛马克龙：法国和古巴毫无瓜葛，为什么要来插手？你该操心法国，“很快就要卸任的法国总统”｜国际早茶",
+          "why_matters": "",
+          "source_name": "中国新闻网国际 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756361.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-world-politics-muse-13",
+          "title": "古特雷斯谴责美国打击古巴，呼吁降级与对话",
+          "summary": "联合国秘书长古特雷斯12月28日在纽约谴责美国对古巴的军事打击，称其违反国际法，并呼吁各方保持最大限度克制、缓和紧张局势。据古巴当局说法，清晨袭击损坏一处军事设施、引发短暂火灾并造成1人受伤。来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/world/americas/un-chief-guterres-condemns-us-strikes-cuba-calls-de-escalation-2026-12-28/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-world-politics-muse-15",
+          "title": "拉夫罗夫称俄罗斯不会同意与乌克兰永久停火",
+          "summary": "俄罗斯外长拉夫罗夫12月28日对塔斯社表示，俄罗斯不会同意与乌克兰达成永久停火，认为乌方会借此重整和恢复军力，并称在未达成协议前军事行动将继续。俄乌双方此前已同意在西方圣诞节、新年和东正教圣诞节期间实施三轮短期假期停火。来源：新华社",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://english.news.cn/europe/20261228/bd2e239cf012428cb8b5fe89a1ca0bf6/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "tech-ai",
+      "emoji": "🤖",
+      "name": "科技与 AI",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-29-tech-ai-1",
+          "title": "2027年AI带给技术工人的“礼物”或是更多待修补的安全漏洞",
+          "summary": "人工智能尚未引发大规模失业危机，但在提升开发效率的同时正挤压初级程序员的生存空间，并因生成代码隐患对企业网络安全防御与漏洞修补提出更高要求。",
+          "why_matters": "AI编程普及正在将软件工程痛点从“写代码”加速转移至“安全审计与漏洞治理”。",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-tech-ai-2",
+          "title": "猜词游戏能否成为评估与约束前沿AI模型的有效标尺？",
+          "summary": "Perplexity 推出一种基于猜词机制的基准方法，试图精准衡量前沿人工智能模型的推理能力，但在实际评估有效性上仍面临复杂挑战。",
+          "why_matters": "",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-tech-ai-muse-1",
+          "title": "美国防部将长鑫存储移出中国军事企业名单",
+          "summary": "美国国防部12月28日在《联邦公报》发布通知，将中国存储芯片制造商长鑫存储移出五角大楼“中国军事企业”名单。通知称此举是遵从美国上诉法院8月18日就禾赛科技案作出的裁决，同时保留今后以其他理由重新列入的权利。来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/technology/us-removes-cxmt-pentagons-list-chinese-military-companies-notice-shows-2026-12-28/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-tech-ai-muse-2",
+          "title": "小鹏极睿智芯首亮相，图灵芯片拓展至L4重载运输",
+          "summary": "12月28日，小鹏集团旗下极睿智芯与斯年智驾、均胜电子旗下均联智行签署战略合作框架协议，将联合开发面向重载场景的高算力域控制器和L4级重载物理人工智能解决方案，率先在干线物流、封闭及限定作业场景推进商业化。小鹏图灵AI芯片单颗有效算力达750 TOPS，支持在端侧运行最高300亿参数大模型。来源：经济网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.ceweekly.cn/economic/industry/2026/1228/505191.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-tech-ai-muse-3",
+          "title": "零跑成首个年销破百万辆新势力，2027年目标140万辆",
+          "summary": "零跑汽车12月28日宣布2026年全球交付超100万辆，提前达成年度目标，成为中国造车新势力首个年销破百万品牌。创始人朱江明提出2027年全球销量140万辆目标，并称自研世界模型辅助驾驶将在多款产品量产上车。来源：新浪财经",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfshhm0284858.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "emoji": "💹",
+      "name": "财经与商业",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-29-finance-2",
+          "title": "明年1月1日起部分商品关税将调整，带来哪些实惠与便利？",
+          "summary": "国务院关税税则委员会近日发布2027年关税调整方案公告，明确自明年1月1日起依据经济社会发展新变化，对部分进出口商品的关税税率和税目进行优化调整，进一步释放外贸便利与消费红利。",
+          "why_matters": "岁末关税微调直接映射2027年国家在稳外贸、扩内需与关键产业供应链降本方面的政策导向。",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756350.shtml",
+          "origin": "resonance",
+          "origin_label": "🔥 双源共振",
+          "muse_note": "2027年我国对936项商品实施进口暂定税率：国务院关税税则委员会12月28日发布公告，2027年1月1日起调整部分商品进口关税税率和税目，对936项商品实施低于最惠国税率的进口暂定税率。调整后税则本国子目共8982项，2027年继续对25项自贸协定或优惠贸易安排下原产于35个国家或地区的部分货物实施协定税率。来源：新华网"
+        },
+        {
+          "id": "2026-12-29-finance-1",
+          "title": "“过山车”行情放缓 机构看多2027年金价走势",
+          "summary": "“过山车”行情放缓 机构看多2027年金价走势",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756358.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-finance-muse-4",
+          "title": "2025年GDP最终核实为1400573亿元，增长5.0%",
+          "summary": "国家统计局12月28日公告，经最终核实，2025年GDP现价总量为1400573亿元，比初步核算数减少1306亿元。按不变价格计算，2025年GDP比上年增长5.0%，与初步核算数相同。来源：国家统计局",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-finance-muse-5",
+          "title": "证监会联合央行等部门完善资本市场稳市机制",
+          "summary": "近日，证监会主席吴清带队分别赴中国人民银行、国务院国资委和金融监管总局，就完善资本市场稳市机制、深化投融资综合改革与潘功胜、程福波、丁向群交流。各方表示将加强协同，实施好存量政策并谋划出台更多增量政策，优化中央汇金类“平准基金”功能。来源：证券时报",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.stcn.com/article/detail/4397661.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-finance-muse-6",
+          "title": "A股缩量整理，沪指跌0.11%成交额降至1.13万亿元",
+          "summary": "12月28日A股三大指数涨跌不一，沪指报3553.67点跌0.11%，深成指报10274.88点跌0.34%，创业板指报2194.40点涨0.23%，科创50指数跌1.83%。沪深两市成交额1.13万亿元，较上一交易日缩量919亿元。来源：新浪财经",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.cn/stock/dpps/2026-12-28/detail-inkfsnqi0208349.d.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-finance-muse-7",
+          "title": "香港11月出口同比大增43.3%，AI电子产品成核心引擎",
+          "summary": "香港政府统计处12月28日公布，2026年11月香港商品整体出口货值达6721亿港元，同比增长43.3%；进口货值7085亿港元，同比增长36.9%。港府发言人指出，出口高增主要受人工智能相关电子产品外需持续旺盛带动。",
+          "why_matters": "印证全球AI硬件周期仍在高位放量，转口贸易数据直观反映亚洲电子供应链景气度。",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.censtatd.gov.hk/sc/press_release_detail.html?id=5840",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "science-society",
+      "emoji": "🔬",
+      "name": "科学 / 社会热点",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-29-science-society-1",
+          "title": "研究显示：与AI对话仅5分钟即可改变近三分之一受试者的错误观念",
+          "summary": "最新研究发现，与AI聊天机器人进行五分钟对话便能说服近三分之一的参与者放弃错误信念，且聊天机器人在特定交互认知情境下展现出极强的说服力。",
+          "why_matters": "揭示大语言模型在信息纠偏与舆论引导中的潜在影响力，亦为AI伦理监管敲响警钟。",
+          "source_name": "ScienceDaily (sciencedaily.com)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-29-science-society-2",
+          "title": "自1972年密封保存的阿波罗17号月岩揭示异于地球的化学特征",
+          "summary": "科学家在分析自1972年密封至今的阿波罗17号月球样本时，发现了地球上从未见过的神秘硫同位素特征，有望为揭示月球早期大气演化与化学保存机制提供关键线索。",
+          "why_matters": "",
+          "source_name": "ScienceDaily (sciencedaily.com)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "github-trending",
+      "emoji": "🔥",
+      "name": "GitHub 热门项目",
+      "kind": "github",
+      "items": [
+        {
+          "id": "2026-12-29-github-trending-1",
+          "title": "Panniantong/Agent-Reach",
+          "summary": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 1,
+          "repo": "Panniantong/Agent-Reach",
+          "badge": "Python｜今日 +2,232 Stars"
+        },
+        {
+          "id": "2026-12-29-github-trending-2",
+          "title": "Thysrael/Horizon",
+          "summary": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/Thysrael/Horizon",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 2,
+          "repo": "Thysrael/Horizon",
+          "badge": "Python｜今日 +1,853 Stars"
+        },
+        {
+          "id": "2026-12-29-github-trending-3",
+          "title": "BitterSecurity/Decepticon",
+          "summary": "红队自主黑客代理",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 3,
+          "repo": "BitterSecurity/Decepticon",
+          "badge": "Python｜今日 +1,546 Stars"
+        },
+        {
+          "id": "2026-12-29-github-trending-4",
+          "title": "0x0funky/agent-sprite-forge",
+          "summary": "面向游戏开发的 Agent 技能工具，可将自然语言需求转化为角色、动作与地图等 2D 游戏美术资产，并支持直接在浏览器中试玩生成后的完整游戏。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 4,
+          "repo": "0x0funky/agent-sprite-forge",
+          "badge": "Python｜今日 +1,492 Stars"
+        },
+        {
+          "id": "2026-12-29-github-trending-5",
+          "title": "opendatalab/MinerU",
+          "summary": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/opendatalab/MinerU",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 5,
+          "repo": "opendatalab/MinerU",
+          "badge": "Python｜今日 +1,071 Stars"
+        },
+        {
+          "id": "2026-12-29-github-trending-6",
+          "title": "lusor-ai/lusor",
+          "summary": "将 AI Agent 能力延伸至移动端，支持在云端大规模部署与调度真实的 iPhone 和 Android 设备。",
+          "why_matters": "云端真机集群是移动端自动化测试与跨App智能体落地的重要基础设施。",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/lusor-ai/lusor",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 6,
+          "repo": "lusor-ai/lusor",
+          "badge": "TypeScript｜今日 +920 Stars"
+        },
+        {
+          "id": "2026-12-29-github-trending-7",
+          "title": "sergebulaev/linkedin-skills",
+          "summary": "专为 Claude Code 与 Codex 打造的 12 项 LinkedIn 运营技能集，涵盖拟人化帖子撰写、高互动评论生成、信息流分析及内容发布工作流构建。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/sergebulaev/linkedin-skills",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 7,
+          "repo": "sergebulaev/linkedin-skills",
+          "badge": "Python｜今日 +910 Stars"
+        },
+        {
+          "id": "2026-12-29-github-trending-8",
+          "title": "thisnick/agent-wechat",
+          "summary": "支持桌面端、CLI、API 及 OpenClaw 等 AI Agent 接入的开源微信客户端替代方案。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 8,
+          "repo": "thisnick/agent-wechat",
+          "badge": "Rust｜今日 +841 Stars"
+        }
+      ]
+    },
+    {
+      "id": "muse-picks",
+      "emoji": "🌟",
+      "name": "Muse 独家精选",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-29-muse-picks-muse-14",
+          "title": "普京承认俄导弹侵犯芬兰领空，称技术故障并道歉",
+          "summary": "俄罗斯总统普京12月28日主动致电芬兰总统斯图布，通话约45分钟，承认一枚俄罗斯Kh-101巡航导弹上周因技术故障侵犯芬兰领空，并就此向芬兰道歉。芬兰空军12月23日在领空内击落该导弹，芬俄边防部门定于12月29日会面。来源：联合早报",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.zaobao.com.sg/news/world/story20261229-10217033",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    }
+  ],
+  "executive_brief": "今日国际局势与半导体博弈呈现剧烈分化：美军精确打击古巴哈瓦那港军事设施引发断交风波及联合国谴责，俄导弹误入芬兰领空亦凸显地缘外溢风险；与此同时，特朗普表态不签署芯片出口管制法案、美防部将长鑫存储移出涉军名单，叠加中国2027年关税调整与金融监管协同完善稳市机制，为供应链与资本市场释放缓冲信号。技术与开源侧，物理AI加速向重载物流落地，GitHub热榜则集中涌现云端真机操控与全网检索等Agent基础设施。",
+  "ai_refined_by": "Gemini (gemini-4-hydrogen)",
+  "ai_refine_stats": {
+    "semantic_merges": 1,
+    "reclassified": 1,
+    "polished": 12,
+    "dropped": 3
+  }
+}

@@ -1,38 +1,38 @@
 {
   "date": "2026-12-28",
   "title": "每日权威早报与 GitHub 热点",
-  "generated_at": "2026-12-28T08:33:47+08:00",
+  "generated_at": "2026-12-29T08:28:52+08:00",
   "sources_present": [
     "antigravity",
     "muse"
   ],
   "stats": {
-    "total_items": 35,
+    "total_items": 38,
     "resonance_count": 0,
-    "antigravity_count": 19,
+    "antigravity_count": 22,
     "muse_count": 16
   },
   "highlights": [
     {
-      "title": "全国人大常委会12月28日起审议人工智能法草案等",
+      "title": "江西省委原常委任珠峰接受审查调查",
       "category_id": "china-politics",
       "category_label": "中国时政",
-      "source_tag": "🌟 Muse 推荐",
-      "reason": "人工智能法草案提请全国人大常委会审议，同步推进金融法等三审，标志着2027年我国AI治理与金融监管顶层框架加速成型。"
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "中新网12月27日电 据中央纪委国家监委网站消息，江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。"
     },
     {
-      "title": "特朗普警告芯片出口限令或引爆冲突，表态不会签署相关法案",
+      "title": "特朗普警告共和党人芯片出口法案将使对台湾的攻击“不可避免”",
       "category_id": "tech-ai",
       "category_label": "科技与 AI",
       "source_tag": "🛰️ 反重力精选",
-      "reason": "特朗普明确拒签严格芯片出口限制法案并警告地缘升级风险，折射美国对华半导体封锁在白宫与国会之间存在显著分歧与博弈。"
+      "reason": "据报道，代表唐纳德·特朗普总统发出的一条信息警告国会共和党人，新的芯片出口管制“实际上可能会导致第三次世界大战”。"
     },
     {
-      "title": "我国日均词元调用量超1200万亿",
-      "category_id": "tech-ai",
-      "category_label": "科技与 AI",
-      "source_tag": "🌟 Muse 推荐",
-      "reason": "国内日均词元调用量半年翻倍突破1200万亿，直观印证大模型推理需求正从技术尝鲜迈向规模化商业落地的爆发拐点。"
+      "title": "冷热皆宜、长短可选！元旦旅游市场持续升温",
+      "category_id": "finance",
+      "category_label": "财经与商业",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "2027年元旦假期临近，旅游市场持续升温。北上赏冰雪、南下享暖阳，短途周边游、演唱会跨年等多元需求集中释放，勾勒出一幅“冷热皆宜、长短可选”的假日消费图景。"
     }
   ],
   "sections": [
@@ -54,9 +54,20 @@
           "muse_note": ""
         },
         {
+          "id": "2026-12-28-china-politics-2",
+          "title": "东西问｜王洋：AI时代，看史前造物如何展示美学",
+          "summary": "中新社记者 史轶夫",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/dxw/2026/12-27/10755660.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
           "id": "2026-12-28-china-politics-3",
-          "title": "东西问｜卡拉巴耶娃：互为近邻，中哈民众为何仍需“重新认识”彼此",
-          "summary": "中新社“东西问”专栏访谈报道，围绕中哈两国地缘相邻却仍存在认知落差的现状，探讨双方民众深化理解的现实路径。",
+          "title": "东西问丨卡拉巴耶娃：互为近邻，中哈民众为何仍需“重新认识”彼此？",
+          "summary": "中新社记者 单璐",
           "why_matters": "",
           "source_name": "中国新闻网 (chinanews.com.cn)",
           "url": "https://www.chinanews.com.cn/dxw/2026/12-27/10755661.shtml",
@@ -104,6 +115,17 @@
           "why_matters": "",
           "source_name": "Muse 每日简报",
           "url": "https://news.guilinlife.com/article/5lk9a022a04fc3dd53d5.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-china-politics-muse-12",
+          "title": "央视《新闻联播》关注服务贸易与冬季旅游",
+          "summary": "12月27日央视《新闻联播》播出服务贸易提质向优和我国冬季旅游市场南北两旺等报道。报道提及今年前10个月我国服务进出口总额63993.9亿元，同比增长8.7%。（来源：新浪财经）",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfquez5666239.shtml",
           "origin": "muse",
           "origin_label": "🌟 Muse 推荐",
           "muse_note": ""
@@ -170,14 +192,36 @@
       "items": [
         {
           "id": "2026-12-28-tech-ai-1",
-          "title": "特朗普警告芯片出口限令或引爆冲突，表态不会签署相关法案",
-          "summary": "据TechCrunch与BBC报道，美国总统特朗普警告国会共和党人，严格限制AI芯片出口的新法案可能损害中美关系并引发严重地缘冲突，甚至导致对台动武风险上升。特朗普表示不会签署该法案，但仍将允许法案在未经其签署的情况下继续推进。",
-          "why_matters": "凸显美国对华AI算力封锁政策在行政与立法部门间的博弈与微妙妥协。",
+          "title": "特朗普警告共和党人芯片出口法案将使对台湾的攻击“不可避免”",
+          "summary": "据报道，代表唐纳德·特朗普总统发出的一条信息警告国会共和党人，新的芯片出口管制“实际上可能会导致第三次世界大战”。",
+          "why_matters": "",
           "source_name": "TechCrunch (techcrunch.com)",
           "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
-          "muse_note": "BBC商业补充指出，特朗普认为该法案有损中美关系且不会签字放行，但未行使否决权阻止其推进。"
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-tech-ai-2",
+          "title": "厌倦了末日卷轴？尝试这些应用程序",
+          "summary": "打破末日滚动的循环很困难，但有很多应用程序可以帮助您将更多时间花在有吸引力和高效的内容上。",
+          "why_matters": "",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-tech-ai-3",
+          "title": "最新的 Yoto Mini 是我孩子最喜欢（也是唯一）的小工具",
+          "summary": "Yoto Mini 是我在生孩子之前想有借口尝试的设备之一。我的意思是，看看它。嗯，我现在有一个快三岁的孩子了，他喜欢音乐。我儿子已经……",
+          "why_matters": "",
+          "source_name": "The Verge (theverge.com)",
+          "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
         },
         {
           "id": "2026-12-28-tech-ai-muse-2",
@@ -221,17 +265,6 @@
       "kind": "news",
       "items": [
         {
-          "id": "2026-12-28-china-politics-muse-12",
-          "title": "央视《新闻联播》关注服务贸易与冬季旅游",
-          "summary": "12月27日央视《新闻联播》播出服务贸易提质向优和我国冬季旅游市场南北两旺等报道。报道提及今年前10个月我国服务进出口总额63993.9亿元，同比增长8.7%。（来源：新浪财经）",
-          "why_matters": "",
-          "source_name": "Muse 每日简报",
-          "url": "https://finance.sina.com.cn/wm/2026-12-27/doc-inkfquez5666239.shtml",
-          "origin": "muse",
-          "origin_label": "🌟 Muse 推荐",
-          "muse_note": ""
-        },
-        {
           "id": "2026-12-28-finance-1",
           "title": "冷热皆宜、长短可选！元旦旅游市场持续升温",
           "summary": "2027年元旦假期临近，旅游市场持续升温。北上赏冰雪、南下享暖阳，短途周边游、演唱会跨年等多元需求集中释放，勾勒出一幅“冷热皆宜、长短可选”的假日消费图景。",
@@ -244,11 +277,22 @@
         },
         {
           "id": "2026-12-28-finance-2",
-          "title": "多部门密集部署，明确2027年经济工作重点任务",
-          "summary": "近期多个国家部委相继召开工作会议，深入贯彻落实中央经济工作会议决策部署，围绕2027年宏观经济与产业政策重点任务作出具体安排。",
+          "title": "多部门研究部署，2027年要做这些事！",
+          "summary": "近期，多部门召开工作会议，深入贯彻落实中央经济工作会议决策部署，其中对2027年重点任务进行研究部署。这些要点值得关注↓",
           "why_matters": "",
           "source_name": "中国新闻网财经 (chinanews.com.cn)",
           "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755739.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-28-finance-3",
+          "title": "特朗普表示他不会签署严格限制人工智能芯片出口的法案",
+          "summary": "唐纳德·特朗普表示，该法案将损害美国与中国的关系，但他仍将允许该法案在没有他签署的情况下继续推进。",
+          "why_matters": "",
+          "source_name": "BBC 商业 (bbc.co.uk)",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
           "muse_note": ""
@@ -306,21 +350,10 @@
       "kind": "news",
       "items": [
         {
-          "id": "2026-12-28-china-politics-2",
-          "title": "东西问｜王洋：AI时代，史前造物如何展现人类美学",
-          "summary": "中新社“东西问”专栏访谈报道，探讨在人工智能快速发展的时代背景下，史前造物如何为当代审美与美学研究提供独特启示。",
-          "why_matters": "",
-          "source_name": "中国新闻网 (chinanews.com.cn)",
-          "url": "https://www.chinanews.com.cn/dxw/2026/12-27/10755660.shtml",
-          "origin": "antigravity",
-          "origin_label": "🛰️ 反重力精选",
-          "muse_note": ""
-        },
-        {
           "id": "2026-12-28-science-society-1",
-          "title": "研究显示AI聊天机器人五分钟对话可扭转近三分之一受试者观点",
-          "summary": "最新研究发现，仅与人工智能聊天机器人进行五分钟对话，便说服了近三分之一的参与者放弃原有错误认知，展现出AI在说服与观点引导方面的显著影响。",
-          "why_matters": "提示生成式AI在信息传播与舆论引导上的高渗透效力及其潜在治理挑战。",
+          "title": "AI 只需 5 分钟就改变了近三分之一的人的想法",
+          "summary": "与人工智能聊天机器人进行的五分钟对话说服了近三分之一的参与者放弃了错误的信念。令人惊讶的是，当人们认为我们……时，聊天机器人最具说服力。",
+          "why_matters": "",
           "source_name": "ScienceDaily (sciencedaily.com)",
           "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
           "origin": "antigravity",
@@ -329,8 +362,8 @@
         },
         {
           "id": "2026-12-28-science-society-2",
-          "title": "1972年密封至今的月球岩石样本揭示独特硫化学特征",
-          "summary": "科学家分析自1972年阿波罗17号任务带回并密封保存的月球岩石样本时，发现一种与地球已知物质截然不同的神秘硫特征，或有助于揭示月球古代大气及化学演化历史。",
+          "title": "自 1972 年以来密封的月球岩石揭示了与地球上任何东西都不同的化学特征",
+          "summary": "科学家在分析阿波罗 17 号样本时发现了一种神秘的硫特征，与地球上发现的任何东西都不同。它可以揭示月球古代大气的证据或保存化学物质……",
           "why_matters": "",
           "source_name": "ScienceDaily (sciencedaily.com)",
           "url": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
@@ -349,8 +382,8 @@
         {
           "id": "2026-12-28-github-trending-1",
           "title": "Panniantong/Agent-Reach",
-          "summary": "为AI智能体提供覆盖全网的信息检索与读取能力，支持通过单一命令行工具零API费用访问Twitter、Reddit、YouTube、GitHub、B站及小红书等平台。",
-          "why_matters": "低成本打通多平台异构数据源，补齐本地Agent实时联网感知短板。",
+          "summary": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
+          "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/Panniantong/Agent-Reach",
           "origin": "antigravity",
@@ -391,7 +424,7 @@
         {
           "id": "2026-12-28-github-trending-4",
           "title": "opendatalab/MinerU",
-          "summary": "将PDF、Office等复杂排版文档高保真转换为适用于智能体工作流与大语言模型训练推理的Markdown和JSON格式。",
+          "summary": "将 PDF 和 Office 文档等复杂文档转换为适合您的 Agentic 工作流程的 LLM 就绪 Markdown/JSON。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/opendatalab/MinerU",
@@ -405,7 +438,7 @@
         {
           "id": "2026-12-28-github-trending-5",
           "title": "0x0funky/agent-sprite-forge",
-          "summary": "面向AI智能体的2D游戏美术生成技能集，可将自然语言需求转化为角色、动作与地图资产，并支持直接在浏览器中试玩完整游戏。",
+          "summary": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/0x0funky/agent-sprite-forge",
@@ -419,7 +452,7 @@
         {
           "id": "2026-12-28-github-trending-6",
           "title": "sergebulaev/linkedin-skills",
-          "summary": "一套面向Claude Code与Codex的12项LinkedIn运营技能集，支持拟人化帖文撰写、评论互动、动态分析及内容发布工作流构建。",
+          "summary": "克劳德的 LinkedIn 技能。 12 项 Claude Code 和 Codex 技能，可撰写听起来很人性化的 LinkedIn 帖子、撰写引人注目的评论、分析您的提要以及构建发布平台……",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/sergebulaev/linkedin-skills",
@@ -433,7 +466,7 @@
         {
           "id": "2026-12-28-github-trending-7",
           "title": "google/or-tools",
-          "summary": "谷歌开源的运筹学优化求解工具套件，广泛用于解决组合优化、路径规划、资源调度及线性规划等复杂决策问题。",
+          "summary": "谷歌的运筹学工具：",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/google/or-tools",
@@ -447,7 +480,7 @@
         {
           "id": "2026-12-28-github-trending-8",
           "title": "google-gemini/demolab",
-          "summary": "用于构建和复现Gemini模型演示案例的官方技能模块、提示词模板及配套脚本集合。",
+          "summary": "用于构建和重现 Gemini 模型演示的技能、提示和脚本",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/google-gemini/demolab",
@@ -501,13 +534,5 @@
         }
       ]
     }
-  ],
-  "executive_brief": "今日宏观与科技双线交织。国内方面，十四届全国人大常委会今起审议人工智能法、金融法等重磅草案，叠加前11个月工业利润稳增14.8%及日均词元调用量突破1200万亿，政策定调与算力需求形成共振；国际博弈持续升温，美方芯片出口法案引发内部剧烈角力，中方如期完成对美两起贸易壁垒调查，多线地缘摩擦加剧。开源社区则加速围绕智能体联网检索、文档结构化解析及多模态工具链展开实战迭代。",
-  "ai_refined_by": "Gemini (gemini-4-hydrogen)",
-  "ai_refine_stats": {
-    "semantic_merges": 1,
-    "reclassified": 2,
-    "polished": 11,
-    "dropped": 2
-  }
+  ]
 }
