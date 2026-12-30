@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-30",
+  "title": "每日权威早报与 GitHub 热点",
+  "generated_at": "2026-12-30T08:28:37+08:00",
+  "sources_present": [
+    "antigravity",
+    "muse"
+  ],
+  "stats": {
+    "total_items": 36,
+    "resonance_count": 2,
+    "antigravity_count": 21,
+    "muse_count": 13
+  },
+  "highlights": [
+    {
+      "title": "“以旧换新”新目录来了！看看哪些能省钱？",
+      "category_id": "finance",
+      "category_label": "财经与商业",
+      "source_tag": "🔥 双源共振",
+      "reason": "双源共同聚焦：2027年“两新”政策29日发布，“以旧换新 设备更新”有了新目录。明年，哪些商品纳入了补贴范围，可以帮咱们老百姓省钱？"
+    },
+    {
+      "title": "英法在安理会反对美国打击古巴 外媒：凸显跨大西洋同盟裂痕",
+      "category_id": "world-politics",
+      "category_label": "国际时政",
+      "source_tag": "🔥 双源共振",
+      "reason": "双源共同聚焦：中新网12月30日电 据路透社报道，当地时间29日，联合国安理会就古巴局势举行紧急会议，英国、法国在内的多国代表谴责或反对美国此次军事行动。"
+    },
+    {
+      "title": "韩国济州航空空难两周年之际 韩政府发布中期调查报告",
+      "category_id": "china-politics",
+      "category_label": "中国时政",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "中新网12月30日电 据韩联社报道，当地时间12月29日，在韩国济州航空“12·29”空难事件两周年之际，韩国航空铁道事故调查委员会(航铁委)发布了事故…"
+    }
+  ],
+  "sections": [
+    {
+      "id": "china-politics",
+      "emoji": "🇨🇳",
+      "name": "中国时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-30-china-politics-1",
+          "title": "韩国济州航空空难两周年之际 韩政府发布中期调查报告",
+          "summary": "中新网12月30日电 据韩联社报道，当地时间12月29日，在韩国济州航空“12·29”空难事件两周年之际，韩国航空铁道事故调查委员会(航铁委)发布了事故中期调查报告，但报告未包含对事故主要原因的分析判定。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756979.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-china-politics-2",
+          "title": "普京与古巴国家主席通话：俄方坚定支持古巴政府和人民",
+          "summary": "中新网12月30日电 据俄罗斯卫星通讯社报道，当地时间29日，俄罗斯总统普京同古巴国家主席迪亚斯-卡内尔通电话，表达了对古巴政府和人民的坚定支持。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-30/10756970.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-china-politics-3",
+          "title": "外媒：两架美F-16战机在机场发生碰撞并起火",
+          "summary": "中新网12月30日电 综合美国广播公司(ABC)、路透社等外媒报道，当地时间12月29日，两架美国空军F-16战斗机在亚利桑那州图森国际机场滑行时发生碰撞，随后起火，两名飞行员均及时逃离，未见明显受伤。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756969.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-china-politics-muse-7",
+          "title": "2026年中国航天发射达99次创历史新高，商业发射66次",
+          "summary": "国家航天局12月29日公布，2026年我国航天发射次数达到99次、再创新高，其中商业航天发射66次，并完成11次海上发射，形成陆地为主、海上为辅的陆海协同发射局面。国家航天局预计2027年全国航天发射次数将突破100次。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "http://www.news.cn/20261229/4e2da42ff9c748e485fbb6aececfa178/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-china-politics-muse-8",
+          "title": "单抗类生物药首次全国集采开标，45个产品拟中选",
+          "summary": "12月29日，单克隆抗体类生物药首次全国集采在安徽合肥开标，8个单抗类注射剂品种全部采购成功，24家企业的45个产品拟中选。此次集采有全国7000余家医药机构参与、采购需求量1460多万支，结果预计将于2027年6月底前落地。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "http://www.xinhuanet.com/20261229/e20ecfaf642249d9982956cf5e0f27b0/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-china-politics-muse-9",
+          "title": "国产运12E完成南极首飞，跨9国飞行32000公里",
+          "summary": "新华社12月29日报道，我国自主研制的运12E固定翼飞机北京时间12月21日降落南极中山冰雪机场，实现国产固定翼飞机首次南极洲内飞行、首次降落我国南极自主冰雪机场。该机从西安出发跨越9国20余个机场，累计转场36架次、138小时，航程达32000公里。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.news.cn/tech/20261229/761955fc32e24f3c8f447f707c4455d1/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-china-politics-muse-10",
+          "title": "香港北部都会区九个新发展区全面启动建设",
+          "summary": "新华社12月29日报道，香港北部都会区九个新发展区2026年全面动起来，其中四个已进入建设阶段，河套香港园区已开园运作。目前北都累计产出约120公顷熟地，未来五年预计将产出约900公顷熟地。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.news.cn/20261229/5cf3640674e0454085604bf14cd178cd/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "world-politics",
+      "emoji": "🌍",
+      "name": "国际时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-30-world-politics-3",
+          "title": "英法在安理会反对美国打击古巴 外媒：凸显跨大西洋同盟裂痕",
+          "summary": "中新网12月30日电 据路透社报道，当地时间29日，联合国安理会就古巴局势举行紧急会议，英国、法国在内的多国代表谴责或反对美国此次军事行动。",
+          "why_matters": "",
+          "source_name": "中国新闻网国际 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-30/10756980.shtml",
+          "origin": "resonance",
+          "origin_label": "🔥 双源共振",
+          "muse_note": "安理会紧急会议讨论古巴局势，英法罕见不支持美国打击：联合国安理会12月29日就美国打击古巴举行紧急会议，这是该事件的新进展：英国和法国在会上表示未见足以证明军事行动符合国际法的证据、无法支持美方行动，中国和俄罗斯谴责打击并呼吁停止军事活动、开展对话。美国驻联合国大使沃尔兹则为打击辩护，称行动旨在阻止古巴发展进攻性军事能力。来源：Reuters"
+        },
+        {
+          "id": "2026-12-30-world-politics-1",
+          "title": "美国轰炸古巴如何影响中国在拉美战略部署？",
+          "summary": "BBC中文访问研究中美关系及拉丁美洲事务专家，梳理中古两国关系连结，分析美国军事行动背后的战略考量及其潜在影响。",
+          "why_matters": "",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/cv622x0y9g75o/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-world-politics-2",
+          "title": "跨党派施压后 贝安德称英国「不能支持」美国轰炸古巴",
+          "summary": "贝安德称，英国政府尚未看到足以证明美国采取军事行动有正当理由的证据。",
+          "why_matters": "",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/c5744kdrkerpo/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-world-politics-muse-13",
+          "title": "特朗普据报考虑未来数周恢复对伊朗大规模军事行动",
+          "summary": "据Axios援引两名美国消息人士报道，总统特朗普仍在考虑未来数周恢复对伊朗的大规模军事行动。美国副总统万斯12月29日与以色列国家安全顾问尼赞·阿隆会谈，讨论伊朗战争走向及地区安全协调。来源：The Hindu BusinessLine",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.thehindubusinessline.com/news/world/trump-weighs-resuming-major-military-operations-against-iran-in-coming-weeks/article71870428.ece",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "tech-ai",
+      "emoji": "🤖",
+      "name": "科技与 AI",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-30-tech-ai-1",
+          "title": "Meta一直在兜售一个关于人工智能的阳光故事，但私下里，其首席人工智能官描绘了一幅不同的图画",
+          "summary": "如果您认为有什么事情是私人的，请询问 Alexandr Wang 今天过得怎么样。",
+          "why_matters": "",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-tech-ai-2",
+          "title": "我们挖掘、我们纠缠、我们发布：我们最喜欢的 2026 年独家新闻",
+          "summary": "以下是我们最喜欢的一些项目列表，涵盖网络安全和国防、人工智能、电动汽车和自动驾驶汽车、风险投资和气候技术。",
+          "why_matters": "",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-tech-ai-3",
+          "title": "特朗普对古巴的打击使主要能源运输路线面临风险",
+          "summary": "特朗普政府本周对古巴军事设施的袭击突然使主要石油和天然气运输通道的安全受到质疑。美国是世界上最大的出口国...",
+          "why_matters": "",
+          "source_name": "The Verge (theverge.com)",
+          "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-tech-ai-muse-1",
+          "title": "公安部警告AI攻击银企直联，已有企业账户资金被盗",
+          "summary": "12月29日，公安部刑事侦查局通报，黑客借助AI批量扫描企业OA、ERP系统漏洞，入侵多家机构银企直联业务端口并伪造付款指令，已有企业账户资金被盗，部分企业出现千万级损失。通报列出七项防范措施，包括及时修复系统漏洞、开通网银二次核验和设置转账白名单。来源：联合早报",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.zaobao.com.sg/news/china/story20261229-10222112",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-tech-ai-muse-2",
+          "title": "谷歌称黑客窃取两款Gemini模型代码",
+          "summary": "谷歌12月29日表示，黑客在圣诞假期期间侵入托管Gemini模型的云端测试环境，窃取了Gemini 4 Hydrogen和Gemini 4 Carbon两款广泛可用AI模型的代码副本。该事件引发市场对AI安全与监管的进一步关注。来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-tech-ai-muse-3",
+          "title": "摩尔线程发布旗舰GPU S6000，AI算力达上代3倍",
+          "summary": "12月29日，摩尔线程在北京2026年MUSA开发者大会上发布旗舰GPU MTT S6000、智算服务器SGX6000H、256卡超节点C256及十万卡级智算集群方案夸娥3.0。公司称S6000支持FP4到FP64多种计算精度，AI算力、显存带宽、显存容量和芯片间互联带宽分别为上一代的3倍、2.7倍、1.8倍和1.7倍。来源：财新网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.caixin.com/2026-12-29/102520082.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-tech-ai-muse-4",
+          "title": "五大AI企业掌门人将于2027年2月赴美众议院听证",
+          "summary": "美国众议院能源和商务委员会12月29日宣布，将于2027年2月9日就AI风险与监管举行听证会。Anthropic、Alphabet、Meta、OpenAI和SpaceX五家企业的掌门人将出席接受议员质询。来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/world/us-house-panel-sets-february-hearing-with-leading-ai-executives-2026-12-29/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "emoji": "💹",
+      "name": "财经与商业",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-30-finance-2",
+          "title": "“以旧换新”新目录来了！看看哪些能省钱？",
+          "summary": "2027年“两新”政策29日发布，“以旧换新 设备更新”有了新目录。明年，哪些商品纳入了补贴范围，可以帮咱们老百姓省钱？",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756975.shtml",
+          "origin": "resonance",
+          "origin_label": "🔥 双源共振",
+          "muse_note": "2027年“两新”政策明确，消费品以旧换新聚焦三类：12月29日，国家发展改革委、财政部印发2027年大规模设备更新和消费品以旧换新政策通知。设备更新新增支持住宅电梯更新、老旧小区加装电梯和住宅二次供水设施改造等；消费品以旧换新重点支持新能源乘用车及皮卡、家庭安全节能适老改造与清洁机器人、北方清洁取暖壁挂炉换新三类。来源：新浪财经 ｜ 四项贷款贴息政策延续至2027年底：财政部、国家发展改革委等六部门12月29日发布通知，自2027年1月1日起延续并优化实施财政金融协同促内需政策。中小微企业、设备更新、服务业经营主体和个人消费四类贷款贴息政策均延续实施至2027年12月31日。来源：新华网"
+        },
+        {
+          "id": "2026-12-30-finance-1",
+          "title": "四类贷款贴息政策的优化调整 将如何惠及企业和居民？",
+          "summary": "财政金融协同促内需政策，是今年创新宏观调控、扩大有效需求的重要举措。财政部、国家发展改革委等六部门昨天(29日)发布通知，明确自明年1月1日起，延续并优化实施财政金融协同促内需政策。根据通知，中小微企业、设备更新、服务业经营主体和个人消费等四类贷款贴息政策延续实施到明年12月31日。同时，增加经办机构，并拓展政策支持范围。持续优化的一揽子举措，将如何惠及企业和居民？",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10756978.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-finance-3",
+          "title": "折扣零售商 Poundstretcher 濒临破产边缘",
+          "summary": "随着继续努力寻找新的所有者，该公司现在有 10 个工作日的债权人喘息空间。",
+          "why_matters": "",
+          "source_name": "BBC 商业 (bbc.co.uk)",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-finance-muse-5",
+          "title": "国资委部署央企常态化稳市，加大回购增持力度",
+          "summary": "继此前多部门完善资本市场稳市机制后，国务院国资委12月29日进一步明确中央企业常态化稳市五项重点工作，包括加大回购增持力度、用好配套支持政策和支持地方国资稳市。国资委提出指导中国诚通、中国国新和具备条件的央企用好用足股票回购增持贷款。来源：新浪财经",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/stock/y/2026-12-30/doc-inkfwiws0851303.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-finance-muse-6",
+          "title": "美股三大指数集体收跌，纳指跌0.61%",
+          "summary": "美股12月29日收盘三大指数集体下跌，道指跌0.05%、纳指跌0.61%、标普500指数跌0.34%，热门科技股普遍走低。WTI原油期货结算价报每桶78.93美元、跌1.20%，COMEX黄金期货收跌1.3%报3556.2美元/盎司。来源：新浪财经",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/stock/cpbd/2026-12-30/doc-inkfwiws0833704.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "science-society",
+      "emoji": "🔬",
+      "name": "科学 / 社会热点",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-30-science-society-1",
+          "title": "吱吱作响的运动鞋和一只大薛定谔猫——2026 年自然播客亮点",
+          "summary": "《自然》，在线发表：2026 年 12 月 23 日； doi:10.1038/d41586-026-03924-0 该团队从过去 12 个月中选择了一些出色的故事。",
+          "why_matters": "",
+          "source_name": "Nature (nature.com)",
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-science-society-2",
+          "title": "通过碱性酚盐稳定有机光伏的低功函数",
+          "summary": "《自然》，在线发表：2026 年 12 月 23 日； doi:10.1038/s41586-026-11569-2 通过碱性酚盐稳定有机光伏的低功函数",
+          "why_matters": "",
+          "source_name": "Nature (nature.com)",
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-science-society-3",
+          "title": "启发《最后生还者》的僵尸真菌有一个令人不安的新秘密",
+          "summary": "科学家发现，《最后生还者》背后的僵尸真菌可以让死去的蚂蚁在植物上附着至少 10 个月。这些异常持久的尸体常常形成令人毛骨悚然的“......",
+          "why_matters": "",
+          "source_name": "ScienceDaily (sciencedaily.com)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "github-trending",
+      "emoji": "🔥",
+      "name": "GitHub 热门项目",
+      "kind": "github",
+      "items": [
+        {
+          "id": "2026-12-30-github-trending-1",
+          "title": "BitterSecurity/Decepticon",
+          "summary": "红队自主黑客代理",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 1,
+          "repo": "BitterSecurity/Decepticon",
+          "badge": "Python｜今日 +2,508 Stars"
+        },
+        {
+          "id": "2026-12-30-github-trending-2",
+          "title": "0x0funky/agent-sprite-forge",
+          "summary": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 2,
+          "repo": "0x0funky/agent-sprite-forge",
+          "badge": "Python｜今日 +2,086 Stars"
+        },
+        {
+          "id": "2026-12-30-github-trending-3",
+          "title": "thisnick/agent-wechat",
+          "summary": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 3,
+          "repo": "thisnick/agent-wechat",
+          "badge": "Rust｜今日 +1,877 Stars"
+        },
+        {
+          "id": "2026-12-30-github-trending-4",
+          "title": "Panniantong/Agent-Reach",
+          "summary": "让您的人工智能代理有一双能够看到整个互联网的眼睛。阅读和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书 — 一个 CLI，零 API 费用。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/Panniantong/Agent-Reach",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 4,
+          "repo": "Panniantong/Agent-Reach",
+          "badge": "Python｜今日 +1,676 Stars"
+        },
+        {
+          "id": "2026-12-30-github-trending-5",
+          "title": "Thysrael/Horizon",
+          "summary": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/Thysrael/Horizon",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 5,
+          "repo": "Thysrael/Horizon",
+          "badge": "Python｜今日 +1,197 Stars"
+        },
+        {
+          "id": "2026-12-30-github-trending-6",
+          "title": "mattpocock/skills",
+          "summary": "真正工程师的技能。直接来自我的 .agents 目录。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/mattpocock/skills",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 6,
+          "repo": "mattpocock/skills",
+          "badge": "Shell｜今日 +1,134 Stars"
+        },
+        {
+          "id": "2026-12-30-github-trending-7",
+          "title": "HeyPuter/everything",
+          "summary": "我们正在从头开始重建和开源世界软件。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/HeyPuter/everything",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 7,
+          "repo": "HeyPuter/everything",
+          "badge": "JavaScript｜今日 +692 Stars"
+        },
+        {
+          "id": "2026-12-30-github-trending-8",
+          "title": "pbakaus/impeccable",
+          "summary": "编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/pbakaus/impeccable",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 8,
+          "repo": "pbakaus/impeccable",
+          "badge": "Rust｜今日 +561 Stars"
+        }
+      ]
+    },
+    {
+      "id": "muse-picks",
+      "emoji": "🌟",
+      "name": "Muse 独家精选",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-30-muse-picks-muse-11",
+          "title": "俄军袭击乌克兰扎波罗热至少5人死亡",
+          "summary": "乌克兰扎波罗热州州长米哈伊洛·谢米金12月29日表示，俄军当天持续袭击该市，至少造成5人死亡。上午一处城区袭击致3人死亡，随后另一城区一栋宿舍楼遭袭致2人死亡、9人受伤。来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/world/europe/least-five-people-killed-russian-strikes-ukraines-zaporizhzhia-governor-says-2026-12-29/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-30-muse-picks-muse-12",
+          "title": "韩国称朝鲜2026年窃取虚拟资产69.5亿美元创新高",
+          "summary": "韩国国家情报院12月29日发布报告称，朝鲜2026年从海外企业窃取价值9.3万亿韩元（约69.5亿美元）的虚拟资产，为有记录以来最高。该估算包括10月加密货币交易所币安遭窃逾60亿美元资产事件，美国联邦调查局此前将该事件归咎于朝鲜。来源：The Straits Times",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.straitstimes.com/asia/north-korea-stole-virtual-assets-worth-6-9-billion-in-2026-seoul-says",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    }
+  ]
+}
