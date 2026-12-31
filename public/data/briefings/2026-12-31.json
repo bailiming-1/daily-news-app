@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-31",
+  "title": "每日权威早报与 GitHub 热点",
+  "generated_at": "2026-12-31T08:33:22+08:00",
+  "sources_present": [
+    "antigravity",
+    "muse"
+  ],
+  "stats": {
+    "total_items": 39,
+    "resonance_count": 0,
+    "antigravity_count": 23,
+    "muse_count": 16
+  },
+  "highlights": [
+    {
+      "title": "华为2026年销售收入预计首破1万亿元",
+      "category_id": "tech-ai",
+      "category_label": "科技与 AI",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "华为 2026 年营收首破万亿且昇腾 950 规模服务大模型厂商，标志国产算力与鸿蒙生态迈入商业正向循环。"
+    },
+    {
+      "title": "美联储纪要释放加息信号，美股三连跌道指失守5万点",
+      "category_id": "finance",
+      "category_label": "财经与商业",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "美联储纪要显露 2027 年继续加息倾向，引发道指失守 5 万点并收紧跨年全球流动性预期。"
+    },
+    {
+      "title": "反间谍法实施条例公布，2027年2月1日起施行",
+      "category_id": "china-politics",
+      "category_label": "中国时政",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "《反间谍法实施条例》公布并定于明年 2 月施行，进一步明确国安执法权责与涉外反制惩戒框架。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "china-politics",
+      "emoji": "🇨🇳",
+      "name": "中国时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-31-china-politics-2",
+          "title": "云南大理通报“女孩在精神病专科医院住院期间被猥亵”事件",
+          "summary": "中新网12月30日电 据“大理发布”微信公众号消息，12月30日，大理州联合调查组发布情况通报，具体内容如下：",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/sh/2026/12-30/10757406.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-china-politics-3",
+          "title": "国务院任免国家工作人员",
+          "summary": "中新网12月30日电 据人力资源和社会保障部网站消息，12月30日，国务院任免国家工作人员。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757404.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-china-politics-muse-9",
+          "title": "习近平将于12月31日晚7时发表2027年新年贺词",
+          "summary": "新华社北京12月30日电，国家主席习近平将于31日晚7时通过中央广播电视总台和互联网发表二〇二七年新年贺词。中央电视台综合频道、新闻频道、中文国际频道、4K频道及人民网、新华网、央视新闻客户端等将准时播出。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.news.cn/politics/leaders/20261230/d7b1547c43a44b37be4b8b7e3ad93eeb/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-china-politics-muse-10",
+          "title": "反间谍法实施条例公布，2027年2月1日起施行",
+          "summary": "新华社北京12月30日电，国务院总理李强日前签署国务院令，公布《中华人民共和国反间谍法实施条例》，自2027年2月1日起施行。条例共6章46条，明确国家安全机关主管反间谍工作，并授权对间谍组织、敌对组织及其成员采取反制、限制和其他惩戒措施。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.news.cn/politics/leaders/20261230/2d7116a3dc814ed595ff2b6e20d544db/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-china-politics-muse-11",
+          "title": "上海发布新型信息基础设施方案，2030年智算力争破500 EFlops",
+          "summary": "上海市经信委 12 月 29 日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030年）》，提出到 2030 年形成“万兆接入、千星互联、百E计算、十T出口”的服务能力，全市智能算力规模力争突破 500 EFlops。",
+          "why_matters": "一线城市将空天互联网与百 E 级智算纳入四年硬指标，利好国产算力集群与光通信基建需求。",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.ithome.com/1/049/849.htm",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-china-politics-muse-12",
+          "title": "跨年寒潮来袭，元旦假期中东部明显降温",
+          "summary": "新华社北京12月30日电，国家气候中心表示元旦假期（2027年1月1日至3日）我国大部以晴为主、降水稀少，但中东部有大风降温。受寒潮影响，1月1日至2日华北、东北、黄淮、江淮、江南、华南北部等地降温4℃至8℃、局地12℃以上，中国气象局已于30日9时启动重大气象灾害四级应急响应。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "http://www.xinhuanet.com/20261230/729c236bef9d40ce8c7622e6273d8c67/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-world-politics-1",
+          "title": "谭秦东去世：鸿茅药酒旧案再引中国网民悼念与反思",
+          "summary": "医生谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入曾涉事的鸿茅药酒的电商平台评论区留言，当年警方跨省抓捕一事再次被重新讨论。",
+          "why_matters": "",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "world-politics",
+      "emoji": "🌍",
+      "name": "国际时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-31-china-politics-1",
+          "title": "普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题",
+          "summary": "中新网12月31日电 综合报道，当地时间12月30日，俄罗斯总统助理乌沙科夫表示，俄总统普京与美国总统特朗普当天通话，就俄乌局势、古巴等问题进行交谈。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757642.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-world-politics-2",
+          "title": "蒙古认定11岁男童为最高藏传佛教领袖 北京不满",
+          "summary": "达赖喇嘛于2023年公开认定这名男童为博格多格根活佛世系的最新一代转世灵童。",
+          "why_matters": "",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/cm7998yzp207o/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-world-politics-3",
+          "title": "金正恩：2027年要更加重视发展同中国的关系",
+          "summary": "据朝鲜方面30日消息，朝鲜劳动党总书记、国务委员长金正恩29日说，2027年要更加重视发展同中国的关系，使之成为更加健康、不断发展的国家间关系。",
+          "why_matters": "",
+          "source_name": "中国新闻网国际 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757630.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-world-politics-muse-13",
+          "title": "伊朗革命卫队称两艘油轮在霍尔木兹海峡爆炸起火",
+          "summary": "新华社德黑兰12月30日电，伊朗伊斯兰革命卫队海军30日发表声明说，当天凌晨以来两艘“违规”油轮在霍尔木兹海峡水域爆炸起火，一艘位于海峡东部靠近阿曼穆桑代姆半岛水域，另一艘位于海峡西部。声明称两船试图经未经许可航线走私石油，并警告与美军合作走私石油将承担后果。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.xinhuanet.com/20261230/75de072346554b36a277a46a9ba6f078/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-world-politics-muse-14",
+          "title": "以军称袭击黎巴嫩北部运往真主党的武器",
+          "summary": "路透社12月30日报道，以色列军方称当日在黎巴嫩北部城市的黎波里袭击了一批拟运往伊朗支持的真主党的武器，武器由一辆民用车辆运输。黎巴嫩国家通讯社称事件无人员伤亡，以军无人机袭击的是一辆挂叙利亚牌照的客运巴士。来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-weapons-shipment-lebanon-intended-hezbollah-2026-12-30/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-world-politics-muse-15",
+          "title": "伊朗官媒播出威胁刺杀特朗普的视频",
+          "summary": "路透社12月30日报道，伊朗官方媒体当日播出一段据称由AI制作的视频，画面显示一名类似伊朗军人的人物刺杀美国总统特朗普。相关机构称视频在伊朗将领苏莱曼尼2020年1月3日被美军无人机击杀周年纪念日前发布，白宫未立即回应路透社置评请求。来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/world/middle-east/iranian-state-media-carry-video-threatening-trump-shooting-2026-12-30/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "tech-ai",
+      "emoji": "🤖",
+      "name": "科技与 AI",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-31-tech-ai-1",
+          "title": "预测市场 Kalshi 被指偏袒大户，公平性遭媒体调查质疑",
+          "summary": "预测市场平台 Kalshi 坚称所有用户均享有公平交易环境，但《华尔街日报》的一项调查指出，部分头部参与者实际拥有显著优势。",
+          "why_matters": "预测市场金融化提速之际，流动性做市商与散户之间的信息与权限不对称正引发监管关注。",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-tech-ai-2",
+          "title": "2026 年最具破坏力的黑客入侵与数据泄露事件盘点",
+          "summary": "回顾 2026 年最具破坏性的网络安全事件，涵盖大规模 DOGE 数据泄露、关键基础设施遭渗透以及多个美国联邦机构被黑客攻破等案例。",
+          "why_matters": "",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-tech-ai-3",
+          "title": "美国环保局目前还不会停止其在线档案",
+          "summary": "在最初设定 12 月 31 日关闭其可搜索网络档案的最后期限后，环境保护局 (EPA) 现在表示将保留数以万计的存储库……",
+          "why_matters": "",
+          "source_name": "The Verge (theverge.com)",
+          "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-tech-ai-muse-1",
+          "title": "华为2026年销售收入预计首破1万亿元",
+          "summary": "华为轮值董事长徐直军12月30日发布2027年新年致辞，称2026年销售收入预计超过1万亿元人民币、创历史新高。致辞还提到昇腾950系列已开始规模服务互联网企业和模型公司，鸿蒙手机及平板/PC设备数超过1亿台，2027年将聚焦算力基础设施机会。来源：新浪财经",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwqek9408419.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-tech-ai-muse-2",
+          "title": "Anthropic称击退与谷歌遭窃同期黑客入侵企图",
+          "summary": "在谷歌披露两款Gemini模型代码被盗后出现新进展：路透社12月30日援引知情人士称，Anthropic在同一时间段也探测并阻断了类似入侵企图，目前没有迹象表明源代码、模型权重或客户与员工数据被窃。路透社称尚无法确认两起事件是否为同一攻击者所为。来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-tech-ai-muse-3",
+          "title": "SpaceX被曝曾用Anthropic模型训练Grok",
+          "summary": "据路透社援引《纽约时报》报道，SpaceX 工程师曾秘密使用 Anthropic 模型辅助训练 Grok 聊天机器人；在 Anthropic 提出投诉后，SpaceX 于上月切断访问权限并叫停了涉及数百名员工的相关项目。",
+          "why_matters": "模型蒸馏与跨平台调用的服务条款纠纷正在成为头部 AI 厂商竞争与合规博弈的新焦点。",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-tech-ai-muse-4",
+          "title": "韩国批准至少9万亿韩元前沿AI公私合营计划",
+          "summary": "韩国政府12月30日在部长级会议上批准前沿AI发展计划，将投入至少9万亿韩元（约67.6亿美元）设立政府与私营部门合资企业，开发可与OpenAI、Anthropic领先模型竞争的前沿模型。政府到2030年将投入4.64万亿韩元，参与财团须匹配或超过该投入，并提出包括1万颗英伟达Vera Rubin GPU在内的算力方案。来源：The Korea Times",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.koreatimes.co.kr/business/tech-science/20261230/korea-to-invest-at-least-676-bil-to-set-up-frontier-ai-model-developer",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "emoji": "💹",
+      "name": "财经与商业",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-31-finance-1",
+          "title": "金饰克价一天降20元 这类产品销量大增",
+          "summary": "近期，国际金价持续回落，带动国内金饰零售价回调，多个品牌金饰价格一日之间每克下调20元，成为年内低点，也带动了岁末黄金消费。",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757638.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-finance-2",
+          "title": "以旧换新、贷款贴息，2027如何实施？",
+          "summary": "新闻1＋1丨以旧换新、贷款贴息，2027如何实施？",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757633.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-finance-3",
+          "title": "古驰（Gucci）母公司高管就“像奶牛一样榨取消费者”言论致歉",
+          "summary": "因高管将高消费群体比作“被榨取的奶牛”引发舆论争议，古驰方面公开致歉；母公司开云集团回应称相关言论并不代表内部讨论的实质或精神。",
+          "why_matters": "",
+          "source_name": "BBC 商业 (bbc.co.uk)",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-finance-muse-5",
+          "title": "美联储纪要释放加息信号，美股三连跌道指失守5万点",
+          "summary": "美东时间 12 月 30 日，美股三大指数连续三日收跌，道指跌 0.98% 失守 5 万点，标普 500 跌 0.84%，纳指跌 0.83%。美联储 12 月会议纪要显示，多数官员认为 2027 年仍有必要进一步加息。",
+          "why_matters": "鹰派纪要打破市场对宽松延续的幻想，直接重塑 2027 年开年全球风险资产定价基准。",
+          "source_name": "Muse 每日简报",
+          "url": "https://news.sina.com.cn/w/2026-12-31/doc-inkfyhpu0532256.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-finance-muse-6",
+          "title": "中国诚通、中国国新披露累计增持超600亿与近700亿元",
+          "summary": "在国资委部署央企常态化稳市后出现新进展：中国诚通和中国国新12月30日宣布将用好股票回购增持再贷款、坚决做好常态化稳市工作。中国诚通称已累计使用再贷款资金增持上市公司股票超600亿元，中国国新称2025年4月以来旗下主体已累计增持近700亿元。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "http://www.xinhuanet.com/20261230/b39dd34c8cb04628bc356beae50f70d6/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-finance-muse-7",
+          "title": "A股12月30日权重股带动反弹，沪指涨0.59%",
+          "summary": "12月30日A股探底回升，上证指数涨0.59%报3583.57点，深证成指涨0.06%报10324.18点，创业板指跌0.19%报2195.34点，沪深两市成交1.25万亿元。盘面上航运港口、煤炭、食品饮料、银行涨幅居前，但个股仍普跌，1365只上涨、4131只下跌。来源：新浪财经",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-30/doc-inkfxfak1392979.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-finance-muse-8",
+          "title": "港股12月30日涨1.01%，恒指收报22723.81点",
+          "summary": "新华社12月30日电，香港恒生指数当日涨227.72点、涨幅1.01%，收报22723.81点，全日主板成交1716.34亿港元。恒生科技指数涨0.37%报3525.40点，国企指数涨1.12%报7732.12点。来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "http://www.news.cn/20261230/717f27d6f43f4ce384608673eae0a6f8/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "science-society",
+      "emoji": "🔬",
+      "name": "科学 / 社会热点",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-31-science-society-1",
+          "title": "《自然》2026 年度播客亮点：从运动鞋摩擦声到大型薛定谔猫",
+          "summary": "《自然》（Nature）编辑团队精选过去 12 个月的代表性科学故事，回顾 2026 年播客节目中最受关注的趣味研究与前沿突破。",
+          "why_matters": "",
+          "source_name": "Nature (nature.com)",
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-science-society-2",
+          "title": "通过碱性酚盐稳定有机光伏的低功函数",
+          "summary": "《自然》，在线发表：2026 年 12 月 23 日； doi:10.1038/s41586-026-11569-2 通过碱性酚盐稳定有机光伏的低功函数",
+          "why_matters": "",
+          "source_name": "Nature (nature.com)",
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2026-12-31-science-society-3",
+          "title": "新年决心真的有效吗？一项年度追踪研究给出意外答案",
+          "summary": "一项历时一年的追踪研究显示，近六成受访者仍坚持执行年初设定的新年决心，这一结果颠覆了“绝大多数新年计划终将半途而废”的传统认知。",
+          "why_matters": "",
+          "source_name": "ScienceDaily (sciencedaily.com)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "github-trending",
+      "emoji": "🔥",
+      "name": "GitHub 热门项目",
+      "kind": "github",
+      "items": [
+        {
+          "id": "2026-12-31-github-trending-1",
+          "title": "cursor/plugins",
+          "summary": "AI 编程编辑器 Cursor 的官方插件仓库及插件开发规范。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/cursor/plugins",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 1,
+          "repo": "cursor/plugins",
+          "badge": "TypeScript｜今日 +2,574 Stars"
+        },
+        {
+          "id": "2026-12-31-github-trending-2",
+          "title": "0x0funky/agent-sprite-forge",
+          "summary": "将自然语言需求转化为 2D 游戏美术资源的智能体技能（Agent Skill），支持生成角色、动作与地图，并可在浏览器中直接试玩完整游戏。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/0x0funky/agent-sprite-forge",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 2,
+          "repo": "0x0funky/agent-sprite-forge",
+          "badge": "Python｜今日 +2,326 Stars"
+        },
+        {
+          "id": "2026-12-31-github-trending-3",
+          "title": "BitterSecurity/Decepticon",
+          "summary": "红队自主黑客代理",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/BitterSecurity/Decepticon",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 3,
+          "repo": "BitterSecurity/Decepticon",
+          "badge": "Python｜今日 +2,052 Stars"
+        },
+        {
+          "id": "2026-12-31-github-trending-4",
+          "title": "mattpocock/skills",
+          "summary": "真正工程师的技能。直接来自我的 .agents 目录。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/mattpocock/skills",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 4,
+          "repo": "mattpocock/skills",
+          "badge": "Shell｜今日 +1,689 Stars"
+        },
+        {
+          "id": "2026-12-31-github-trending-5",
+          "title": "physicsdolphin/nv-uefi-unlocker",
+          "summary": "基于 Rust 开发的 UEFI 预引导 NVIDIA GPU 解锁工具，支持 Windows、Linux 及黑苹果等 EFI 启动环境，可开启 Resizable BAR 与完整 GPC/TPC 等硬件特性。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 5,
+          "repo": "physicsdolphin/nv-uefi-unlocker",
+          "badge": "Rust｜今日 +1,170 Stars"
+        },
+        {
+          "id": "2026-12-31-github-trending-6",
+          "title": "togg53192-cmd/jailbreaks",
+          "summary": "我所有越狱的列表",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/togg53192-cmd/jailbreaks",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 6,
+          "repo": "togg53192-cmd/jailbreaks",
+          "badge": "开源项目｜今日 +1,164 Stars"
+        },
+        {
+          "id": "2026-12-31-github-trending-7",
+          "title": "pbakaus/impeccable",
+          "summary": "面向编程智能体的前端设计词汇与规范库，通过更精准的视觉引导及审查审计机制，在 AI 生成界面交付前拦截粗糙设计。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/pbakaus/impeccable",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 7,
+          "repo": "pbakaus/impeccable",
+          "badge": "Rust｜今日 +1,065 Stars"
+        },
+        {
+          "id": "2026-12-31-github-trending-8",
+          "title": "thisnick/agent-wechat",
+          "summary": "暂停了。更新：thisnick.me/updates",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/thisnick/agent-wechat",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 8,
+          "repo": "thisnick/agent-wechat",
+          "badge": "HTML｜今日 +1,024 Stars"
+        }
+      ]
+    },
+    {
+      "id": "muse-picks",
+      "emoji": "🌟",
+      "name": "Muse 独家精选",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2026-12-31-muse-picks-muse-16",
+          "title": "印度克什米尔罕见暴雪已致至少25人死亡",
+          "summary": "路透社12月30日援引当地官员称，印度克什米尔一周来遭遇数十年来最强降雪，至少25人死亡，过去24小时有1000多名被困游客和当地居民获救。雪崩造成至少21人死亡、其中包括4名印度陆军人员，另有4人因车辆被落石击中死亡。来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/business/environment/heaviest-snowfall-decades-kills-25-indian-kashmir-authorities-say-2026-12-30/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    }
+  ],
+  "executive_brief": "2026年岁末，宏观政策与地缘博弈同步升温：国内公布《反间谍法实施条例》并由央企披露逾千亿元常态化稳市增持，美俄元首通话、霍尔木兹海峡遇袭及美联储释放2027年加息信号则加剧外部市场波动。科技与产业端，华为营收首破万亿元且昇腾950规模化落地，上海与韩国分别加码百E级智算与前沿AI投资，大模型安全攻防与合规训练争议亦持续发酵。开源社区则围绕编程智能体技能规范、前端设计约束及红队自动化工具加速演进。",
+  "ai_refined_by": "Gemini (gemini-4-hydrogen)",
+  "ai_refine_stats": {
+    "semantic_merges": 0,
+    "reclassified": 2,
+    "polished": 12,
+    "dropped": 0
+  }
+}
