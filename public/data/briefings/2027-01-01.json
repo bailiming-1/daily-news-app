@@ -1,7 +1,7 @@
 {
   "date": "2027-01-01",
   "title": "每日权威早报与 GitHub 热点",
-  "generated_at": "2027-01-01T08:36:48+08:00",
+  "generated_at": "2027-01-01T09:42:31+08:00",
   "sources_present": [
     "antigravity",
     "muse"
@@ -14,25 +14,25 @@
   },
   "highlights": [
     {
-      "title": "习近平新年贺词冀台湾同胞参与“两岸和平发展”，学者指对台论述趋向“怀柔”",
+      "title": "习近平发表2027年新年贺词：冀台湾同胞参与“两岸和平发展”，学者指涉台论述趋向“怀柔”",
       "category_id": "world-politics",
       "category_label": "国际时政",
       "source_tag": "🔥 双源共振",
-      "reason": "新年贺词涉台表述出现明显措辞调整，释放“和平发展”信号，是研判2027年台海与外交走向的核心风向标。"
+      "reason": "双源共振焦点：2027新年贺词在涉台表述上转向“和平发展”，并配合国产智算与大模型宣示，定调新年内外施政重心。"
     },
     {
       "title": "路透：美出口管制临近，中国芯片厂仍高度依赖外国设备",
       "category_id": "tech-ai",
       "category_label": "科技与 AI",
       "source_tag": "🌟 Muse 推荐",
-      "reason": "美新出口管制元旦生效并开启150天细则窗口期，约343台ASML光刻机背后的设备运维依赖直接考验芯片产线韧性。"
+      "reason": "高危供应链信息差：美新出口管制元旦正式立法且限期150天落地，中国晶圆厂仍高度依赖约343台ASML光刻机及外方维保。"
     },
     {
-      "title": "美国对精炼铜进口征15%关税，铜价与矿企股走高",
+      "title": "特朗普签署法案，中国汽车至少到2042年被挡在美国市场外",
       "category_id": "world-politics",
       "category_label": "国际时政",
       "source_tag": "🌟 Muse 推荐",
-      "reason": "美对精炼铜加征15%关税并明确一年后升至30%，直接拉动LME铜价突破12300美元，重塑全球金属贸易定价预期。"
+      "reason": "长期产业脱钩信号：美国立法将中国乘用车至少封堵至2042年并延长卡客车禁令，叠加15%精炼铜关税，重塑全球供应链格局。"
     }
   ],
   "sections": [
@@ -85,9 +85,9 @@
       "items": [
         {
           "id": "2027-01-01-world-politics-1",
-          "title": "习近平新年贺词冀台湾同胞参与“两岸和平发展”，学者指对台论述趋向“怀柔”",
-          "summary": "12月31日，中国国家主席习近平发表2027年新年贺词，回顾过去一年中国在国际外交中的积极作用；在对台部分未再提及“统一大势不可阻挡”，转而呼吁台湾同胞共同参与“和平发展大业”。",
-          "why_matters": "涉台表述措辞微调引发学界关注，为观察2027年两岸互动基调与外交互动提供重要风向标。",
+          "title": "习近平发表2027年新年贺词：冀台湾同胞参与“两岸和平发展”，学者指涉台论述趋向“怀柔”",
+          "summary": "中国国家主席习近平12月31日发表2027年新年贺词，回顾过去一年中国在国际外交中的“积极作用”；在涉台论述中未再使用“统一大势不可阻挡”的表述，而是希望台湾同胞共同参与“和平发展大业”。",
+          "why_matters": "作为年度最高规格政策宣示之一，涉台措辞从强硬叙事微调至“和平发展”，为2027年两岸互动与外交基调提供重要风向。",
           "source_name": "BBC 中文 (bbc.com)",
           "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
           "origin": "resonance",
@@ -97,7 +97,7 @@
         {
           "id": "2027-01-01-world-politics-2",
           "title": "2027年，人类距离“世界末日”有多远？",
-          "summary": "2026年各类末日预言频现，本文梳理并评估其中哪些全球性生存威胁具备现实依据，哪些则属于过度渲染。",
+          "summary": "2026年全球关于末日危机的预言此起彼落，BBC中文梳理并审视了当前究竟哪些生存威胁真实存在。",
           "why_matters": "",
           "source_name": "BBC 中文 (bbc.com)",
           "url": "https://www.bbc.com/zhongwen/articles/c62330km3j9eo/trad?at_medium=RSS&at_campaign=rss",
@@ -170,20 +170,20 @@
       "items": [
         {
           "id": "2027-01-01-tech-ai-1",
-          "title": "美联邦航空局拟入股空管AI初创公司Air Space Intelligence，持股最高10%",
-          "summary": "美国联邦航空局（FAA）已敲定协议，在资助AI初创公司Air Space Intelligence开发空中交通管理辅助工具的同时，拟取得该公司最高10%的股份，预计近期正式宣布该合作。",
-          "why_matters": "监管机构从纯采购方转向直接持股，折射关键基础设施AI化正探索更深度的政企绑定模式。",
+          "title": "美国联邦航空局拟入股空管AI初创公司Air Space Intelligence，最高持股10%",
+          "summary": "美国联邦航空局（FAA）已敲定协议，在付费使用AI辅助疏导空中交通的基础上，拟进一步取得空管AI初创公司Air Space Intelligence最高10%的股权。",
+          "why_matters": "美国联邦监管机构罕见以股权形式深度绑定关键基建AI供应商，凸显空管智能化改造加速与政企合作新模式。",
           "source_name": "TechCrunch (techcrunch.com)",
           "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
           "origin": "resonance",
           "origin_label": "🔥 双源共振",
-          "muse_note": "援引《华尔街日报》与路透社披露了标的公司名称Air Space Intelligence及协议已敲定等关键细节。"
+          "muse_note": "Muse简报援引《华尔街日报》补充了目标公司名称为Air Space Intelligence，并指出FAA预计最快于12月31日正式宣布该协议。"
         },
         {
           "id": "2027-01-01-tech-ai-2",
-          "title": "AI正推导出连数学专家都感到陌生的全新数学思路",
-          "summary": "人工智能不再局限于辅助验证既有定理，正开始自主生成令专业数学家也感到陌生的全新数学构想与推理路径。",
-          "why_matters": "AI在形式化推理与基础数学领域的原创性探索，正成为衡量通用推理能力边界的重要试金石。",
+          "title": "AI正在创造连数学专家都感到陌生的新数学",
+          "summary": "人工智能或已开始提出具有原创性的构想，其中包括一种连专业学者也觉得奇特的新型数学方法。",
+          "why_matters": "表明AI在基础科学推理上正从辅助计算迈向提出非人类直觉的新概念。",
           "source_name": "TechCrunch (techcrunch.com)",
           "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
           "origin": "antigravity",
@@ -193,8 +193,8 @@
         {
           "id": "2027-01-01-tech-ai-muse-1",
           "title": "习近平新年贺词聚焦人工智能，国产智算集群与大模型成重点",
-          "summary": "12月31日晚，国家主席习近平发表2027年新年贺词，重点肯定人工智能迅猛发展，指出国产智算集群拔地而起、大模型迭代精进并日益融入日常生活，同时提及乌兰察布算力中心、世界人工智能大会及世界人工智能合作组织。",
-          "why_matters": "国家级新年贺词直接点名算力中心与AI治理合作组织，凸显AI基建与国际规则参与的战略优先级。",
+          "summary": "12月31日晚，国家主席习近平发表二〇二七年新年贺词，这是上期预告后的实质进展。贺词称人工智能迅猛发展，国产智算集群拔地而起、大模型迭代精进，AI日益走进人们生活，并提到乌兰察布算力中心、世界人工智能大会及世界人工智能合作组织；2026年国内生产总值预计约148万亿元。 来源：联合早报",
+          "why_matters": "",
           "source_name": "Muse 每日简报",
           "url": "https://www.zaobao.com.sg/en/news/china/xi-jinping-focuses-ai-advances-new-year-message-touches-china-russia-us-summit-and-pla-centenary",
           "origin": "muse",
@@ -204,8 +204,8 @@
         {
           "id": "2027-01-01-tech-ai-muse-2",
           "title": "路透：美出口管制临近，中国芯片厂仍高度依赖外国设备",
-          "summary": "12月31日路透社援引50余份企业记录称，中国芯片制造商仍高度依赖外国设备与技术支持。美国新出口管制预计1月1日生效，华盛顿将在150天内出台设备限制；研究估算2012年至2026年初中国晶圆厂共进口约343台ASML浸没式光刻机。",
-          "why_matters": "新规生效叠加150天细则窗口期，存量进口光刻机的运维与技术支持断供风险成为产业短期焦点。",
+          "summary": "12月31日报道援引50多份中国企业记录称，中国芯片制造商仍重度依赖外国机器与技术支持，美国新出口管制预计1月1日成为法律，华盛顿有150天出台设备限制。报道引述研究估算，2012年至2026年初中国芯片厂进口约343台ASML浸没式光刻机，技术支持受限可能影响可用芯片产量与扩产。 来源：The Straits Times",
+          "why_matters": "",
           "source_name": "Muse 每日简报",
           "url": "https://www.straitstimes.com/asia/east-asia/china-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show",
           "origin": "muse",
@@ -232,15 +232,15 @@
       "kind": "news",
       "items": [
         {
-          "id": "2027-01-01-china-politics-1",
-          "title": "A股2026年红盘收官，沪指涨0.76%重返3600点上方",
-          "summary": "12月31日中国A股迎来2026年收官战，主要股指低开高走全线收红。上证指数涨0.76%报3610.97点，深证成指涨1.68%报10497.77点，创业板指涨1.45%报2227.20点。当日沪深京三市成交额达13185亿元，全市场超4700只个股上涨。",
-          "why_matters": "年末收官放量普涨为跨年行情积蓄情绪，但全年累计回落仍凸显2027年盈利修复的验证压力。",
-          "source_name": "中国新闻网 (chinanews.com.cn)",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10758066.shtml",
+          "id": "2027-01-01-finance-muse-5",
+          "title": "A股2026年红盘收官：沪指涨0.76%重返3600点上方，机构看好新年走势",
+          "summary": "12月31日A股迎来2026年收官战，主要指数低开高走全线飘红：沪指涨0.76%报3610.97点，深成指涨1.68%报10497.77点，创业板指涨1.45%报2227.20点；沪深京三市成交13185亿元，全市场超4700只个股上涨。",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-31/doc-inkfzizh0350161.shtml",
           "origin": "resonance",
           "origin_label": "🔥 双源共振",
-          "muse_note": "补充了三市成交1.32万亿元、超4700只个股普涨等盘面细节，并指出沪指2026年全年累计下跌9.02%。"
+          "muse_note": "反重力（中国新闻网）补充市场机构普遍看好2027年走势；Muse简报补充了三市成交额、上涨家数及沪指全年累计下跌9.02%的数据。"
         },
         {
           "id": "2027-01-01-finance-1",
@@ -266,8 +266,8 @@
         },
         {
           "id": "2027-01-01-finance-3",
-          "title": "BBC解析：美国为何对中国汽车实施市场禁令？",
-          "summary": "随着美国立法限制中国汽车准入，分析聚焦争议核心：中国车企的竞争力究竟源于比美国本土车企更领先的技术实力，还是依赖补贴带来的成本优势。",
+          "title": "BBC分析：美国为何全面禁止中国汽车？",
+          "summary": "围绕美国封禁中国汽车的举措，探讨中国汽车究竟凭借技术领先还是政府补贴获得价格与竞争优势。",
           "why_matters": "",
           "source_name": "BBC 商业 (bbc.co.uk)",
           "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
@@ -307,8 +307,8 @@
       "items": [
         {
           "id": "2027-01-01-tech-ai-3",
-          "title": "持续强风暴迫使美国加州玫瑰花车游行宣布推迟",
-          "summary": "一系列持续强降雨和风暴在新年期间席卷美国加州，恶劣天气迫使传统新年庆典玫瑰花车游行决定推迟举行。",
+          "title": "加州连续强风暴致新年玫瑰花车游行推迟",
+          "summary": "美国加利福尼亚州在新年期间持续遭遇强降雨与系列风暴袭击，恶劣天气已严重到迫使当地推迟标志性的玫瑰花车游行（Rose Parade）。",
           "why_matters": "",
           "source_name": "The Verge (theverge.com)",
           "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
@@ -318,8 +318,8 @@
         },
         {
           "id": "2027-01-01-science-society-1",
-          "title": "《自然》播客盘点2026年度亮点：从“吱吱作响”的球鞋到大型“薛定谔的猫”",
-          "summary": "《自然》杂志播客团队回顾2026年最具代表性的科学报道，涵盖日常物理现象解密与宏观量子态实验等年度亮点研究。",
+          "title": "《自然》播客2026年度精选：发声球鞋与宏观“薛定谔的猫”",
+          "summary": "《自然》杂志播客团队回顾并盘点了2026年最具代表性的多项趣味与前沿科学研究故事。",
           "why_matters": "",
           "source_name": "Nature (nature.com)",
           "url": "https://www.nature.com/articles/d41586-026-03924-0",
@@ -329,8 +329,8 @@
         },
         {
           "id": "2027-01-01-science-society-2",
-          "title": "《自然》：利用碱性酚盐稳定低功函，助力有机光伏器件发展",
-          "summary": "发表于《自然》的研究提出通过碱性酚盐稳定低功函界面的方法，为提升有机太阳能电池（OPV）的性能与稳定性提供新路径。",
+          "title": "《自然》新研究：利用碱性酚盐稳定低功函数以优化有机光伏",
+          "summary": "发表于《自然》的研究提出通过碱性酚盐稳定低功函数材料界面，以提升有机光伏器件性能。",
           "why_matters": "",
           "source_name": "Nature (nature.com)",
           "url": "https://www.nature.com/articles/s41586-026-11569-2",
@@ -340,8 +340,8 @@
         },
         {
           "id": "2027-01-01-science-society-3",
-          "title": "新年决心真的有效吗？科学家给出令人意外的长期研究结论",
-          "summary": "一项为期一年的追踪研究显示，近六成受访者在年底仍坚持执行新年计划，这一结果挑战了“新年决心普遍半途而废”的传统认知。",
+          "title": "新年决心真的有效吗？科学家给出出人意料的答案",
+          "summary": "一项为期一年的追踪研究显示，近六成受访者仍在坚持自己的新年决心，这一结果挑战了“新年计划大多半途而废”的普遍认知。",
           "why_matters": "",
           "source_name": "ScienceDaily (sciencedaily.com)",
           "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
@@ -402,7 +402,7 @@
         {
           "id": "2027-01-01-github-trending-4",
           "title": "firecrawl/firecrawl",
-          "summary": "面向AI智能体的知识基础设施，可将网页内容高效转化为结构化数据并接入Alexandria知识库，提升智能体联网检索与信息获取能力。",
+          "summary": "面向AI智能体的知识基础设施，可将Agent连接至实时网页与Alexandria知识库，提升信息获取能力。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/firecrawl/firecrawl",
@@ -416,7 +416,7 @@
         {
           "id": "2027-01-01-github-trending-5",
           "title": "opendatalab/MinerU",
-          "summary": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+          "summary": "将PDF、Office文档等复杂格式文件高精度解析并转换为适配大模型与Agent工作流的Markdown或JSON格式。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/opendatalab/MinerU",
@@ -430,7 +430,7 @@
         {
           "id": "2027-01-01-github-trending-6",
           "title": "bytedance/deer-flow",
-          "summary": "字节跳动开源的长程超级智能体（SuperAgent）框架，集成沙箱环境、长期记忆与工具调用能力，支持自动化研究、编程与内容创作。",
+          "summary": "字节跳动开源的长程SuperAgent工作流框架，结合沙箱、记忆系统与工具链实现研究、编程与内容创作。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/bytedance/deer-flow",
@@ -458,7 +458,7 @@
         {
           "id": "2027-01-01-github-trending-8",
           "title": "OpenBMB/MiniCPM-o",
-          "summary": "See, listen, and speak while thinking and acting.",
+          "summary": "面向端侧与多模态交互的开源模型，支持在思考与执行任务的同时实现视觉感知、听觉理解与语音表达。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/OpenBMB/MiniCPM-o",
@@ -491,11 +491,11 @@
       ]
     }
   ],
-  "executive_brief": "2027年开年之际，宏观与地缘格局呈现多重张力：国内方面，新年贺词释放两岸“和平发展”信号并重申国产智算与大模型突破，A股2026年红盘收官且12月制造业PMI微升至49.5%；海外则迎关税与冲突双重扰动，美对精炼铜加征15%关税、长期封堵中国汽车市场，叠加美伊对峙推升油价大涨。科技界同步聚焦硬约束与新范式——美芯片出口新规临近考验晶圆厂设备维保韧性，而美政府拟入股空管AI初创公司与开源长程智能体工程化正重塑AI落地路径。",
+  "executive_brief": "2027年开年之际，全球经贸博弈与技术竞速同步升温：美国对精炼铜加征15%关税、立法将中国汽车挡在美市场外至少至2042年，新一批芯片出口管制亦于元旦生效，同时美伊冲突升级推高国际油价单日大涨约7%。国内方面，新年贺词强调国产智算集群与大模型精进，并在对台表述上释放“和平发展”信号；12月制造业PMI升至49.5%，A股红盘收官重返3600点上方。开源界则延续Agent基建热潮，Firecrawl、MinerU、DeerFlow等项目领跑榜单。",
   "ai_refined_by": "Gemini (gemini-4-hydrogen)",
   "ai_refine_stats": {
     "semantic_merges": 2,
-    "reclassified": 2,
+    "reclassified": 1,
     "polished": 12,
     "dropped": 0
   }
