@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "title": "每日权威早报与 GitHub 热点",
-  "generated_at": "2026-12-31T09:36:55+08:00",
+  "generated_at": "2027-01-01T08:28:38+08:00",
   "sources_present": [
     "antigravity",
     "muse"
@@ -14,25 +14,25 @@
   },
   "highlights": [
     {
-      "title": "美联储纪要释放加息信号，美股三连跌道指失守5万点",
-      "category_id": "finance",
-      "category_label": "财经与商业",
-      "source_tag": "🌟 Muse 推荐",
-      "reason": "全球流动性预期再迎拐点，美联储释放 2027 年进一步加息信号直接击穿道指 5 万点关口，跨年外围风险偏好承压。"
-    },
-    {
-      "title": "华为2026年销售收入预计首破1万亿元",
-      "category_id": "tech-ai",
-      "category_label": "科技与 AI",
-      "source_tag": "🌟 Muse 推荐",
-      "reason": "华为年营收首破万亿大关，昇腾 950 开启规模化商用与鸿蒙生态破亿，标志着国产自主算力与终端底座进入商业正循环。"
-    },
-    {
-      "title": "反间谍法实施条例公布，2027年2月1日起施行",
+      "title": "普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题",
       "category_id": "china-politics",
       "category_label": "中国时政",
-      "source_tag": "🌟 Muse 推荐",
-      "reason": "《反间谍法实施条例》正式公布并将于 2 月施行，进一步细化执法边界与反制惩戒工具，涉外科技与跨境合规需高度留意。"
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "中新网12月31日电 综合报道，当地时间12月30日，俄罗斯总统助理乌沙科夫表示，俄总统普京与美国总统特朗普当天通话，就俄乌局势、古巴等问题进行交谈。"
+    },
+    {
+      "title": "卡尔希（Kalshi）与这个小家伙对抗吗？",
+      "category_id": "tech-ai",
+      "category_label": "科技与 AI",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "卡尔希表示，每个人都得到了公平的对待，但《华尔街日报》的一项调查表明，一些参与者拥有很大的优势。"
+    },
+    {
+      "title": "金饰克价一天降20元 这类产品销量大增",
+      "category_id": "finance",
+      "category_label": "财经与商业",
+      "source_tag": "🛰️ 反重力精选",
+      "reason": "近期，国际金价持续回落，带动国内金饰零售价回调，多个品牌金饰价格一日之间每克下调20元，成为年内低点，也带动了岁末黄金消费。"
     }
   ],
   "sections": [
@@ -42,6 +42,17 @@
       "name": "中国时政",
       "kind": "news",
       "items": [
+        {
+          "id": "2026-12-31-china-politics-1",
+          "title": "普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题",
+          "summary": "中新网12月31日电 综合报道，当地时间12月30日，俄罗斯总统助理乌沙科夫表示，俄总统普京与美国总统特朗普当天通话，就俄乌局势、古巴等问题进行交谈。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757642.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
         {
           "id": "2026-12-31-china-politics-2",
           "title": "云南大理通报“女孩在精神病专科医院住院期间被猥亵”事件",
@@ -89,8 +100,8 @@
         {
           "id": "2026-12-31-china-politics-muse-11",
           "title": "上海发布新型信息基础设施方案，2030年智算力争破500 EFlops",
-          "summary": "上海市经信委 12 月 29 日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030年）》，提出到 2030 年形成“万兆接入、千星互联、百E计算、十T出口”的服务能力，全市智能算力规模力争突破 500 EFlops。",
-          "why_matters": "一线城市中长期算力与空天互联基建指标明朗，利好国产智算集群及高速光通信产业链。",
+          "summary": "上海市经济和信息化委员会12月29日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030年）》，提出到2030年形成“万兆接入、千星互联、百E计算、十T出口”的基础设施服务能力。方案明确到2030年全市智能算力规模力争突破500 EFlops（FP16），并在青浦、松江、金山、临港、嘉定等区域打造十万卡级超大规模智算集群。来源：IT之家",
+          "why_matters": "",
           "source_name": "Muse 每日简报",
           "url": "https://www.ithome.com/1/049/849.htm",
           "origin": "muse",
@@ -117,12 +128,12 @@
       "kind": "news",
       "items": [
         {
-          "id": "2026-12-31-china-politics-1",
-          "title": "普京与特朗普通话40分钟 谈及俄乌局势、古巴等问题",
-          "summary": "中新网12月31日电 综合报道，当地时间12月30日，俄罗斯总统助理乌沙科夫表示，俄总统普京与美国总统特朗普当天通话，就俄乌局势、古巴等问题进行交谈。",
+          "id": "2026-12-31-world-politics-1",
+          "title": "谭秦东去世：鸿茅药酒旧案再引中国网民悼念与反思",
+          "summary": "医生谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入曾涉事的鸿茅药酒的电商平台评论区留言，当年警方跨省抓捕一事再次被重新讨论。",
           "why_matters": "",
-          "source_name": "中国新闻网 (chinanews.com.cn)",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757642.shtml",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad?at_medium=RSS&at_campaign=rss",
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
           "muse_note": ""
@@ -191,9 +202,20 @@
       "kind": "news",
       "items": [
         {
+          "id": "2026-12-31-tech-ai-1",
+          "title": "卡尔希（Kalshi）与这个小家伙对抗吗？",
+          "summary": "卡尔希表示，每个人都得到了公平的对待，但《华尔街日报》的一项调查表明，一些参与者拥有很大的优势。",
+          "why_matters": "",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
           "id": "2026-12-31-tech-ai-2",
-          "title": "盘点 2026 年最具破坏力的黑客入侵与数据泄露事件",
-          "summary": "回顾 2026 年全球最严重的网络安全与数据泄露事件，涵盖大规模 DOGE 数据泄露、关键基础设施遭破坏及联邦机构被黑客攻破等高危案例。",
+          "title": "2026 年最严重的黑客、违规和网络攻击",
+          "summary": "从大规模 DOGE 数据泄露和关键基础设施遭到破坏，到联邦机构遭到黑客攻击，以下是 2026 年最具破坏性的安全事件和数据泄露事件。",
           "why_matters": "",
           "source_name": "TechCrunch (techcrunch.com)",
           "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
@@ -203,8 +225,8 @@
         },
         {
           "id": "2026-12-31-tech-ai-3",
-          "title": "美国环保署暂缓关停可搜索在线档案库",
-          "summary": "美国环境保护署（EPA）此前原定于 12 月 31 日关闭其可搜索网络档案，现已改口表示将继续保留数以万计的历史数据存储库。",
+          "title": "美国环保局目前还不会停止其在线档案",
+          "summary": "在最初设定 12 月 31 日关闭其可搜索网络档案的最后期限后，环境保护局 (EPA) 现在表示将保留数以万计的存储库……",
           "why_matters": "",
           "source_name": "The Verge (theverge.com)",
           "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
@@ -265,17 +287,6 @@
       "kind": "news",
       "items": [
         {
-          "id": "2026-12-31-tech-ai-1",
-          "title": "预测市场 Kalshi 陷公平性争议：WSJ 调查称部分参与者占显著优势",
-          "summary": "预测市场平台 Kalshi 回应称所有用户均受到公平对待，但《华尔街日报》的一项调查显示，该平台上的部分参与者在实际交易中拥有明显优势。",
-          "why_matters": "合规预测市场平台流动性与做市透明度正成为监管及交易公平性的焦点。",
-          "source_name": "TechCrunch (techcrunch.com)",
-          "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
-          "origin": "antigravity",
-          "origin_label": "🛰️ 反重力精选",
-          "muse_note": ""
-        },
-        {
           "id": "2026-12-31-finance-1",
           "title": "金饰克价一天降20元 这类产品销量大增",
           "summary": "近期，国际金价持续回落，带动国内金饰零售价回调，多个品牌金饰价格一日之间每克下调20元，成为年内低点，也带动了岁末黄金消费。",
@@ -299,8 +310,8 @@
         },
         {
           "id": "2026-12-31-finance-3",
-          "title": "Gucci 掌门人就“把高消费顾客当奶牛榨取”言论致歉",
-          "summary": "针对 Gucci 负责人发表将挥金如土的消费者比作“奶牛”般榨取的不当言论并致歉一事，母公司开云集团回应媒体称，相关言论并不反映内部讨论的实质或初衷。",
+          "title": "古驰(Gucci)老板老板道歉称他们像奶牛一样“榨取”挥金如土的消费者",
+          "summary": "开云集团告诉媒体，这些评论“并不反映讨论的实质或精神”。",
           "why_matters": "",
           "source_name": "BBC 商业 (bbc.co.uk)",
           "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
@@ -311,8 +322,8 @@
         {
           "id": "2026-12-31-finance-muse-5",
           "title": "美联储纪要释放加息信号，美股三连跌道指失守5万点",
-          "summary": "美东时间 12 月 30 日，美股三大指数连续第三个交易日收跌：道指跌 0.98% 报 49962.51 点，失守 5 万点关口；标普 500 跌 0.84% 报 7331.44 点，纳指跌 0.83% 报 24729.81 点。美联储 12 月 8 日至 9 日会议纪要显示，多数官员认为 2027 年仍有必要进一步加息。",
-          "why_matters": "紧缩预期重燃正直接压制跨年全球高估值资产的风险偏好。",
+          "summary": "美东时间12月30日，美股三大指数连续第三个交易日收跌，道指跌0.98%报49962.51点、失守5万点，标普500跌0.84%报7331.44点，纳指跌0.83%报24729.81点。美联储12月8日至9日会议纪要显示，多数官员认为2027年仍有必要进一步加息，市场对明年1月再加息25个基点的押注概率升至85%。来源：财联社",
+          "why_matters": "",
           "source_name": "Muse 每日简报",
           "url": "https://news.sina.com.cn/w/2026-12-31/doc-inkfyhpu0532256.shtml",
           "origin": "muse",
@@ -361,20 +372,9 @@
       "kind": "news",
       "items": [
         {
-          "id": "2026-12-31-world-politics-1",
-          "title": "谭秦东去世：鸿茅药酒旧案再引中国网民悼念与反思",
-          "summary": "医生谭秦东离世引起中国社会广泛关注，不少人感到婉惜，网民亦涌入曾涉事的鸿茅药酒的电商平台评论区留言，当年警方跨省抓捕一事再次被重新讨论。",
-          "why_matters": "",
-          "source_name": "BBC 中文 (bbc.com)",
-          "url": "https://www.bbc.com/zhongwen/articles/c6y883zynr5lo/trad?at_medium=RSS&at_campaign=rss",
-          "origin": "antigravity",
-          "origin_label": "🛰️ 反重力精选",
-          "muse_note": ""
-        },
-        {
           "id": "2026-12-31-science-society-1",
-          "title": "《自然》盘点 2026 年度科学播客亮点：从运动鞋声学到宏观薛定谔猫",
-          "summary": "《自然》编辑团队精选回顾过去 12 个月最具代表性的科学播客故事（doi:10.1038/d41586-026-03924-0）。",
+          "title": "吱吱作响的运动鞋和一只大薛定谔猫——2026 年自然播客亮点",
+          "summary": "《自然》，在线发表：2026 年 12 月 23 日； doi:10.1038/d41586-026-03924-0 该团队从过去 12 个月中选择了一些出色的故事。",
           "why_matters": "",
           "source_name": "Nature (nature.com)",
           "url": "https://www.nature.com/articles/d41586-026-03924-0",
@@ -395,8 +395,8 @@
         },
         {
           "id": "2026-12-31-science-society-3",
-          "title": "跨年立 Flag 真的有效吗？一年期追踪研究打破“必败”偏见",
-          "summary": "一项持续一年的追踪研究显示，近六成受访者在一年后仍坚持着自己的新年目标，这一结果挑战了“新年决心注定失败”的普遍认知。",
+          "title": "新年决心真的有效吗？科学家给出了令人惊讶的答案",
+          "summary": "在一项为期一年的研究中，近十分之六的人仍然坚持他们的新年决心，挑战了大多数人不可避免地会失败的普遍看法。令人惊讶的是，传统...",
           "why_matters": "",
           "source_name": "ScienceDaily (sciencedaily.com)",
           "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
@@ -415,8 +415,8 @@
         {
           "id": "2026-12-31-github-trending-1",
           "title": "cursor/plugins",
-          "summary": "AI 编程工具 Cursor 的插件开发规范及官方插件集合。",
-          "why_matters": "主流 AI IDE 正加快构建标准化插件市场，开发工具链生态壁垒进一步成型。",
+          "summary": "光标插件规范和官方插件",
+          "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/cursor/plugins",
           "origin": "antigravity",
@@ -429,7 +429,7 @@
         {
           "id": "2026-12-31-github-trending-2",
           "title": "0x0funky/agent-sprite-forge",
-          "summary": "可将自然语言需求转化为 2D 游戏美术资产（角色、动作、地图）的 Agent 技能工具，支持直接在浏览器中试玩完整游戏。",
+          "summary": "代理技能可将请求转化为 2D 游戏艺术：角色、动作、地图，现在您可以在浏览器中玩整个游戏。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/0x0funky/agent-sprite-forge",
@@ -471,7 +471,7 @@
         {
           "id": "2026-12-31-github-trending-5",
           "title": "physicsdolphin/nv-uefi-unlocker",
-          "summary": "基于 Rust 编写的 UEFI 预驱动级 NVIDIA GPU 解锁工具（支持 SS、Resizable BAR、GPC/TPC 等特性），适用于 Windows、Linux 及黑苹果等 EFI 启动系统。",
+          "summary": "适用于 Windows Linux Hackintosh 和所有 EFI 可启动系统 (Rust) 的 UEFI 预驱动程序 NVIDIA GPU 解锁器（SS+rebar+GPC/TPC 等）：SEC2 洗涤器 -> FWSEC/WPR2 -> 签名启动器 -> 生成器...",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
@@ -499,7 +499,7 @@
         {
           "id": "2026-12-31-github-trending-7",
           "title": "pbakaus/impeccable",
-          "summary": "面向编码 Agent 的前端设计规范与词汇库，引导模型输出更克制大胆的界面设计，并在代码发布前自动进行设计审校与把关。",
+          "summary": "编码代理的设计词汇。更加优雅和大胆地进行引导，通过批评和审计进行审查，在人工智能发布之前抓住它。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/pbakaus/impeccable",
@@ -545,13 +545,5 @@
         }
       ]
     }
-  ],
-  "executive_brief": "岁末收官之际，全球宏观与地缘波动同步升温：美联储释放2027年进一步加息信号令道指失守5万点，霍尔木兹海峡再现油轮爆炸，而美俄通话与A股央企超千亿增持成为关键稳态变量。国内方面，《反间谍法实施条例》正式落地，上海锚定2030年500 EFlops智算目标加码新基建。科技与开源领域亦迎里程碑，华为营收首破万亿并加速昇腾950商用，AI大模型安全攻防升温，Cursor插件生态等Agent工程工具正快速成型。",
-  "ai_refined_by": "Gemini (gemini-4-hydrogen)",
-  "ai_refine_stats": {
-    "semantic_merges": 0,
-    "reclassified": 3,
-    "polished": 12,
-    "dropped": 0
-  }
+  ]
 }
