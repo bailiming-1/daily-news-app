@@ -1,38 +1,38 @@
 {
   "date": "2027-01-02",
   "title": "每日权威早报与 GitHub 热点",
-  "generated_at": "2027-01-02T08:34:32+08:00",
+  "generated_at": "2027-01-02T09:31:58+08:00",
   "sources_present": [
     "antigravity",
     "muse"
   ],
   "stats": {
-    "total_items": 35,
+    "total_items": 36,
     "resonance_count": 2,
-    "antigravity_count": 19,
+    "antigravity_count": 20,
     "muse_count": 14
   },
   "highlights": [
     {
-      "title": "美军已对伊朗发动导弹及无人机打击，美以联合行动预计持续数天",
+      "title": "美以对伊朗发动大规模军事打击，预计行动将持续数天",
       "category_id": "world-politics",
       "category_label": "国际时政",
       "source_tag": "🔥 双源共振",
-      "reason": "美以对伊朗展开多日联合打击并警示能源反制风险，叠加霍尔木兹油轮遇袭，显著推升中东冲突与能源供应不确定性。"
+      "reason": "美以对伊朗启动多日联合军事打击并叠加霍尔木兹油轮遇袭，中东战事外溢正直接威胁全球能源命脉与大宗商品定价。"
     },
     {
       "title": "中国公布首部综合性人工智能法草案，聚焦“极端风险”",
       "category_id": "tech-ai",
       "category_label": "科技与 AI",
       "source_tag": "🌟 Muse 推荐",
-      "reason": "中国公布首部综合性人工智能法草案，首次将失控与自主逃逸等极端AI风险纳入法治轨道并确立关键AI关停机制。"
+      "reason": "中国首部综合性人工智能法草案亮相，首次以“关键AI”与“极端风险”划定安全红线，将重塑国内大模型合规门槛。"
     },
     {
       "title": "美联储12月纪要偏鹰，市场押注1月再加息概率超八成",
       "category_id": "finance",
       "category_label": "财经与商业",
       "source_tag": "🌟 Muse 推荐",
-      "reason": "美联储12月纪要偏鹰且上调2027年利率中值至4.6%，市场押注1月再加息概率超八成，全球流动性预期进一步收紧。"
+      "reason": "美联储鹰派纪要将2027年末利率中值上调至4.6%，1月再加息概率超八成，全球流动性紧缩预期恐持续压制风险资产。"
     }
   ],
   "sections": [
@@ -60,6 +60,17 @@
           "why_matters": "",
           "source_name": "中国新闻网 (chinanews.com.cn)",
           "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758739.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-china-politics-3",
+          "title": "（走进中国乡村）闽北龙鸟小镇：史前“F4”唤醒深山古村",
+          "summary": "中新社福建南平1月1日电 (记者 张丽君)全球已知保存侏罗纪鸟翼类化石的地点仅有三处，福建省政和县是其中之一。该县杨源乡大溪村相继出土的“奇异福建龙”“政和八闽鸟”“不虞政和鸟”“杨源鸑鷟”四种化石，均登上国际期刊，被称作史前“F4”。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758707.shtml",
           "origin": "antigravity",
           "origin_label": "🛰️ 反重力精选",
           "muse_note": ""
@@ -107,19 +118,19 @@
       "items": [
         {
           "id": "2027-01-02-world-politics-3",
-          "title": "美军已对伊朗发动导弹及无人机打击，美以联合行动预计持续数天",
-          "summary": "美国总统特朗普1月1日宣布，美军当晚已对伊朗发动规模罕见的导弹、空中及无人机打击，并警告若伊朗攻击地区能源设施，其能源与经济基础设施将被同步摧毁；美媒援引消息人士称，此次美以联合打击预计将持续数天。",
-          "why_matters": "军事行动升级并伴随霍尔木兹海峡油轮遇袭，短期内将直接推升全球能源供应与避险波动。",
+          "title": "美以对伊朗发动大规模军事打击，预计行动将持续数天",
+          "summary": "特朗普1月1日表示，美军当晚已对伊朗发动导弹、空中及无人机联合打击，并称规模罕见；同时警告若伊朗袭击地区能源设施，其自身能源与经济基建将被“同时摧毁”。多家美媒援引消息人士称，此次美以联合军事打击预计将持续数天。",
+          "why_matters": "中东直接军事冲突升级，直接推升全球原油供应链与霍尔木兹海峡航运避险情绪。",
           "source_name": "中国新闻网国际 (chinanews.com.cn)",
           "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758814.shtml",
           "origin": "resonance",
           "origin_label": "🔥 双源共振",
-          "muse_note": "特朗普披露了导弹、空中及无人机打击细节，并向伊朗能源基础设施发出强硬警告。"
+          "muse_note": "路透社补充了特朗普确认打击手段涵盖导弹、空中与无人机力量，以及针对地区能源设施的红线警告。"
         },
         {
           "id": "2027-01-02-world-politics-1",
-          "title": "赖清德元旦讲话称“和平不能只靠一纸协定”引发关注",
-          "summary": "在国际社会高度关注台海局势以及中国人民解放军建军百年、香港回归30周年等节点的背景下，赖清德发表元旦新年讲话，强调和平不能仅依赖单一协定。",
+          "title": "赖清德发表元旦谈话称“和平不能只靠一纸协定”",
+          "summary": "在国际社会高度关注台海局势及今年重要政治节点的背景下，赖清德于1月1日发表新年谈话，强调和平无法仅靠一纸协定维系。",
           "why_matters": "",
           "source_name": "BBC 中文 (bbc.com)",
           "url": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
@@ -129,8 +140,8 @@
         },
         {
           "id": "2027-01-02-world-politics-2",
-          "title": "习近平新年贺词寄语台胞参与“和平发展”，学者指论述趋于“怀柔”",
-          "summary": "中国国家主席习近平12月31日发表2027年新年贺词，回顾过去一年中国国际外交的积极作用；涉台表述未再提“统一大势不可阻挡”，转而希望台湾同胞一同参与“和平发展大业”。",
+          "title": "习近平新年贺词寄语台胞参与“和平发展”，学者指论述趋向务实",
+          "summary": "国家主席习近平于2026年12月31日发表2027年新年贺词，回顾过去一年中国在国际外交中的积极作用，并在涉台表述中呼吁台湾同胞共同参与“和平发展大业”。",
           "why_matters": "",
           "source_name": "BBC 中文 (bbc.com)",
           "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
@@ -170,17 +181,6 @@
           "origin": "muse",
           "origin_label": "🌟 Muse 推荐",
           "muse_note": ""
-        },
-        {
-          "id": "2027-01-02-tech-ai-muse-4",
-          "title": "美情报称古巴、尼加拉瓜无人系统高度依赖中国",
-          "summary": "路透1月1日看到的已解密美国情报评估称，古巴和尼加拉瓜在发展无人机系统方面高度依赖中国，同时也依赖俄罗斯等伙伴提供专用部件、培训和技术支持。评估还称，情报显示古巴可能已测试无人水面艇和无人潜航器一年多。 来源：Reuters",
-          "why_matters": "",
-          "source_name": "Muse 每日简报",
-          "url": "https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01/",
-          "origin": "muse",
-          "origin_label": "🌟 Muse 推荐",
-          "muse_note": ""
         }
       ]
     },
@@ -192,9 +192,9 @@
       "items": [
         {
           "id": "2027-01-02-tech-ai-2",
-          "title": "SPAC借壳上市热潮回暖，机器人厂商排队赴美上市",
-          "summary": "2026年通过特殊目的收购公司（SPAC）合并上市重新成为科技企业登陆公开市场的热门路径，多家机器人制造商正积极排队利用该通道上市。",
-          "why_matters": "硬件与具身智能商业化周期较长，SPAC回暖为高资本开支的机器人企业提供了重要融资出口。",
+          "title": "SPAC上市潮回归，多家机器人企业排队借壳募资",
+          "summary": "随着特殊目的收购公司（SPAC）在2026年重获资本市场青睐，多家机器人制造商正加速通过与SPAC合并的方式寻求公开上市。",
+          "why_matters": "具身智能与硬件赛道融资窗口重启，但需警惕高估值借壳后的商业化兑现压力。",
           "source_name": "TechCrunch (techcrunch.com)",
           "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
           "origin": "antigravity",
@@ -203,9 +203,9 @@
         },
         {
           "id": "2027-01-02-tech-ai-3",
-          "title": "Plaud称黑客可能已获取部分用户私密录音与对话记录",
-          "summary": "AI录音硬件厂商Plaud披露遭遇安全事件，曾使用Plaud AI录音设备录制的内容，其完整音频、转录文本及相关对话记录存在被黑客获取的风险。",
-          "why_matters": "随身AI硬件加速普及，本地加密与云端语音数据隐私保护正成为行业合规痛点。",
+          "title": "AI录音硬件商Plaud曝安全隐患，黑客或已获取用户私密录音",
+          "summary": "人工智能录音设备厂商Plaud披露遭遇安全事件，黑客可能已获取部分用户的完整私密录音及文本转写内容。",
+          "why_matters": "随身AI硬件的端云隐私与加密合规问题再次成为行业焦点。",
           "source_name": "The Verge (theverge.com)",
           "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
           "origin": "antigravity",
@@ -236,11 +236,22 @@
         },
         {
           "id": "2027-01-02-tech-ai-muse-3",
-          "title": "SpaceXSI推出Grok 5测试版，称工程测试表现优于竞品",
-          "summary": "SpaceX Super Intelligence（SpaceXSI）推出面向编码、工程和知识工作的Grok 5测试版，称其在SpaceX与特斯拉工程测试中胜过竞争对手模型。该模型参数量为1.8万亿，基于100万亿个词元完成训练。",
-          "why_matters": "万亿级参数模型与航天、制造业一线工程场景深度绑定，凸显垂直工业推理能力的竞争升级。",
+          "title": "SpaceXSI推出Grok 5测试版，称工程测试胜过对手模型",
+          "summary": "SpaceX Super Intelligence（SpaceXSI）推出面向编码、工程和知识工作的Grok 5测试版，公司称其在SpaceX与特斯拉工程测试中胜过对手模型。报道称Grok 5为1.8万亿参数模型、以100万亿个词元训练，API定价为每百万输入词元2美元、输出词元6美元，测试期API价格五折。 来源：The Economic Times",
+          "why_matters": "",
           "source_name": "Muse 每日简报",
           "url": "https://economictimes.indiatimes.com/tech/technology/spacexsi-launches-grok-5-in-beta-says-it-beats-rival-models-on-spacex-and-tesla-engineering-tests/articleshow/137215267.cms",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-tech-ai-muse-4",
+          "title": "美情报称古巴、尼加拉瓜无人系统高度依赖中国",
+          "summary": "路透1月1日看到的已解密美国情报评估称，古巴和尼加拉瓜在发展无人机系统方面高度依赖中国，同时也依赖俄罗斯等伙伴提供专用部件、培训和技术支持。评估还称，情报显示古巴可能已测试无人水面艇和无人潜航器一年多。 来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01/",
           "origin": "muse",
           "origin_label": "🌟 Muse 推荐",
           "muse_note": ""
@@ -254,6 +265,17 @@
       "kind": "news",
       "items": [
         {
+          "id": "2027-01-02-finance-1",
+          "title": "“沉浸式访古”“考据式旅游”成为出游新选项 为何年轻人热衷与古人“对话”？",
+          "summary": "前不久，在浙江湖州的赵孟頫墓前，访古爱好者孙骏从包里拿出一枚自己根据《我侬词》设计的书法书签，拍照定格下一场跨越时空的相逢。孙骏是“访古游”的常客，上大学以来的6年间，她已经到访过90多座城市的古迹。",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758799.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
           "id": "2027-01-02-finance-2",
           "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
           "summary": "2026年12月31日收盘，纽商所2027年2月交割的黄金期货价格报每盎司3596.70美元，上涨1.79%。但从全年看，2026年国际金价累计下跌约17%，创2013年以来最大年度跌幅，并终结了自2023年以来连续三年上涨的势头。",
@@ -266,8 +288,8 @@
         },
         {
           "id": "2027-01-02-finance-3",
-          "title": "英国能源价格上限跳涨26%，数百万家庭账单飙升",
-          "summary": "随着气温下降，英国天然气和电力价格上限大幅上调26%，数百万家庭能源支出承压，约2000万户家庭将获得100英镑的专项补贴。",
+          "title": "英国能源价格上限飙升26%，数百万家庭冬季账单承压",
+          "summary": "随着寒冬气温下降，英国天然气和电力价格上限大幅上调26%，引发数百万家庭生活成本攀升；当局拟向2000万户家庭发放每户100英镑补贴以缓解压力。",
           "why_matters": "",
           "source_name": "BBC 商业 (bbc.co.uk)",
           "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
@@ -328,20 +350,9 @@
       "kind": "news",
       "items": [
         {
-          "id": "2027-01-02-china-politics-3",
-          "title": "（走进中国乡村）闽北龙鸟小镇：史前“F4”唤醒深山古村",
-          "summary": "中新社福建南平1月1日电 (记者 张丽君)全球已知保存侏罗纪鸟翼类化石的地点仅有三处，福建省政和县是其中之一。该县杨源乡大溪村相继出土的“奇异福建龙”“政和八闽鸟”“不虞政和鸟”“杨源鸑鷟”四种化石，均登上国际期刊，被称作史前“F4”。",
-          "why_matters": "",
-          "source_name": "中国新闻网 (chinanews.com.cn)",
-          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758707.shtml",
-          "origin": "antigravity",
-          "origin_label": "🛰️ 反重力精选",
-          "muse_note": ""
-        },
-        {
           "id": "2027-01-02-science-society-1",
-          "title": "从“吱吱作响的球鞋”到宏观量子态：《自然》盘点2026年度科学故事",
-          "summary": "《自然》杂志发布2026年终播客特辑，编辑团队遴选并回顾了过去一年中最具代表性的趣味与前沿科学研究进展。",
+          "title": "《自然》盘点2026年度播客精选：从“嘎吱作响”的球鞋到大型薛定谔猫",
+          "summary": "《自然》杂志梳理了2026年播客节目中的年度亮点科学故事，涵盖材料摩擦声学与宏观量子态实验等前沿研究。",
           "why_matters": "",
           "source_name": "Nature (nature.com)",
           "url": "https://www.nature.com/articles/d41586-026-03924-0",
@@ -351,8 +362,8 @@
         },
         {
           "id": "2027-01-02-science-society-2",
-          "title": "《自然》新研究：碱性酚盐稳定低功函数助力有机光伏",
-          "summary": "发表于《自然》的最新论文提出利用碱性酚盐稳定材料低功函数界面层的方法，为提升有机光伏器件性能与稳定性提供新路径。",
+          "title": "《自然》新研究：碱性酚盐稳定低功函，助力有机光伏效率提升",
+          "summary": "发表于《自然》的研究表明，利用碱性酚盐可有效稳定有机光伏器件中的低功函电极界面，为提升太阳能电池稳定性与性能提供新路径。",
           "why_matters": "",
           "source_name": "Nature (nature.com)",
           "url": "https://www.nature.com/articles/s41586-026-11569-2",
@@ -362,8 +373,8 @@
         },
         {
           "id": "2027-01-02-science-society-3",
-          "title": "新年决心真的有效吗？科学家给出出人意料的追踪结论",
-          "summary": "一项历时一年的追踪研究显示，近六成受访者在年底仍坚持践行其新年决心，这一结果挑战了“新年计划多半迅速落空”的普遍认知。",
+          "title": "新年决心真的有效吗？科学家通过一年期追踪给出意外答案",
+          "summary": "一项为期一年的追踪研究发现，近六成受访者仍在坚持自己的新年目标，这一结果挑战了“新年决心很快就会被放弃”的传统认知。",
           "why_matters": "",
           "source_name": "ScienceDaily (sciencedaily.com)",
           "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
@@ -410,7 +421,7 @@
         {
           "id": "2027-01-02-github-trending-3",
           "title": "firecrawl/firecrawl",
-          "summary": "专为AI智能体打造的网页知识基础设施，可将网页内容结构化抓取并接入Alexandria知识库以提升智能体检索能力。",
+          "summary": "面向AI智能体的网页知识基础设施工具，可将网站内容高效抓取并转化为结构化数据，助力智能体接入实时网络信息。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/firecrawl/firecrawl",
@@ -438,7 +449,7 @@
         {
           "id": "2027-01-02-github-trending-5",
           "title": "KeygraphHQ/shannon",
-          "summary": "面向Web应用与API的AI自动化渗透测试工具，能够分析源代码、识别潜在攻击向量并自主执行漏洞验证。",
+          "summary": "面向Web应用和API的AI自动化渗透测试工具，能够分析源代码、识别潜在攻击向量并自动执行漏洞验证。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/KeygraphHQ/shannon",
@@ -466,7 +477,7 @@
         {
           "id": "2027-01-02-github-trending-7",
           "title": "OpenBMB/MiniCPM-o",
-          "summary": "开源端侧全模态大模型，支持在思考与执行任务的同时实现视觉识别、语音监听与实时交互。",
+          "summary": "面壁智能开源的全模态端侧大模型，支持边看、边听、边说，同时进行实时思考与动作交互。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/OpenBMB/MiniCPM-o",
@@ -480,7 +491,7 @@
         {
           "id": "2027-01-02-github-trending-8",
           "title": "hatchet-dev/hatchet",
-          "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+          "summary": "面向后台任务、AI智能体与持久化工作流的分布式任务编排引擎，提供高可靠异步执行能力。",
           "why_matters": "",
           "source_name": "GitHub Trending",
           "url": "https://github.com/hatchet-dev/hatchet",
@@ -494,12 +505,12 @@
       ]
     }
   ],
-  "executive_brief": "2027年开年地缘与宏观变量交织升温：美以对伊朗展开多日联合军事打击并波及霍尔木兹航道，欧盟正式停购俄液化天然气；金融端美联储鹰派纪要令1月再加息预期升破八成，而韩国芯片出货激增推动其单月出口创历史新高。科技与产业侧同步迈入强监管与强模型周期，中国发布首部综合性人工智能法草案严控极端风险，SpaceXSI推出Grok 5测试版，开源社区亦围绕Firecrawl与MiniCPM-o持续演进。",
+  "executive_brief": "2027年开年首日全球地缘与金融变量骤增：美以对伊朗启动多日联合军事打击，叠加霍尔木兹海峡多艘油轮遇袭及欧盟正式停购俄液化天然气，能源与航运风险急剧升温；宏观面美联储鹰派纪要令1月再加息概率升破八成，而韩国芯片出口却逆势创下单月新高。政策与科技端，中国公布2027年全国两会日程及首部综合性人工智能法草案，严控“极端AI风险”，开源社区亦持续向智能体编排与自动化安全渗透演进。",
   "ai_refined_by": "Gemini (gemini-4-hydrogen)",
   "ai_refine_stats": {
     "semantic_merges": 1,
-    "reclassified": 2,
+    "reclassified": 0,
     "polished": 12,
-    "dropped": 2
+    "dropped": 1
   }
 }
