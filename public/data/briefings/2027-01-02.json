@@ -1,0 +1,505 @@
+{
+  "date": "2027-01-02",
+  "title": "每日权威早报与 GitHub 热点",
+  "generated_at": "2027-01-02T08:34:32+08:00",
+  "sources_present": [
+    "antigravity",
+    "muse"
+  ],
+  "stats": {
+    "total_items": 35,
+    "resonance_count": 2,
+    "antigravity_count": 19,
+    "muse_count": 14
+  },
+  "highlights": [
+    {
+      "title": "美军已对伊朗发动导弹及无人机打击，美以联合行动预计持续数天",
+      "category_id": "world-politics",
+      "category_label": "国际时政",
+      "source_tag": "🔥 双源共振",
+      "reason": "美以对伊朗展开多日联合打击并警示能源反制风险，叠加霍尔木兹油轮遇袭，显著推升中东冲突与能源供应不确定性。"
+    },
+    {
+      "title": "中国公布首部综合性人工智能法草案，聚焦“极端风险”",
+      "category_id": "tech-ai",
+      "category_label": "科技与 AI",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "中国公布首部综合性人工智能法草案，首次将失控与自主逃逸等极端AI风险纳入法治轨道并确立关键AI关停机制。"
+    },
+    {
+      "title": "美联储12月纪要偏鹰，市场押注1月再加息概率超八成",
+      "category_id": "finance",
+      "category_label": "财经与商业",
+      "source_tag": "🌟 Muse 推荐",
+      "reason": "美联储12月纪要偏鹰且上调2027年利率中值至4.6%，市场押注1月再加息概率超八成，全球流动性预期进一步收紧。"
+    }
+  ],
+  "sections": [
+    {
+      "id": "china-politics",
+      "emoji": "🇨🇳",
+      "name": "中国时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2027-01-02-china-politics-2",
+          "title": "1月1日中国跨区域人员流动量预计超2亿人次",
+          "summary": "中新社北京1月1日电 (记者 刘文文)记者从中国交通运输部获悉，2027年1月1日(元旦假期首日)，全社会跨区域人员流动量预计达20553万人次，环比增长1.9%，比2026年同期下降0.9%。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758709.shtml",
+          "origin": "resonance",
+          "origin_label": "🔥 双源共振",
+          "muse_note": "元旦首日跨区域人员流动预计20553万人次，铁路1888万人次：交通运输部1月1日预计，当天全社会跨区域人员流动量为20553万人次，环比增长1.9%，这是元旦假期运输启动后首日的实际预计数据。分方式看，公路人员流动量预计18423万人次，铁路客运量预计1888万人次、环比增长9.6%，民航客运量预计179万人次、环比下降17.1%。 来源：中国日报网"
+        },
+        {
+          "id": "2027-01-02-china-politics-1",
+          "title": "中国卓越工程热物理学家徐建中院士逝世",
+          "summary": "中新网北京1月1日电 (记者 孙自法)中国科学院工程热物理研究所1月1日发布讣告：中国科学院院士、卓越的工程热物理学家、中国科学院工程热物理研究所研究员徐建中因病医治无效，于当天清晨在北京逝世，享年86岁。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gn/2027/01-01/10758739.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-china-politics-muse-9",
+          "title": "2027年全国两会时间公布：政协建议3月4日、人大3月5日召开",
+          "summary": "十四届全国人大常委会第二十六次会议12月31日表决通过决定，十四届全国人大五次会议将于2027年3月5日在北京召开。政协第十四届全国委员会第五十九次主席会议建议，全国政协十四届五次会议于2027年3月4日在北京召开，并决定3月1日至2日召开全国政协十四届常委会第二十次会议作准备。 来源：新浪财经",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/jjxw/2027-01-01/doc-inkhcnye4209553.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-china-politics-muse-10",
+          "title": "习近平《求是》文章回答全面从严治党“五问”",
+          "summary": "2027年第一期《求是》杂志发表习近平总书记重要文章《深入学习贯彻党的二十届五中全会精神》，围绕全面从严治党回答五个需要引起重视的问题。新华网1月1日报道，文章指出持之以恒推进全面从严治党是“势之必然的战略抉择”，反腐败斗争形势依然严峻复杂，须清除存量、遏制增量。 来源：新华网",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.xinhuanet.com/politics/leaders/20270101/5a72606c90444f95a54c18759229c9b3/c.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-china-politics-muse-11",
+          "title": "香港2026年访港旅客达5549万人次，同比增长11%",
+          "summary": "香港特区政府文化体育及旅游局局长罗淑佩1月1日介绍，根据入境事务处初步数据，2026年访港旅客累计达5549万人次，同比增长11%。其中内地旅客4295万人次、同比增长14%，非内地旅客1255万人次、同比增长4%。 来源：新浪财经",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/roll/2027-01-01/doc-inkhcxqe0304036.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "world-politics",
+      "emoji": "🌍",
+      "name": "国际时政",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2027-01-02-world-politics-3",
+          "title": "美军已对伊朗发动导弹及无人机打击，美以联合行动预计持续数天",
+          "summary": "美国总统特朗普1月1日宣布，美军当晚已对伊朗发动规模罕见的导弹、空中及无人机打击，并警告若伊朗攻击地区能源设施，其能源与经济基础设施将被同步摧毁；美媒援引消息人士称，此次美以联合打击预计将持续数天。",
+          "why_matters": "军事行动升级并伴随霍尔木兹海峡油轮遇袭，短期内将直接推升全球能源供应与避险波动。",
+          "source_name": "中国新闻网国际 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758814.shtml",
+          "origin": "resonance",
+          "origin_label": "🔥 双源共振",
+          "muse_note": "特朗普披露了导弹、空中及无人机打击细节，并向伊朗能源基础设施发出强硬警告。"
+        },
+        {
+          "id": "2027-01-02-world-politics-1",
+          "title": "赖清德元旦讲话称“和平不能只靠一纸协定”引发关注",
+          "summary": "在国际社会高度关注台海局势以及中国人民解放军建军百年、香港回归30周年等节点的背景下，赖清德发表元旦新年讲话，强调和平不能仅依赖单一协定。",
+          "why_matters": "",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/c6d77g3qdypxo/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-world-politics-2",
+          "title": "习近平新年贺词寄语台胞参与“和平发展”，学者指论述趋于“怀柔”",
+          "summary": "中国国家主席习近平12月31日发表2027年新年贺词，回顾过去一年中国国际外交的积极作用；涉台表述未再提“统一大势不可阻挡”，转而希望台湾同胞一同参与“和平发展大业”。",
+          "why_matters": "",
+          "source_name": "BBC 中文 (bbc.com)",
+          "url": "https://www.bbc.com/zhongwen/articles/c63rr81q0qqqo/trad?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-world-politics-muse-13",
+          "title": "霍尔木兹附近多艘油轮遇袭，伊朗将主办地区外长会",
+          "summary": "路透1月1日报道，英国海上贸易行动办公室称两艘油轮在阿曼沿海被不明来源投射物击中，伊朗军方称另有四艘油轮在霍尔木兹海峡附近触雷爆炸起火。伊朗还将于周日主办土耳其、巴基斯坦、沙特、卡塔尔和埃及外长会议，讨论如何缓和危机。 来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/world/europe/iran-renews-threats-hit-global-economy-if-us-strikes-again-2027-01-01/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-world-politics-muse-14",
+          "title": "俄乌48小时新年停火到期，基辅一度发布导弹警报",
+          "summary": "路透报道，乌克兰当局在周六凌晨、48小时新年停火于21时（格林尼治时间）到期后数分钟内，在基辅等地发布导弹警报，但许多警报在半小时内解除。报道称双方互指对方违反停火，乌克兰北部和东部多地仍有无人机或导弹警报，但未记录到远程攻击。 来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/world/authorities-issue-then-lift-missile-alerts-kyiv-after-new-year-ceasefire-expires-2027-01-01/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-world-politics-muse-15",
+          "title": "欧盟1月1日起停止进口俄罗斯液化天然气",
+          "summary": "欧盟自1月1日起结束俄罗斯液化天然气进口，欧盟委员会此前于12月30日确认禁令将按计划在年末生效，不过俄罗斯管道天然气仍可进入欧盟至2027年底。欧盟能源委员丹·约根森表示，俄罗斯长期以来将能源武器化，利用欧盟的依赖施加压力和勒索。 来源：The Straits Times",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.straitstimes.com/world/europe/eu-ban-on-russian-lng-imports-comes-into-effect",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-tech-ai-muse-4",
+          "title": "美情报称古巴、尼加拉瓜无人系统高度依赖中国",
+          "summary": "路透1月1日看到的已解密美国情报评估称，古巴和尼加拉瓜在发展无人机系统方面高度依赖中国，同时也依赖俄罗斯等伙伴提供专用部件、培训和技术支持。评估还称，情报显示古巴可能已测试无人水面艇和无人潜航器一年多。 来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/world/china/cuba-nicaragua-depending-china-drone-systems-us-intelligence-says-2027-01-01/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "tech-ai",
+      "emoji": "🤖",
+      "name": "科技与 AI",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2027-01-02-tech-ai-2",
+          "title": "SPAC借壳上市热潮回暖，机器人厂商排队赴美上市",
+          "summary": "2026年通过特殊目的收购公司（SPAC）合并上市重新成为科技企业登陆公开市场的热门路径，多家机器人制造商正积极排队利用该通道上市。",
+          "why_matters": "硬件与具身智能商业化周期较长，SPAC回暖为高资本开支的机器人企业提供了重要融资出口。",
+          "source_name": "TechCrunch (techcrunch.com)",
+          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-tech-ai-3",
+          "title": "Plaud称黑客可能已获取部分用户私密录音与对话记录",
+          "summary": "AI录音硬件厂商Plaud披露遭遇安全事件，曾使用Plaud AI录音设备录制的内容，其完整音频、转录文本及相关对话记录存在被黑客获取的风险。",
+          "why_matters": "随身AI硬件加速普及，本地加密与云端语音数据隐私保护正成为行业合规痛点。",
+          "source_name": "The Verge (theverge.com)",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-tech-ai-muse-1",
+          "title": "中国公布首部综合性人工智能法草案，聚焦“极端风险”",
+          "summary": "中国1月1日公布首部综合性人工智能法草案，要求AI提供者防范失控、自主逃逸、操纵人类等“极端AI风险”，并保持系统处于人类控制之下。草案提出“关键AI”概念，违规企业和个人可面临罚款，极端情况下监管部门可下令关闭或销毁AI系统，目前草案处于公开征求意见阶段。 来源：The Business Times",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.businesstimes.com.sg/international/china-calls-strict-controls-ai-curb-extreme-risks-new-draft-law",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-tech-ai-muse-2",
+          "title": "美候任众议院议长杰弗里斯呼吁暂停先进AI模型开发",
+          "summary": "路透1月1日援引《金融时报》报道，候任美国众议院议长哈基姆·杰弗里斯呼吁放慢并暂停先进AI模型开发，直到其安全性得到保证。民主党将于周日接管国会，杰弗里斯上月还支持对先进AI模型实施强制独立安全测试，并禁止AI驱动的监控。 来源：Reuters",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-tech-ai-muse-3",
+          "title": "SpaceXSI推出Grok 5测试版，称工程测试表现优于竞品",
+          "summary": "SpaceX Super Intelligence（SpaceXSI）推出面向编码、工程和知识工作的Grok 5测试版，称其在SpaceX与特斯拉工程测试中胜过竞争对手模型。该模型参数量为1.8万亿，基于100万亿个词元完成训练。",
+          "why_matters": "万亿级参数模型与航天、制造业一线工程场景深度绑定，凸显垂直工业推理能力的竞争升级。",
+          "source_name": "Muse 每日简报",
+          "url": "https://economictimes.indiatimes.com/tech/technology/spacexsi-launches-grok-5-in-beta-says-it-beats-rival-models-on-spacex-and-tesla-engineering-tests/articleshow/137215267.cms",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "finance",
+      "emoji": "💹",
+      "name": "财经与商业",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2027-01-02-finance-2",
+          "title": "最大回撤约39%！2027年金价怎么走？最新研判→",
+          "summary": "2026年12月31日收盘，纽商所2027年2月交割的黄金期货价格报每盎司3596.70美元，上涨1.79%。但从全年看，2026年国际金价累计下跌约17%，创2013年以来最大年度跌幅，并终结了自2023年以来连续三年上涨的势头。",
+          "why_matters": "",
+          "source_name": "中国新闻网财经 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/cj/2027/01-01/10758792.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-finance-3",
+          "title": "英国能源价格上限跳涨26%，数百万家庭账单飙升",
+          "summary": "随着气温下降，英国天然气和电力价格上限大幅上调26%，数百万家庭能源支出承压，约2000万户家庭将获得100英镑的专项补贴。",
+          "why_matters": "",
+          "source_name": "BBC 商业 (bbc.co.uk)",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-finance-muse-5",
+          "title": "韩国12月出口创1413亿美元单月新高，芯片激增",
+          "summary": "韩联社1月1日报道，韩国12月出口同比增长一倍多至1413亿美元，创单月历史新高，主要受芯片出货激增推动；当月进口增长39%至797.2亿美元，贸易顺差615.8亿美元。2026年全年韩国出口增长68%至1.19万亿美元，同样创历史新高。 来源：韩联社",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://en.yna.co.kr/view/AEN20270101001451320",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-finance-muse-6",
+          "title": "美联储12月纪要偏鹰，市场押注1月再加息概率超八成",
+          "summary": "美联储12月30日公布的12月货币政策会议纪要显示，几乎所有官员认为2027年有必要进一步升息，12月会议全票加息25个基点，点阵图将2027年末利率中值上调至4.6%。新浪财经1月1日报道，芝商所美联储观察工具显示，市场对1月底会议再加息的概率预期已超过八成。 来源：新浪财经",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://finance.sina.com.cn/world/2027-01-01/doc-inkharun8618522.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-finance-muse-7",
+          "title": "中国对加拿大部分商品不加征反歧视关税延至2028年底",
+          "summary": "商务部12月31日宣布，自2027年1月1日至2028年12月31日，对原产于加拿大的部分进口商品不加征反歧视措施相关关税。商务部表示，中加经多轮经贸磋商就补充安排达成共识，加拿大已正式延长并扩大对部分中国钢铝产品的关税豁免。 来源：新华社",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "http://english.scio.gov.cn/pressroom/2027-01/01/content_118835938.html",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-finance-muse-8",
+          "title": "内地航线燃油附加费1月5日起下调，800公里以上降60元",
+          "summary": "据多家航空公司消息，自2027年1月5日0时起销售的中国内地航线客票，燃油附加费将下调至800公里（含）以下每航段50元、800公里以上每航段90元。对比现行标准，两档分别下调30元和60元，婴儿旅客免收，儿童等特定旅客减半收取。 来源：新浪新闻",
+          "why_matters": "",
+          "source_name": "Muse 每日简报",
+          "url": "https://news.sina.com.cn/c/2027-01-01/doc-inkhawas0577456.shtml",
+          "origin": "muse",
+          "origin_label": "🌟 Muse 推荐",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "science-society",
+      "emoji": "🔬",
+      "name": "科学 / 社会热点",
+      "kind": "news",
+      "items": [
+        {
+          "id": "2027-01-02-china-politics-3",
+          "title": "（走进中国乡村）闽北龙鸟小镇：史前“F4”唤醒深山古村",
+          "summary": "中新社福建南平1月1日电 (记者 张丽君)全球已知保存侏罗纪鸟翼类化石的地点仅有三处，福建省政和县是其中之一。该县杨源乡大溪村相继出土的“奇异福建龙”“政和八闽鸟”“不虞政和鸟”“杨源鸑鷟”四种化石，均登上国际期刊，被称作史前“F4”。",
+          "why_matters": "",
+          "source_name": "中国新闻网 (chinanews.com.cn)",
+          "url": "https://www.chinanews.com.cn/sh/2027/01-01/10758707.shtml",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-science-society-1",
+          "title": "从“吱吱作响的球鞋”到宏观量子态：《自然》盘点2026年度科学故事",
+          "summary": "《自然》杂志发布2026年终播客特辑，编辑团队遴选并回顾了过去一年中最具代表性的趣味与前沿科学研究进展。",
+          "why_matters": "",
+          "source_name": "Nature (nature.com)",
+          "url": "https://www.nature.com/articles/d41586-026-03924-0",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-science-society-2",
+          "title": "《自然》新研究：碱性酚盐稳定低功函数助力有机光伏",
+          "summary": "发表于《自然》的最新论文提出利用碱性酚盐稳定材料低功函数界面层的方法，为提升有机光伏器件性能与稳定性提供新路径。",
+          "why_matters": "",
+          "source_name": "Nature (nature.com)",
+          "url": "https://www.nature.com/articles/s41586-026-11569-2",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        },
+        {
+          "id": "2027-01-02-science-society-3",
+          "title": "新年决心真的有效吗？科学家给出出人意料的追踪结论",
+          "summary": "一项历时一年的追踪研究显示，近六成受访者在年底仍坚持践行其新年决心，这一结果挑战了“新年计划多半迅速落空”的普遍认知。",
+          "why_matters": "",
+          "source_name": "ScienceDaily (sciencedaily.com)",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": ""
+        }
+      ]
+    },
+    {
+      "id": "github-trending",
+      "emoji": "🔥",
+      "name": "GitHub 热门项目",
+      "kind": "github",
+      "items": [
+        {
+          "id": "2027-01-02-github-trending-1",
+          "title": "physicsdolphin/nv-uefi-unlocker",
+          "summary": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> gener…",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 1,
+          "repo": "physicsdolphin/nv-uefi-unlocker",
+          "badge": "Rust｜今日 +1,564 Stars"
+        },
+        {
+          "id": "2027-01-02-github-trending-2",
+          "title": "mattpocock/skills",
+          "summary": "Skills for Real Engineers. Straight from my .agents directory.",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/mattpocock/skills",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 2,
+          "repo": "mattpocock/skills",
+          "badge": "Shell｜今日 +1,051 Stars"
+        },
+        {
+          "id": "2027-01-02-github-trending-3",
+          "title": "firecrawl/firecrawl",
+          "summary": "专为AI智能体打造的网页知识基础设施，可将网页内容结构化抓取并接入Alexandria知识库以提升智能体检索能力。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 3,
+          "repo": "firecrawl/firecrawl",
+          "badge": "TypeScript｜今日 +909 Stars"
+        },
+        {
+          "id": "2027-01-02-github-trending-4",
+          "title": "soxoj/maigret",
+          "summary": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/soxoj/maigret",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 4,
+          "repo": "soxoj/maigret",
+          "badge": "Python｜今日 +684 Stars"
+        },
+        {
+          "id": "2027-01-02-github-trending-5",
+          "title": "KeygraphHQ/shannon",
+          "summary": "面向Web应用与API的AI自动化渗透测试工具，能够分析源代码、识别潜在攻击向量并自主执行漏洞验证。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 5,
+          "repo": "KeygraphHQ/shannon",
+          "badge": "TypeScript｜今日 +444 Stars"
+        },
+        {
+          "id": "2027-01-02-github-trending-6",
+          "title": "DavidHDev/react-bits",
+          "summary": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI a…",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/DavidHDev/react-bits",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 6,
+          "repo": "DavidHDev/react-bits",
+          "badge": "JavaScript｜今日 +397 Stars"
+        },
+        {
+          "id": "2027-01-02-github-trending-7",
+          "title": "OpenBMB/MiniCPM-o",
+          "summary": "开源端侧全模态大模型，支持在思考与执行任务的同时实现视觉识别、语音监听与实时交互。",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/OpenBMB/MiniCPM-o",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 7,
+          "repo": "OpenBMB/MiniCPM-o",
+          "badge": "Python｜今日 +362 Stars"
+        },
+        {
+          "id": "2027-01-02-github-trending-8",
+          "title": "hatchet-dev/hatchet",
+          "summary": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+          "why_matters": "",
+          "source_name": "GitHub Trending",
+          "url": "https://github.com/hatchet-dev/hatchet",
+          "origin": "antigravity",
+          "origin_label": "🛰️ 反重力精选",
+          "muse_note": "",
+          "rank": 8,
+          "repo": "hatchet-dev/hatchet",
+          "badge": "Go｜今日 +309 Stars"
+        }
+      ]
+    }
+  ],
+  "executive_brief": "2027年开年地缘与宏观变量交织升温：美以对伊朗展开多日联合军事打击并波及霍尔木兹航道，欧盟正式停购俄液化天然气；金融端美联储鹰派纪要令1月再加息预期升破八成，而韩国芯片出货激增推动其单月出口创历史新高。科技与产业侧同步迈入强监管与强模型周期，中国发布首部综合性人工智能法草案严控极端风险，SpaceXSI推出Grok 5测试版，开源社区亦围绕Firecrawl与MiniCPM-o持续演进。",
+  "ai_refined_by": "Gemini (gemini-4-hydrogen)",
+  "ai_refine_stats": {
+    "semantic_merges": 1,
+    "reclassified": 2,
+    "polished": 12,
+    "dropped": 2
+  }
+}

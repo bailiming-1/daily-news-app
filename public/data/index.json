@@ -1,12 +1,22 @@
 {
-  "updated_at": "2027-01-01T09:42:31+08:00",
-  "latest_date": "2027-01-01",
+  "updated_at": "2027-01-02T08:34:32+08:00",
+  "latest_date": "2027-01-02",
   "dates": [
+    {
+      "date": "2027-01-02",
+      "title": "每日权威早报与 GitHub 热点",
+      "total_items": 35,
+      "resonance_count": 2,
+      "sources": [
+        "antigravity",
+        "muse"
+      ]
+    },
     {
       "date": "2027-01-01",
       "title": "每日权威早报与 GitHub 热点",
-      "total_items": 34,
-      "resonance_count": 3,
+      "total_items": 36,
+      "resonance_count": 1,
       "sources": [
         "antigravity",
         "muse"
